@@ -53,7 +53,8 @@
         panelStatus: document.getElementById('ccPanelStatus'),
         configCompany: document.getElementById('ccConfigCompany'),
         configOffice: document.getElementById('ccConfigOffice'),
-        configPackage: document.getElementById('ccConfigPackage')
+        configPackage: document.getElementById('ccConfigPackage'),
+        submissionNotice: document.getElementById('ccSubmissionNotice')
     };
 
     function all(selector, scope) {
@@ -643,6 +644,7 @@
     all('[data-cc-start]').forEach(function (link) {
         link.addEventListener('click', function () {
             markStarted('hero_cta');
+            showStep(0);
         });
     });
 
@@ -808,10 +810,8 @@
             return;
         }
         if (!data.ajaxUrl) {
-            els.quoteStatus.className = 'cc-quote-status is-error';
-            els.quoteStatus.textContent = data.quoteUnavailableMessage
-                || 'Official quotation submission is available on the FAHDAN website.';
             track('calculator_form_submission_unavailable', { step_number: 8 });
+            window.location.href = data.contactUrl || 'https://fahdan.com/contact/';
             return;
         }
         if (!validateQuoteDetails()) {
@@ -1064,6 +1064,14 @@
         highestStep = Math.max(0, Math.min(steps.length - 1, parseInt(savedSession.highest, 10) || 0));
     }
     updateGccNotice();
+    if (!data.ajaxUrl) {
+        if (els.submissionNotice) {
+            els.submissionNotice.hidden = false;
+        }
+        if (els.requestQuote) {
+            els.requestQuote.textContent = 'Request on fahdan.com';
+        }
+    }
     showStep(savedSession ? Math.max(0, Math.min(highestStep, parseInt(savedSession.step, 10) || 0)) : 0, { initial: true });
     loadVisualEnhancement();
 }());

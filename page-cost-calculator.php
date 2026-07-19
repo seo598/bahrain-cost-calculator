@@ -37,14 +37,14 @@ $nationalities = explode('|', 'Afghanistan|Albania|Algeria|Andorra|Angola|Antigu
                         <?php echo fahdan_calculator_icon('phone'); ?> Speak to an advisor
                     </a>
                 </div>
-                <div class="cc-hero-trust" aria-label="Calculator trust indicators">
-                    <span><?php echo fahdan_calculator_icon('check'); ?> 6,000+ companies formed</span>
-                    <span><?php echo fahdan_calculator_icon('shield'); ?> No details required</span>
-                    <span><?php echo fahdan_calculator_icon('document'); ?> Itemised output</span>
+                <div class="cc-hero-trust" role="list" aria-label="Calculator trust indicators">
+                    <span role="listitem"><?php echo fahdan_calculator_icon('check'); ?> 6,000+ companies formed</span>
+                    <span role="listitem"><?php echo fahdan_calculator_icon('shield'); ?> No details required</span>
+                    <span role="listitem"><?php echo fahdan_calculator_icon('document'); ?> Itemised output</span>
                 </div>
                 <p class="cc-hero-disclaimer">Indicative planning estimate. Final scope and costs are confirmed in writing.</p>
             </div>
-            <div class="cc-hero-proof" aria-label="Interactive formation preview">
+            <div class="cc-hero-proof" role="group" aria-label="Interactive formation preview">
                 <div class="cc-console-topline"><span>Formation blueprint</span><span><i></i> Live model</span></div>
                 <div class="cc-orbit-model" aria-hidden="true">
                     <span class="cc-orbit cc-orbit--one"></span>
@@ -283,6 +283,11 @@ $nationalities = explode('|', 'Afghanistan|Albania|Algeria|Andorra|Angola|Antigu
                                 <span class="cc-step-title" id="ccStepTitle6">Save time if you want an official quotation</span>
                                 <span class="cc-step-intro">You can view and download the full estimate without sharing personal details. Complete these fields only if you want FAHDAN to contact you.</span>
                             </legend>
+                            <div class="cc-demo-notice" id="ccSubmissionNotice" hidden>
+                                <strong>Public preview mode</strong>
+                                <span>Your details are not transmitted from GitHub Pages. You can finish and download the estimate here, then continue securely on fahdan.com.</span>
+                                <a href="<?php echo esc_url($contact_url); ?>">Open FAHDAN contact page <?php echo fahdan_calculator_icon('arrow-right'); ?></a>
+                            </div>
                             <div class="cc-contact-grid">
                                 <div class="cc-field">
                                     <label for="ccName">Full name <span>Required for quotation</span></label>
@@ -407,12 +412,12 @@ $nationalities = explode('|', 'Afghanistan|Albania|Algeria|Andorra|Angola|Antigu
                         <div class="cc-estimate-header">
                             <div>
                                 <span class="cc-eyebrow">Live investment view</span>
-                                <div class="cc-currency-switch" id="ccCurrencySwitch" aria-label="Estimate currency">
+                                <div class="cc-currency-switch" id="ccCurrencySwitch" role="group" aria-label="Estimate currency">
                                     <button type="button" class="is-active" data-currency="BHD" aria-pressed="true">BHD</button>
                                     <button type="button" data-currency="USD" aria-pressed="false">USD</button>
                                 </div>
                             </div>
-                            <span class="cc-estimate-status"><span></span> Updating live</span>
+                            <span class="cc-estimate-status"><span></span> Calculated live</span>
                         </div>
 
                         <div class="cc-estimate-primary" aria-live="polite" aria-atomic="true">
@@ -421,10 +426,10 @@ $nationalities = explode('|', 'Afghanistan|Albania|Algeria|Andorra|Angola|Antigu
                             <span id="ccAlternateTotal"></span>
                         </div>
 
-                        <div class="cc-config-snapshot" aria-label="Current selections">
-                            <span id="ccConfigCompany">WLL</span>
-                            <span id="ccConfigOffice">Business Center</span>
-                            <span id="ccConfigPackage">Executive</span>
+                        <div class="cc-config-snapshot" role="list" aria-label="Current selections">
+                            <span role="listitem" id="ccConfigCompany">WLL</span>
+                            <span role="listitem" id="ccConfigOffice">Business Center</span>
+                            <span role="listitem" id="ccConfigPackage">Executive</span>
                         </div>
 
                         <div class="cc-estimate-metrics">
@@ -468,10 +473,10 @@ $nationalities = explode('|', 'Afghanistan|Albania|Algeria|Andorra|Angola|Antigu
                         </button>
                         <div class="cc-breakdown" id="ccBreakdown">
                             <div id="ccBreakdownRows"></div>
-                            <div class="cc-breakdown-legend" aria-label="Breakdown statuses">
-                                <span><i class="is-included"></i>Included</span>
-                                <span><i class="is-optional"></i>Optional</span>
-                                <span><i class="is-quoted"></i>Quoted separately</span>
+                            <div class="cc-breakdown-legend" role="list" aria-label="Breakdown statuses">
+                                <span role="listitem"><i class="is-included"></i>Included</span>
+                                <span role="listitem"><i class="is-optional"></i>Optional</span>
+                                <span role="listitem"><i class="is-quoted"></i>Quoted separately</span>
                             </div>
                         </div>
                         <p class="cc-estimate-disclaimer">Planning estimate only. Final costs remain subject to confirmation.</p>

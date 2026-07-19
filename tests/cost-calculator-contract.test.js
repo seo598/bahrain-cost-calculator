@@ -106,5 +106,13 @@ test('PDF and major integration failures have explicit fallbacks', () => {
     assert.match(app, /window\.print\(\)/);
     assert.match(app, /calculator_pdf_fallback_used/);
     assert.match(app, /calculator_form_submission_failure/);
+    assert.match(app, /window\.location\.href = data\.contactUrl/);
     assert.match(app, /credentials: 'same-origin'/);
+});
+
+test('public preview mode redirects unavailable quote requests and explains data handling', () => {
+    assert.match(template, /id="ccSubmissionNotice"/);
+    assert.match(template, /Your details are not transmitted from GitHub Pages/);
+    assert.match(app, /requestQuote\.textContent = 'Request on fahdan\.com'/);
+    assert.match(app, /showStep\(0\)/);
 });
