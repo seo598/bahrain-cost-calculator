@@ -1,7 +1,7 @@
 {
   "name": "bahrain-cost-calculator",
   "private": true,
-  "version": "3.1.0",
+  "version": "3.2.4",
   "scripts": {
     "build:demo": "node scripts/build-static-demo.mjs",
     "test": "node --test tests/cost-calculator-engine.test.js tests/cost-calculator-contract.test.js tests/cost-calculator-parity.test.js",

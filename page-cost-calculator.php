@@ -44,21 +44,34 @@ $nationalities = explode('|', 'Afghanistan|Albania|Algeria|Andorra|Angola|Antigu
                 </div>
                 <p class="cc-hero-disclaimer">Indicative planning estimate. Final scope and costs are confirmed in writing.</p>
             </div>
-            <div class="cc-hero-proof" role="group" aria-label="Interactive formation preview">
-                <div class="cc-console-topline"><span>Formation blueprint</span><span><i></i> Live model</span></div>
-                <div class="cc-orbit-model" aria-hidden="true">
-                    <span class="cc-orbit cc-orbit--one"></span>
-                    <span class="cc-orbit cc-orbit--two"></span>
-                    <span class="cc-orbit cc-orbit--three"></span>
-                    <span class="cc-orbit-core"><span><b>F</b><small>Formation core</small></span></span>
-                    <i class="cc-orbit-node cc-orbit-node--one" data-label="Structure"></i>
-                    <i class="cc-orbit-node cc-orbit-node--two" data-label="Investment"></i>
-                    <i class="cc-orbit-node cc-orbit-node--three" data-label="Timeline"></i>
+            <div class="cc-hero-proof" role="group" aria-label="Bahrain company formation pathway">
+                <div class="cc-console-topline"><span>Bahrain launch route</span><span><i></i> Planning preview</span></div>
+                <div class="cc-formation-route">
+                    <div class="cc-route-list" role="list" aria-label="Formation workstreams">
+                        <button type="button" class="is-active" data-route-stage data-route-agency="MOIC · SIJILAT" data-route-title="Commercial Registration" data-route-copy="Create the company’s legal record and define its legal form through Bahrain’s commercial registration system." data-route-impact="Establishes the CR, company identity and legal structure." aria-pressed="true">
+                            <span>01</span><span><small>MOIC · SIJILAT</small><strong>CR & company</strong></span>
+                        </button>
+                        <button type="button" data-route-stage data-route-agency="LICENSING AUTHORITIES" data-route-title="Activity approvals" data-route-copy="Map the intended business activities and identify any licences or authority approvals required before trading." data-route-impact="Requirements and ownership conditions depend on the selected activity." aria-pressed="false">
+                            <span>02</span><span><small>LICENSING</small><strong>Activity licences</strong></span>
+                        </button>
+                        <button type="button" data-route-stage data-route-agency="ADDRESS · MUNICIPALITY" data-route-title="Registered business address" data-route-copy="Match the activity to an eligible Bahrain address, office or premises option for the company record." data-route-impact="The premises choice changes year-one cost and the renewal forecast." aria-pressed="false">
+                            <span>03</span><span><small>ADDRESS</small><strong>Business address</strong></span>
+                        </button>
+                        <button type="button" data-route-stage data-route-agency="LMRA · WORKFORCE" data-route-title="Workforce planning" data-route-copy="Plan shareholder and employee permit requirements after the company and activity scope are confirmed." data-route-impact="Visa eligibility is confirmed separately; selected visas affect setup and renewal." aria-pressed="false">
+                            <span>04</span><span><small>LMRA</small><strong>Workforce permits</strong></span>
+                        </button>
+                    </div>
+                    <div class="cc-route-detail" aria-live="polite">
+                        <span id="ccRouteAgency">MOIC · SIJILAT</span>
+                        <strong id="ccRouteTitle">Commercial Registration</strong>
+                        <p id="ccRouteCopy">Create the company’s legal record and define its legal form through Bahrain’s commercial registration system.</p>
+                        <div><small>Plan impact</small><b id="ccRouteImpact">Establishes the CR, company identity and legal structure.</b></div>
+                    </div>
                 </div>
                 <div class="cc-console-signals">
-                    <div><span>Journey</span><strong>8 guided decisions</strong></div>
-                    <div><span>Output</span><strong>Setup + renewal</strong></div>
-                    <div><span>Privacy</span><strong>Estimate first</strong></div>
+                    <div><span>Legal record</span><strong>CR + licence</strong></div>
+                    <div><span>Cost view</span><strong>Setup + renewal</strong></div>
+                    <div><span>Privacy</span><strong>No details needed</strong></div>
                 </div>
             </div>
         </div>
@@ -434,6 +447,25 @@ $nationalities = explode('|', 'Afghanistan|Albania|Algeria|Andorra|Angola|Antigu
                             <span id="ccAlternateTotal"></span>
                         </div>
 
+                        <div class="cc-cost-mix" role="group" aria-label="Year-one cost composition">
+                            <div class="cc-cost-mix-heading">
+                                <span>Year-one cost composition</span>
+                                <strong id="ccCostMixLead">Calculated from your selections</strong>
+                            </div>
+                            <div class="cc-cost-mix-bar" id="ccCostMixBar" aria-hidden="true">
+                                <i data-cost-segment="government"></i>
+                                <i data-cost-segment="office"></i>
+                                <i data-cost-segment="people"></i>
+                                <i data-cost-segment="support"></i>
+                            </div>
+                            <div class="cc-cost-mix-key" role="list">
+                                <span role="listitem"><i></i><span>Government</span><strong id="ccCostGovernment">—</strong></span>
+                                <span role="listitem"><i></i><span>Address</span><strong id="ccCostOffice">—</strong></span>
+                                <span role="listitem"><i></i><span>People</span><strong id="ccCostPeople">—</strong></span>
+                                <span role="listitem"><i></i><span>FAHDAN & services</span><strong id="ccCostSupport">—</strong></span>
+                            </div>
+                        </div>
+
                         <div class="cc-config-snapshot" role="list" aria-label="Current selections">
                             <span role="listitem" id="ccConfigCompany">WLL</span>
                             <span role="listitem" id="ccConfigOffice">Business Center</span>
@@ -451,35 +483,50 @@ $nationalities = explode('|', 'Afghanistan|Albania|Algeria|Andorra|Angola|Antigu
                             </div>
                         </div>
 
-                        <figure class="cc-formation-visual" id="ccFormationVisual" aria-labelledby="ccVisualTitle">
-                            <figcaption id="ccVisualTitle">
-                                <strong>Formation blueprint</strong>
-                                <span>Drag to inspect. Each layer responds to your choices.</span>
-                            </figcaption>
-                            <div class="cc-tower-scene" role="img" aria-label="Six-layer business formation structure showing completion of legal structure, activities, office, people, services and FAHDAN support">
-                                <div class="cc-tower" aria-hidden="true">
-                                    <div class="cc-tower-layer" data-tower-layer="support"><span>FAHDAN</span></div>
-                                    <div class="cc-tower-layer" data-tower-layer="services"><span>Services</span></div>
-                                    <div class="cc-tower-layer" data-tower-layer="people"><span>People</span></div>
-                                    <div class="cc-tower-layer" data-tower-layer="office"><span>Office</span></div>
-                                    <div class="cc-tower-layer" data-tower-layer="activities"><span>Activities</span></div>
-                                    <div class="cc-tower-layer" data-tower-layer="legal"><span>Legal</span></div>
+                        <section class="cc-business-file" aria-labelledby="ccBusinessFileTitle">
+                            <div class="cc-business-file-heading">
+                                <div><small>Bahrain formation file</small><strong id="ccBusinessFileTitle">Your launch requirements</strong></div>
+                                <span id="ccReadinessCount">0 mapped · Structure now</span>
+                            </div>
+                            <div class="cc-requirement-list">
+                                <div data-visual-item="legal">
+                                    <span class="cc-requirement-code">CR</span>
+                                    <span><small>MOIC · Legal form</small><strong id="ccReadinessLegal">WLL</strong></span>
+                                    <b class="cc-requirement-state">Now</b>
+                                </div>
+                                <div data-visual-item="activities">
+                                    <span class="cc-requirement-code">01</span>
+                                    <span><small>Licensing · Activities</small><strong id="ccReadinessActivities">1 activity · Categories pending</strong></span>
+                                    <b class="cc-requirement-state">Next</b>
+                                </div>
+                                <div data-visual-item="office">
+                                    <span class="cc-requirement-code">AD</span>
+                                    <span><small>Address · Premises</small><strong id="ccReadinessOffice">Business Center</strong></span>
+                                    <b class="cc-requirement-state">Next</b>
+                                </div>
+                                <div data-visual-item="people">
+                                    <span class="cc-requirement-code">PE</span>
+                                    <span><small>Ownership · Workforce</small><strong id="ccReadinessPeople">1 shareholder · 0 visas</strong></span>
+                                    <b class="cc-requirement-state">Next</b>
+                                </div>
+                                <div data-visual-item="services">
+                                    <span class="cc-requirement-code">SV</span>
+                                    <span><small>Tax, bank & compliance</small><strong id="ccReadinessServices">Core setup only</strong></span>
+                                    <b class="cc-requirement-state">Next</b>
+                                </div>
+                                <div data-visual-item="support">
+                                    <span class="cc-requirement-code">FA</span>
+                                    <span><small>FAHDAN delivery</small><strong id="ccReadinessSupport">Executive support</strong></span>
+                                    <b class="cc-requirement-state">Next</b>
                                 </div>
                             </div>
-                            <ul class="cc-visual-fallback" id="ccVisualFallback">
-                                <li data-visual-item="legal"><span></span>Legal structure</li>
-                                <li data-visual-item="activities"><span></span>Activities</li>
-                                <li data-visual-item="office"><span></span>Office</li>
-                                <li data-visual-item="people"><span></span>People</li>
-                                <li data-visual-item="services"><span></span>Services</li>
-                                <li data-visual-item="support"><span></span>FAHDAN support</li>
-                            </ul>
-                        </figure>
+                            <p class="cc-business-file-note"><span aria-hidden="true">i</span> Activity, ownership and visa eligibility remain subject to official review.</p>
+                        </section>
 
-                        <button type="button" class="cc-breakdown-toggle" id="ccBreakdownToggle" aria-expanded="true" aria-controls="ccBreakdown">
+                        <button type="button" class="cc-breakdown-toggle" id="ccBreakdownToggle" aria-expanded="false" aria-controls="ccBreakdown">
                             <span>Itemised breakdown</span><?php echo fahdan_calculator_icon('chevron-down'); ?>
                         </button>
-                        <div class="cc-breakdown" id="ccBreakdown">
+                        <div class="cc-breakdown" id="ccBreakdown" hidden>
                             <div id="ccBreakdownRows"></div>
                             <div class="cc-breakdown-legend" role="list" aria-label="Breakdown statuses">
                                 <span role="listitem"><i class="is-included"></i>Included</span>

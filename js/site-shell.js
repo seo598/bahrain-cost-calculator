@@ -12,21 +12,47 @@
     });
 
     (function () {
-        var consoleCard = document.querySelector('.cc-hero-proof');
-        var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-        if (!consoleCard || reduced || !window.PointerEvent) {
+        var routeButtons = Array.prototype.slice.call(document.querySelectorAll('[data-route-stage]'));
+        var agency = document.getElementById('ccRouteAgency');
+        var title = document.getElementById('ccRouteTitle');
+        var copy = document.getElementById('ccRouteCopy');
+        var impact = document.getElementById('ccRouteImpact');
+
+        if (!routeButtons.length || !agency || !title || !copy || !impact) {
             return;
         }
-        consoleCard.addEventListener('pointermove', function (event) {
-            var rect = consoleCard.getBoundingClientRect();
-            var x = ((event.clientX - rect.left) / rect.width) - .5;
-            var y = ((event.clientY - rect.top) / rect.height) - .5;
-            consoleCard.style.setProperty('--console-x', (x * 7).toFixed(2) + 'px');
-            consoleCard.style.setProperty('--console-y', (y * 7).toFixed(2) + 'px');
-        });
-        consoleCard.addEventListener('pointerleave', function () {
-            consoleCard.style.setProperty('--console-x', '0px');
-            consoleCard.style.setProperty('--console-y', '0px');
+
+        function activate(button) {
+            routeButtons.forEach(function (candidate) {
+                var active = candidate === button;
+                candidate.classList.toggle('is-active', active);
+                candidate.setAttribute('aria-pressed', active ? 'true' : 'false');
+            });
+            agency.textContent = button.dataset.routeAgency;
+            title.textContent = button.dataset.routeTitle;
+            copy.textContent = button.dataset.routeCopy;
+            impact.textContent = button.dataset.routeImpact;
+        }
+
+        routeButtons.forEach(function (button, index) {
+            button.addEventListener('click', function () {
+                activate(button);
+            });
+            button.addEventListener('focus', function () {
+                activate(button);
+            });
+            button.addEventListener('mouseenter', function () {
+                activate(button);
+            });
+            button.addEventListener('keydown', function (event) {
+                if (['ArrowDown', 'ArrowRight', 'ArrowUp', 'ArrowLeft'].indexOf(event.key) === -1) {
+                    return;
+                }
+                event.preventDefault();
+                var direction = event.key === 'ArrowDown' || event.key === 'ArrowRight' ? 1 : -1;
+                var next = (index + direction + routeButtons.length) % routeButtons.length;
+                routeButtons[next].focus();
+            });
         });
     }());
 }());

@@ -31,11 +31,12 @@ test('generated GitHub Pages demo mirrors the eight-step source', () => {
     assert.match(staticDemo, /GitHub Pages demo does not transmit personal details/);
 });
 
-test('accessible progress, live estimate, errors, and static 3D alternative are present', () => {
+test('accessible progress, live estimate, errors, and business readiness file are present', () => {
     assert.match(template, /aria-label="Calculator progress"/);
     assert.match(template, /aria-live="polite"/);
     assert.match(template, /aria-describedby="ccPhoneHint ccPhoneError"/);
-    assert.match(template, /class="cc-visual-fallback"/);
+    assert.match(template, /class="cc-business-file"/);
+    assert.match(template, /id="ccBusinessFileTitle"/);
     assert.match(styles, /prefers-reduced-motion/);
 });
 
@@ -84,13 +85,17 @@ test('mobile summary reserves safe-area space and does not replace the form cont
     assert.match(premiumStyles, /env\(safe-area-inset-bottom\)/);
 });
 
-test('premium formation workspace synchronizes progress, selections, and the responsive blueprint', () => {
+test('premium formation workspace synchronizes progress, selections, costs, and business readiness', () => {
     ['ccPanelProgress', 'ccPanelStatus', 'ccConfigCompany', 'ccConfigOffice', 'ccConfigPackage'].forEach((id) => {
         assert.match(template, new RegExp('id="' + id + '"'));
     });
     assert.match(app, /panelProgress\.style\.setProperty\('--cc-progress'/);
-    assert.match(visual, /layers\.activities\.querySelector\('span'\)\.textContent/);
-    assert.match(premiumStyles, /\.cc-orbit-model/);
+    assert.match(template, /id="ccCostMixBar"/);
+    assert.match(template, /id="ccReadinessActivities"/);
+    assert.match(app, /renderCostMix/);
+    assert.match(app, /readinessActivities\.textContent/);
+    assert.match(premiumStyles, /\.cc-formation-route/);
+    assert.match(premiumStyles, /\.cc-business-file/);
     assert.match(premiumStyles, /\.cc-estimate-card/);
     assert.match(premiumStyles, /@media \(max-width: 767px\)/);
     assert.match(template, /data-activity-filter="foreign"/);

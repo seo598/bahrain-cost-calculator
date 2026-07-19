@@ -54,6 +54,18 @@
         configCompany: document.getElementById('ccConfigCompany'),
         configOffice: document.getElementById('ccConfigOffice'),
         configPackage: document.getElementById('ccConfigPackage'),
+        costMixLead: document.getElementById('ccCostMixLead'),
+        costGovernment: document.getElementById('ccCostGovernment'),
+        costOffice: document.getElementById('ccCostOffice'),
+        costPeople: document.getElementById('ccCostPeople'),
+        costSupport: document.getElementById('ccCostSupport'),
+        readinessCount: document.getElementById('ccReadinessCount'),
+        readinessLegal: document.getElementById('ccReadinessLegal'),
+        readinessActivities: document.getElementById('ccReadinessActivities'),
+        readinessOffice: document.getElementById('ccReadinessOffice'),
+        readinessPeople: document.getElementById('ccReadinessPeople'),
+        readinessServices: document.getElementById('ccReadinessServices'),
+        readinessSupport: document.getElementById('ccReadinessSupport'),
         submissionNotice: document.getElementById('ccSubmissionNotice')
     };
 
@@ -269,16 +281,94 @@
         });
     }
 
+    function renderCostMix() {
+        var costGroups = [
+            { key: 'government', label: 'Government', amount: result.governmentFee, output: els.costGovernment },
+            { key: 'office', label: 'Address', amount: result.officeCost, output: els.costOffice },
+            { key: 'people', label: 'People', amount: result.shareholderCost + result.visaCost, output: els.costPeople },
+            { key: 'support', label: 'FAHDAN & services', amount: result.professionalFee + result.vatCost, output: els.costSupport }
+        ];
+        var total = Math.max(1, result.total);
+        var largest = costGroups[0];
+
+        costGroups.forEach(function (group) {
+            var segment = document.querySelector('[data-cost-segment="' + group.key + '"]');
+            var percent = (group.amount / total) * 100;
+            if (segment) {
+                segment.style.width = percent.toFixed(2) + '%';
+                segment.title = group.label + ': ' + money(group.amount) + ' (' + Math.round(percent) + '%)';
+            }
+            if (group.output) {
+                group.output.textContent = money(group.amount);
+            }
+            if (group.amount > largest.amount) {
+                largest = group;
+            }
+        });
+
+        if (els.costMixLead) {
+            els.costMixLead.textContent = largest.label + ' is ' + Math.round((largest.amount / total) * 100) + '% of setup';
+        }
+    }
+
     function renderVisualState() {
         var layerKeys = ['legal', 'activities', 'office', 'people', 'services', 'support'];
+        var phaseNames = {
+            legal: 'Structure',
+            activities: 'Activities',
+            office: 'Address',
+            people: 'People',
+            services: 'Services',
+            support: 'Support'
+        };
         var currentKey = currentStep <= 5 ? layerKeys[currentStep] : null;
         layerKeys.forEach(function (key, index) {
             var active = highestStep >= index || currentStep >= index;
             all('[data-visual-item="' + key + '"], [data-tower-layer="' + key + '"]').forEach(function (node) {
                 node.classList.toggle('is-active', active);
                 node.classList.toggle('is-current', key === currentKey);
+                var status = node.querySelector('.cc-requirement-state');
+                if (status) {
+                    status.textContent = key === currentKey ? 'Now' : (active ? 'Mapped' : 'Next');
+                }
             });
         });
+
+        var selectedActivityRecords = state.selectedActivities.map(function (id) {
+            return engine.find(config.activities, id);
+        }).filter(Boolean);
+        var hasOwnershipCondition = selectedActivityRecords.some(function (activity) {
+            return activity.gcc;
+        });
+        var serviceNames = result.selectedServices.map(function (service) {
+            return service.name.replace(' assistance', '').replace(' registration', '');
+        });
+        var mapped = Math.min(layerKeys.length, highestStep);
+
+        if (els.readinessCount) {
+            els.readinessCount.textContent = mapped + ' mapped' + (currentKey ? ' · ' + phaseNames[currentKey] + ' now' : ' · File ready');
+        }
+        if (els.readinessLegal) {
+            els.readinessLegal.textContent = result.companyType.shortName || result.companyType.name;
+        }
+        if (els.readinessActivities) {
+            els.readinessActivities.textContent = state.activityCount + (state.activityCount === 1 ? ' activity' : ' activities')
+                + ' · ' + (selectedActivityRecords.length ? selectedActivityRecords.length + ' categorised' : 'Categories pending')
+                + (hasOwnershipCondition ? ' · GCC condition' : '');
+        }
+        if (els.readinessOffice) {
+            els.readinessOffice.textContent = result.office.name + ' · ' + money(result.officeCost) + '/year';
+        }
+        if (els.readinessPeople) {
+            els.readinessPeople.textContent = state.shareholders + (state.shareholders === 1 ? ' shareholder' : ' shareholders')
+                + ' · ' + state.visas + (state.visas === 1 ? ' visa' : ' visas');
+        }
+        if (els.readinessServices) {
+            els.readinessServices.textContent = serviceNames.length ? serviceNames.join(' · ') : 'Core setup only';
+        }
+        if (els.readinessSupport) {
+            els.readinessSupport.textContent = result.package.name + ' · ' + money(result.professionalFee);
+        }
         if (visualController && typeof visualController.update === 'function') {
             visualController.update({
                 currentStep: currentStep,
@@ -454,6 +544,7 @@
         if (els.configPackage) {
             els.configPackage.textContent = result.package.name + ' support';
         }
+        renderCostMix();
         renderBreakdown();
         renderImpacts();
         renderVisualState();

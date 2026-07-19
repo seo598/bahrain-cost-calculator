@@ -53,9 +53,9 @@ function get_header() { ?>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap">
-    <link rel="stylesheet" href="./style.css?v=3.1.0">
-    <link rel="stylesheet" href="./css/cost-calculator.css?v=3.1.0">
-    <link rel="stylesheet" href="./css/cost-calculator-premium.css?v=3.1.0">
+    <link rel="stylesheet" href="./style.css?v=3.2.4">
+    <link rel="stylesheet" href="./css/cost-calculator.css?v=3.2.4">
+    <link rel="stylesheet" href="./css/cost-calculator-premium.css?v=3.2.4">
 </head>
 <body>
 <header class="site-header scrolled" id="site-header">
@@ -75,7 +75,7 @@ window.fahdanCalculatorData = <?php echo json_encode([
     'ajaxUrl' => '',
     'nonce' => '',
     'config' => $static_config,
-    'visualUrl' => './js/cost-calculator-3d.js?v=3.1.0',
+    'visualUrl' => './js/cost-calculator-3d.js?v=3.2.4',
     'pdfLibraryUrl' => 'https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js',
     'contactUrl' => 'https://fahdan.com/contact/',
     'privacyUrl' => 'https://fahdan.com/privacy-policy/',
@@ -84,11 +84,11 @@ window.fahdanCalculatorData = <?php echo json_encode([
     'email' => 'info@fahdan.com',
     'quoteUnavailableMessage' => 'This GitHub Pages demo does not transmit personal details. Request an official quotation on fahdan.com.',
 ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE); ?>;
-window.fahdanCalculatorData.visualUrl = new URL('./js/cost-calculator-3d.js?v=3.1.0', window.location.href).href;
+window.fahdanCalculatorData.visualUrl = new URL('./js/cost-calculator-3d.js?v=3.2.4', window.location.href).href;
 </script>
-<script src="./js/site-shell.js?v=3.1.0"></script>
-<script src="./js/cost-calculator-engine.js?v=3.1.0"></script>
-<script src="./js/cost-calculator.js?v=3.1.0"></script>
+<script src="./js/site-shell.js?v=3.2.4"></script>
+<script src="./js/cost-calculator-engine.js?v=3.2.4"></script>
+<script src="./js/cost-calculator.js?v=3.2.4"></script>
 </body>
 </html>
 <?php }
