@@ -1,7 +1,6 @@
-# Bahrain Company Formation Cost Calculator
+﻿# Bahrain Setup Cost — premium live estimator
 
-A live, itemised business-setup cost estimator for **Business Setup Bahrain** — a rebuild of a standard cost calculator that shows the estimate updating in real time (BHD + USD), with a full fee breakdown, annual-renewal figure and timeline.
+A self-contained, animated Fahdan cost calculator: count-up total, live cost-composition bar, 3D-tilt cards, spring micro-interactions, ambient teal mesh. Real config-driven pricing (BHD/USD). Single file, no build.
 
-**Live demo:** https://seo598.github.io/bahrain-cost-calculator/
+**Live:** https://seo598.github.io/bahrain-cost-calculator/
 
-Static demo build. The production version ships as a WordPress page template (`page-cost-calculator.php`).
