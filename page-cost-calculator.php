@@ -10,10 +10,10 @@
 
 get_header();
 
-$config       = bsb_calculator_config();
+$config       = fahdan_calculator_config();
 $defaults     = $config['defaults'] ?? [];
-$whatsapp     = preg_replace('/[^0-9]/', '', get_theme_mod('bsb_whatsapp', '+97317343582'));
-$phone        = get_theme_mod('bsb_phone', '+971 3360 2509');
+$whatsapp     = preg_replace('/[^0-9]/', '', get_theme_mod('fahdan_whatsapp', '+97317343582'));
+$phone        = get_theme_mod('fahdan_phone', '+971 3360 2509');
 $phone_href   = preg_replace('/[^0-9+]/', '', $phone);
 $contact_url  = home_url('/contact/');
 $privacy_url  = home_url('/privacy-policy/');
@@ -25,19 +25,19 @@ $nationalities = explode('|', 'Afghanistan|Albania|Algeria|Andorra|Angola|Antigu
     <section class="cc-hero" aria-labelledby="ccHeroTitle">
         <div class="container cc-hero-inner">
             <div class="cc-hero-copy">
-                <?php bsb_breadcrumbs(); ?>
+                <?php fahdan_calculator_breadcrumbs(); ?>
                 <div class="cc-trust-pill">
                     <span class="cc-trust-dot" aria-hidden="true"></span>
-                    3,000+ companies formed in Bahrain
+                    6,000+ companies formed in Bahrain
                 </div>
                 <h1 id="ccHeroTitle">Build a clear Bahrain company formation cost estimate</h1>
                 <p>See government, office, shareholder, visa and professional costs update as you make each selection—in BHD or USD.</p>
                 <div class="cc-hero-actions">
                     <a class="btn btn-primary" href="#company-cost-calculator" data-cc-start>
-                        Start your estimate <?php echo bsb_icon('arrow-right'); ?>
+                        Start your estimate <?php echo fahdan_calculator_icon('arrow-right'); ?>
                     </a>
                     <a class="btn btn-outline" href="tel:<?php echo esc_attr($phone_href); ?>" data-cc-advisor>
-                        <?php echo bsb_icon('phone'); ?> Speak to an advisor
+                        <?php echo fahdan_calculator_icon('phone'); ?> Speak to an advisor
                     </a>
                 </div>
                 <p class="cc-hero-disclaimer">Indicative estimate for planning. Final costs and requirements are confirmed in an official written quotation.</p>
@@ -102,13 +102,13 @@ $nationalities = explode('|', 'Afghanistan|Albania|Algeria|Andorra|Angola|Antigu
                                     <label class="cc-option-card">
                                         <input type="radio" name="companyType" value="<?php echo esc_attr($type['id']); ?>" <?php checked($type['id'], $defaults['companyType']); ?>>
                                         <span class="cc-option-card-inner">
-                                            <span class="cc-option-icon" aria-hidden="true"><?php echo bsb_icon('building'); ?></span>
+                                            <span class="cc-option-icon" aria-hidden="true"><?php echo fahdan_calculator_icon('building'); ?></span>
                                             <span class="cc-option-copy">
                                                 <strong><?php echo esc_html($type['name']); ?></strong>
                                                 <span class="cc-option-badge"><?php echo esc_html($type['badge']); ?></span>
                                                 <small><?php echo esc_html($type['description']); ?></small>
                                             </span>
-                                            <span class="cc-option-check" aria-hidden="true"><?php echo bsb_icon('check'); ?></span>
+                                            <span class="cc-option-check" aria-hidden="true"><?php echo fahdan_calculator_icon('check'); ?></span>
                                         </span>
                                     </label>
                                 <?php endforeach; ?>
@@ -146,13 +146,13 @@ $nationalities = explode('|', 'Afghanistan|Albania|Algeria|Andorra|Angola|Antigu
                                             <strong><?php echo esc_html($activity['name']); ?></strong>
                                             <small><?php echo esc_html($activity['ownership']); ?></small>
                                         </span>
-                                        <span class="cc-activity-check" aria-hidden="true"><?php echo bsb_icon('check'); ?></span>
+                                        <span class="cc-activity-check" aria-hidden="true"><?php echo fahdan_calculator_icon('check'); ?></span>
                                     </label>
                                 <?php endforeach; ?>
                             </div>
                             <p class="cc-empty-state" id="ccActivityEmpty" hidden>No activity categories match that search.</p>
                             <div class="cc-regulatory-note" id="ccGccNotice" hidden>
-                                <?php echo bsb_icon('shield'); ?>
+                                <?php echo fahdan_calculator_icon('shield'); ?>
                                 <p><strong>Ownership condition selected.</strong> One or more chosen categories has an existing GCC-shareholder note. Treat this as an early indicator; FAHDAN will confirm the exact requirement with the relevant authority.</p>
                             </div>
                         </fieldset>
@@ -168,13 +168,13 @@ $nationalities = explode('|', 'Afghanistan|Albania|Algeria|Andorra|Angola|Antigu
                                     <label class="cc-option-card cc-option-card--compact">
                                         <input type="radio" name="officeId" value="<?php echo esc_attr($office['id']); ?>" <?php checked($office['id'], $defaults['officeId']); ?>>
                                         <span class="cc-option-card-inner">
-                                            <span class="cc-option-icon" aria-hidden="true"><?php echo bsb_icon('map-pin'); ?></span>
+                                            <span class="cc-option-icon" aria-hidden="true"><?php echo fahdan_calculator_icon('map-pin'); ?></span>
                                             <span class="cc-option-copy">
                                                 <strong><?php echo esc_html($office['name']); ?></strong>
                                                 <small><?php echo esc_html($office['note']); ?></small>
                                                 <span class="cc-cost-impact" data-office-impact="<?php echo esc_attr($office['id']); ?>"></span>
                                             </span>
-                                            <span class="cc-option-check" aria-hidden="true"><?php echo bsb_icon('check'); ?></span>
+                                            <span class="cc-option-check" aria-hidden="true"><?php echo fahdan_calculator_icon('check'); ?></span>
                                         </span>
                                     </label>
                                 <?php endforeach; ?>
@@ -189,7 +189,7 @@ $nationalities = explode('|', 'Afghanistan|Albania|Algeria|Andorra|Angola|Antigu
                             </legend>
                             <div class="cc-people-grid">
                                 <div class="cc-number-card">
-                                    <span class="cc-option-icon" aria-hidden="true"><?php echo bsb_icon('users'); ?></span>
+                                    <span class="cc-option-icon" aria-hidden="true"><?php echo fahdan_calculator_icon('users'); ?></span>
                                     <div>
                                         <label id="ccShareholderLabel" for="ccShareholders">Company shareholders</label>
                                         <p>Shareholder-related setup cost</p>
@@ -202,7 +202,7 @@ $nationalities = explode('|', 'Afghanistan|Albania|Algeria|Andorra|Angola|Antigu
                                     <strong class="cc-number-impact" id="ccShareholderImpact"></strong>
                                 </div>
                                 <div class="cc-number-card">
-                                    <span class="cc-option-icon" aria-hidden="true"><?php echo bsb_icon('document'); ?></span>
+                                    <span class="cc-option-icon" aria-hidden="true"><?php echo fahdan_calculator_icon('document'); ?></span>
                                     <div>
                                         <label id="ccVisaLabel" for="ccVisas">Employee visas</label>
                                         <p>Employee visa processing</p>
@@ -250,7 +250,7 @@ $nationalities = explode('|', 'Afghanistan|Albania|Algeria|Andorra|Angola|Antigu
                                         <input type="radio" name="packageId" value="<?php echo esc_attr($package['id']); ?>" <?php checked($package['id'], $defaults['packageId']); ?>>
                                         <span class="cc-package-card-inner">
                                             <?php if (!empty($package['popular'])) : ?><span class="cc-recommended">Recommended</span><?php endif; ?>
-                                            <span class="cc-package-check" aria-hidden="true"><?php echo bsb_icon('check'); ?></span>
+                                            <span class="cc-package-check" aria-hidden="true"><?php echo fahdan_calculator_icon('check'); ?></span>
                                             <strong><?php echo esc_html($package['name']); ?></strong>
                                             <span class="cc-package-price">BHD <?php echo esc_html(number_format($package['fee'])); ?></span>
                                             <small><?php echo esc_html($package['description']); ?></small>
@@ -321,7 +321,7 @@ $nationalities = explode('|', 'Afghanistan|Albania|Algeria|Andorra|Angola|Antigu
                                 </div>
                             </div>
                             <div class="cc-privacy-note">
-                                <?php echo bsb_icon('shield'); ?>
+                                <?php echo fahdan_calculator_icon('shield'); ?>
                                 <span>Your contact details are not sent when you continue to the result. They are sent only when you select “Request Official Quotation”.</span>
                             </div>
                         </fieldset>
@@ -362,11 +362,11 @@ $nationalities = explode('|', 'Afghanistan|Albania|Algeria|Andorra|Angola|Antigu
                             </div>
 
                             <div class="cc-result-actions">
-                                <button type="button" class="btn btn-primary" id="ccRequestQuote"><?php echo bsb_icon('document'); ?> Request Official Quotation</button>
-                                <button type="button" class="btn btn-outline" id="ccDownloadPdf"><?php echo bsb_icon('document'); ?> Download PDF Estimate</button>
-                                <a class="btn btn-outline" href="tel:<?php echo esc_attr($phone_href); ?>" data-cc-advisor><?php echo bsb_icon('phone'); ?> Speak to an Advisor</a>
-                                <a class="btn btn-outline" id="ccResultWhatsApp" href="https://wa.me/<?php echo esc_attr($whatsapp); ?>" target="_blank" rel="noopener"><?php echo bsb_icon('whatsapp'); ?> Continue on WhatsApp</a>
-                                <a class="btn btn-outline" id="ccEmailEstimate" href="mailto:"><?php echo bsb_icon('mail'); ?> Email the Estimate</a>
+                                <button type="button" class="btn btn-primary" id="ccRequestQuote"><?php echo fahdan_calculator_icon('document'); ?> Request Official Quotation</button>
+                                <button type="button" class="btn btn-outline" id="ccDownloadPdf"><?php echo fahdan_calculator_icon('document'); ?> Download PDF Estimate</button>
+                                <a class="btn btn-outline" href="tel:<?php echo esc_attr($phone_href); ?>" data-cc-advisor><?php echo fahdan_calculator_icon('phone'); ?> Speak to an Advisor</a>
+                                <a class="btn btn-outline" id="ccResultWhatsApp" href="https://wa.me/<?php echo esc_attr($whatsapp); ?>" target="_blank" rel="noopener"><?php echo fahdan_calculator_icon('whatsapp'); ?> Continue on WhatsApp</a>
+                                <a class="btn btn-outline" id="ccEmailEstimate" href="mailto:"><?php echo fahdan_calculator_icon('mail'); ?> Email the Estimate</a>
                                 <button type="button" class="btn btn-outline" id="ccEditSelections">Edit Selections</button>
                             </div>
                             <div class="cc-quote-status" id="ccQuoteStatus" role="status" aria-live="polite"></div>
@@ -375,7 +375,7 @@ $nationalities = explode('|', 'Afghanistan|Albania|Algeria|Andorra|Angola|Antigu
                         <div class="cc-form-nav" id="ccFormNav">
                             <button type="button" class="btn btn-outline" id="ccBack" hidden>Back</button>
                             <button type="button" class="btn btn-primary" id="ccNext">
-                                Continue <?php echo bsb_icon('arrow-right'); ?>
+                                Continue <?php echo fahdan_calculator_icon('arrow-right'); ?>
                             </button>
                         </div>
                     </form>
@@ -437,7 +437,7 @@ $nationalities = explode('|', 'Afghanistan|Albania|Algeria|Andorra|Angola|Antigu
                         </figure>
 
                         <button type="button" class="cc-breakdown-toggle" id="ccBreakdownToggle" aria-expanded="true" aria-controls="ccBreakdown">
-                            <span>Itemised breakdown</span><?php echo bsb_icon('chevron-down'); ?>
+                            <span>Itemised breakdown</span><?php echo fahdan_calculator_icon('chevron-down'); ?>
                         </button>
                         <div class="cc-breakdown" id="ccBreakdown">
                             <div id="ccBreakdownRows"></div>
@@ -496,7 +496,7 @@ $nationalities = explode('|', 'Afghanistan|Albania|Algeria|Andorra|Angola|Antigu
             <div class="faq-grid">
                 <?php foreach ($faqs as $faq) : ?>
                     <div class="faq-item">
-                        <button class="faq-question" type="button" aria-expanded="false"><?php echo esc_html($faq[0]); ?><?php echo bsb_icon('chevron-down'); ?></button>
+                        <button class="faq-question" type="button" aria-expanded="false"><?php echo esc_html($faq[0]); ?><?php echo fahdan_calculator_icon('chevron-down'); ?></button>
                         <div class="faq-answer"><div class="faq-answer-inner"><?php echo esc_html($faq[1]); ?></div></div>
                     </div>
                 <?php endforeach; ?>

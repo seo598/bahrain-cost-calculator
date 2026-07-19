@@ -1,6 +1,6 @@
 # FAHDAN Bahrain Company Formation Cost Calculator
 
-Production WordPress theme source and a GitHub Pages demo for FAHDAN's eight-step Bahrain company-formation cost calculator.
+An eight-step Bahrain company-formation cost calculator designed for FAHDAN, with a standalone GitHub Pages preview and a focused WordPress integration package.
 
 **Live demo:** https://seo598.github.io/bahrain-cost-calculator/
 
@@ -17,9 +17,9 @@ Production WordPress theme source and a GitHub Pages demo for FAHDAN's eight-ste
 
 ## WordPress installation
 
-The repository root is a complete WordPress theme. Install it as a theme, activate it, then create a page using the **Cost Calculator** template with the recommended slug `cost-calculator`.
+This repository is not a replacement theme. Follow [`wordpress/README.md`](wordpress/README.md) to add the calculator to FAHDAN's existing WordPress theme, then create a page using the **Cost Calculator** template with the recommended slug `cost-calculator`.
 
-Production quotation requests are handled by `inc/cost-calculator.php` and sent through WordPress `wp_mail()`. Configure the site's mail delivery and FAHDAN theme contact settings before launch.
+Production quotation requests are securely recalculated by `inc/cost-calculator.php` and sent through WordPress `wp_mail()`. Verify the production site's mail delivery and contact settings before launch.
 
 ## Pricing integrity
 

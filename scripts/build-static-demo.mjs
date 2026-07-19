@@ -22,20 +22,20 @@ function esc_attr($value) { return esc_html($value); }
 function esc_url($value) { return esc_attr($value); }
 function checked($current, $expected) { if ((string) $current === (string) $expected) echo 'checked'; }
 function wp_json_encode($value, $flags = 0) { return json_encode($value, $flags); }
-function bsb_calculator_config() { global $static_config; return $static_config; }
+function fahdan_calculator_config() { global $static_config; return $static_config; }
 function home_url($path = '/') { return 'https://fahdan.com' . $path; }
 function get_theme_mod($name, $default = '') {
     $values = [
-        'bsb_whatsapp' => '+97317343582',
-        'bsb_phone' => '+971 3360 2509',
-        'bsb_email' => 'info@fahdan.com',
+        'fahdan_whatsapp' => '+97317343582',
+        'fahdan_phone' => '+971 3360 2509',
+        'fahdan_email' => 'info@fahdan.com',
     ];
     return $values[$name] ?? $default;
 }
-function bsb_icon($name) {
+function fahdan_calculator_icon($name) {
     return '<svg class="cc-inline-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
 }
-function bsb_breadcrumbs() {
+function fahdan_calculator_breadcrumbs() {
     echo '<nav class="breadcrumb" aria-label="Breadcrumb"><a href="https://fahdan.com/">Home</a><span>/</span><span>Cost Calculator</span></nav>';
 }
 function get_header() { ?>
@@ -46,21 +46,21 @@ function get_header() { ?>
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <title>Bahrain Company Formation Cost Calculator | FAHDAN</title>
     <meta name="description" content="Build a live, itemised Bahrain company formation estimate in BHD or USD, including government fees, office, visas, services and renewal costs.">
-    <meta name="theme-color" content="#7c3aed">
+    <meta name="theme-color" content="#00a29b">
     <meta property="og:title" content="Bahrain Company Formation Cost Calculator">
     <meta property="og:description" content="Estimate Bahrain company setup and annual renewal costs through an eight-step guided calculator.">
     <meta property="og:type" content="website">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@500;700&display=swap">
-    <link rel="stylesheet" href="./style.css">
-    <link rel="stylesheet" href="./css/cost-calculator.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap">
+    <link rel="stylesheet" href="./style.css?v=2.2.0">
+    <link rel="stylesheet" href="./css/cost-calculator.css?v=2.2.0">
 </head>
 <body>
 <header class="site-header scrolled" id="site-header">
     <div class="header-inner">
-        <a class="site-logo" href="https://fahdan.com/" aria-label="FAHDAN home"><span class="logo-icon">F</span><span class="logo-text">FAHDAN <span>Business Solutions</span></span></a>
-        <nav class="main-nav" aria-label="Primary"><a href="https://fahdan.com/">Home</a><a href="https://fahdan.com/company-formation/bahrain/">Company Formation</a><a href="https://fahdan.com/services/">Services</a><a href="https://fahdan.com/contact/">Contact</a></nav>
+        <a class="site-logo" href="https://fahdan.com/" aria-label="FAHDAN home"><img src="./img/fahdan-logo.png" width="176" height="48" alt="FAHDAN Business Solutions"></a>
+        <nav class="main-nav" aria-label="Primary"><a href="https://fahdan.com/">Home</a><a href="https://fahdan.com/about-us">About Us</a><a href="https://fahdan.com/company-formation-in-bahrain">Company Formation</a><a href="https://fahdan.com/tools-and-calculators">Tools &amp; Calculators</a><a href="https://fahdan.com/contact">Contact Us</a></nav>
         <div class="header-cta"><a class="nav-cta" href="https://fahdan.com/contact/">Speak to an advisor</a></div>
     </div>
 </header>
@@ -68,9 +68,9 @@ function get_header() { ?>
 <?php }
 function get_footer() { global $static_config; ?>
 </main>
-<footer class="site-footer"><div class="container footer-bottom"><p>FAHDAN Business Solutions · Bahrain company formation, licensing and compliance.</p><p><a href="https://fahdan.com/privacy-policy/">Privacy</a> · <a href="https://fahdan.com/contact/">Contact</a></p></div></footer>
+<footer class="site-footer"><div class="container footer-bottom"><p>FAHDAN Business Solutions &middot; Bahrain company formation, licensing and compliance.</p><p><a href="https://fahdan.com/privacy-policy/">Privacy</a> &middot; <a href="https://fahdan.com/contact/">Contact</a></p></div></footer>
 <script>
-window.bsbCalculatorData = <?php echo json_encode([
+window.fahdanCalculatorData = <?php echo json_encode([
     'ajaxUrl' => '',
     'nonce' => '',
     'config' => $static_config,
@@ -83,11 +83,11 @@ window.bsbCalculatorData = <?php echo json_encode([
     'email' => 'info@fahdan.com',
     'quoteUnavailableMessage' => 'This GitHub Pages demo does not transmit personal details. Request an official quotation on fahdan.com.',
 ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE); ?>;
-window.bsbCalculatorData.visualUrl = new URL('./js/cost-calculator-3d.js', window.location.href).href;
+window.fahdanCalculatorData.visualUrl = new URL('./js/cost-calculator-3d.js', window.location.href).href;
 </script>
-<script src="./js/main.js"></script>
-<script src="./js/cost-calculator-engine.js"></script>
-<script src="./js/cost-calculator.js"></script>
+<script src="./js/site-shell.js?v=2.2.0"></script>
+<script src="./js/cost-calculator-engine.js?v=2.2.0"></script>
+<script src="./js/cost-calculator.js?v=2.2.0"></script>
 </body>
 </html>
 <?php }
@@ -104,7 +104,7 @@ if (stderr.trim()) {
 let html = await result.stdoutText;
 html = html.replaceAll('\r\n', '\n');
 html = html.replace(/[ \t]+$/gm, '');
-if (!html.includes('data-step="7"') || !html.includes('window.bsbCalculatorData')) {
+if (!html.includes('data-step="7"') || !html.includes('window.fahdanCalculatorData')) {
   throw new Error('Static render is missing the eight-step calculator contract.');
 }
 

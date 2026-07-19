@@ -1,9 +1,9 @@
 (function () {
     'use strict';
 
-    var data = window.bsbCalculatorData || {};
+    var data = window.fahdanCalculatorData || {};
     var config = data.config;
-    var engine = window.BsbCalculatorEngine;
+    var engine = window.FahdanCalculatorEngine;
     var form = document.getElementById('ccForm');
 
     if (!form || !config || !engine) {
@@ -371,7 +371,7 @@
         }
     }
 
-    var storageKey = 'bsbCalculator:' + config.version;
+    var storageKey = 'fahdanCalculator:' + config.version;
 
     function saveSession() {
         // Selections only — contact details are deliberately never stored.
@@ -791,7 +791,7 @@
         }
 
         var payload = new FormData();
-        payload.append('action', 'bsb_calculator_quote');
+        payload.append('action', 'fahdan_calculator_quote');
         payload.append('nonce', data.nonce);
         payload.append('name', document.getElementById('ccName').value.trim());
         payload.append('email', document.getElementById('ccEmail').value.trim());

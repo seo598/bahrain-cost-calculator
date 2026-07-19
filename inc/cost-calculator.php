@@ -15,14 +15,14 @@ if (!defined('ABSPATH')) {
  *
  * @return array<string,mixed>
  */
-function bsb_calculator_config() {
+function fahdan_calculator_config() {
     static $config = null;
 
     if (is_array($config)) {
         return $config;
     }
 
-    $path = BSB_DIR . '/config/cost-calculator.json';
+    $path = FAHDAN_CALCULATOR_DIR . '/config/cost-calculator.json';
     if (!is_readable($path)) {
         return [];
     }
@@ -30,7 +30,7 @@ function bsb_calculator_config() {
     $decoded = json_decode((string) file_get_contents($path), true);
     $config  = is_array($decoded) ? $decoded : [];
 
-    return apply_filters('bsb_calculator_config', $config);
+    return apply_filters('fahdan_calculator_config', $config);
 }
 
 /**
@@ -40,7 +40,7 @@ function bsb_calculator_config() {
  * @param string                         $id
  * @return array<string,mixed>|null
  */
-function bsb_calculator_find_item($items, $id) {
+function fahdan_calculator_find_item($items, $id) {
     foreach ($items as $item) {
         if (isset($item['id']) && (string) $item['id'] === (string) $id) {
             return $item;
@@ -57,8 +57,8 @@ function bsb_calculator_find_item($items, $id) {
  * @param array<string,mixed>|null $config
  * @return array<string,mixed>
  */
-function bsb_calculator_normalize_selection($selection, $config = null) {
-    $config   = is_array($config) ? $config : bsb_calculator_config();
+function fahdan_calculator_normalize_selection($selection, $config = null) {
+    $config   = is_array($config) ? $config : fahdan_calculator_config();
     $defaults = isset($config['defaults']) && is_array($config['defaults']) ? $config['defaults'] : [];
     $limits   = isset($config['limits']) && is_array($config['limits']) ? $config['limits'] : [];
     $value    = array_merge($defaults, is_array($selection) ? $selection : []);
@@ -112,15 +112,15 @@ function bsb_calculator_normalize_selection($selection, $config = null) {
  * @param array<string,mixed>|null $config
  * @return array<string,mixed>
  */
-function bsb_calculator_calculate($selection, $config = null) {
-    $config = is_array($config) ? $config : bsb_calculator_config();
+function fahdan_calculator_calculate($selection, $config = null) {
+    $config = is_array($config) ? $config : fahdan_calculator_config();
     if (!$config) {
         return [];
     }
 
-    $state   = bsb_calculator_normalize_selection($selection, $config);
-    $office  = bsb_calculator_find_item($config['offices'], $state['officeId']);
-    $package = bsb_calculator_find_item($config['packages'], $state['packageId']);
+    $state   = fahdan_calculator_normalize_selection($selection, $config);
+    $office  = fahdan_calculator_find_item($config['offices'], $state['officeId']);
+    $package = fahdan_calculator_find_item($config['packages'], $state['packageId']);
 
     $included       = (int) $config['government']['includedActivities'];
     $additional     = max(0, (int) $state['activityCount'] - $included);
@@ -129,7 +129,7 @@ function bsb_calculator_calculate($selection, $config = null) {
     $professional   = (float) ($package['fee'] ?? 0);
     $shareholders   = (float) $state['shareholders'] * (float) $config['people']['shareholderRate'];
     $visas          = (float) $state['visas'] * (float) $config['people']['visaRate'];
-    $vat_service    = bsb_calculator_find_item($config['services'], 'vat');
+    $vat_service    = fahdan_calculator_find_item($config['services'], 'vat');
     $vat            = !empty($state['services']['vat']) ? (float) ($vat_service['fee'] ?? 0) : 0;
 
     $total = $government_fee + $professional + $office_cost + $shareholders + $visas + $vat;
@@ -178,8 +178,8 @@ function bsb_calculator_calculate($selection, $config = null) {
  * @param array<string,mixed>|null $config
  * @return array<string,string>
  */
-function bsb_calculator_validate_selection($selection, $config = null) {
-    $config = is_array($config) ? $config : bsb_calculator_config();
+function fahdan_calculator_validate_selection($selection, $config = null) {
+    $config = is_array($config) ? $config : fahdan_calculator_config();
     $errors = [];
 
     if (!is_array($selection)) {
@@ -193,7 +193,7 @@ function bsb_calculator_validate_selection($selection, $config = null) {
     ];
     foreach ($lookups as $field => $items) {
         $raw = $selection[$field] ?? '';
-        if (!is_scalar($raw) || !bsb_calculator_find_item($items, sanitize_key($raw))) {
+        if (!is_scalar($raw) || !fahdan_calculator_find_item($items, sanitize_key($raw))) {
             $errors[$field] = 'Please choose a valid option.';
         }
     }
@@ -217,13 +217,13 @@ function bsb_calculator_validate_selection($selection, $config = null) {
  * @param array<string,mixed> $config
  * @return string
  */
-function bsb_calculator_quote_summary($result, $config) {
+function fahdan_calculator_quote_summary($result, $config) {
     $state = $result['selection'];
-    $type  = bsb_calculator_find_item($config['companyTypes'], $state['companyType']);
+    $type  = fahdan_calculator_find_item($config['companyTypes'], $state['companyType']);
 
     $activity_names = [];
     foreach ($state['selectedActivities'] as $activity_id) {
-        $activity = bsb_calculator_find_item($config['activities'], $activity_id);
+        $activity = fahdan_calculator_find_item($config['activities'], $activity_id);
         if ($activity) {
             $activity_names[] = $activity['name'];
         }
@@ -263,8 +263,8 @@ function bsb_calculator_quote_summary($result, $config) {
 /**
  * Secure AJAX endpoint for official quotation requests.
  */
-function bsb_handle_calculator_quote() {
-    check_ajax_referer('bsb_calculator_nonce', 'nonce');
+function fahdan_handle_calculator_quote() {
+    check_ajax_referer('fahdan_calculator_nonce', 'nonce');
 
     if (!empty($_POST['company_website'])) {
         wp_send_json_error(['message' => 'The request could not be processed.'], 400);
@@ -297,7 +297,7 @@ function bsb_handle_calculator_quote() {
     }
 
     $raw_selection = json_decode(wp_unslash($_POST['selection'] ?? ''), true);
-    $errors = array_merge($errors, bsb_calculator_validate_selection($raw_selection));
+    $errors = array_merge($errors, fahdan_calculator_validate_selection($raw_selection));
 
     if ($errors) {
         wp_send_json_error([
@@ -307,16 +307,16 @@ function bsb_handle_calculator_quote() {
     }
 
     $ip        = sanitize_text_field(wp_unslash($_SERVER['REMOTE_ADDR'] ?? 'unknown'));
-    $rate_key  = 'bsb_calc_' . md5($ip);
+    $rate_key  = 'fahdan_calc_' . md5($ip);
     $attempts  = (int) get_transient($rate_key);
     if ($attempts >= 5) {
         wp_send_json_error(['message' => 'Too many requests. Please wait a few minutes and try again.'], 429);
     }
     set_transient($rate_key, $attempts + 1, 10 * MINUTE_IN_SECONDS);
 
-    $config = bsb_calculator_config();
-    $result = bsb_calculator_calculate($raw_selection, $config);
-    $summary = bsb_calculator_quote_summary($result, $config);
+    $config = fahdan_calculator_config();
+    $result = fahdan_calculator_calculate($raw_selection, $config);
+    $summary = fahdan_calculator_quote_summary($result, $config);
     $message = implode("\n", [
         'Name: ' . $name,
         'Email: ' . $email,
@@ -328,7 +328,7 @@ function bsb_handle_calculator_quote() {
         $summary,
     ]);
 
-    $to      = get_theme_mod('bsb_email', 'info@businessetupbahrain.com');
+    $to      = get_theme_mod('fahdan_email', 'info@fahdan.com');
     $subject = sprintf('[Cost Calculator Quote] From %s', $name);
     $headers = [
         'Content-Type: text/plain; charset=UTF-8',
@@ -350,5 +350,5 @@ function bsb_handle_calculator_quote() {
         'message' => 'We could not send the request. Please try again or contact FAHDAN directly.',
     ], 500);
 }
-add_action('wp_ajax_bsb_calculator_quote', 'bsb_handle_calculator_quote');
-add_action('wp_ajax_nopriv_bsb_calculator_quote', 'bsb_handle_calculator_quote');
+add_action('wp_ajax_fahdan_calculator_quote', 'fahdan_handle_calculator_quote');
+add_action('wp_ajax_nopriv_fahdan_calculator_quote', 'fahdan_handle_calculator_quote');

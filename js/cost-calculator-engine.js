@@ -4,7 +4,7 @@
         module.exports = api;
     }
     if (root) {
-        root.BsbCalculatorEngine = api;
+        root.FahdanCalculatorEngine = api;
     }
 }(typeof globalThis !== 'undefined' ? globalThis : this, function () {
     'use strict';
