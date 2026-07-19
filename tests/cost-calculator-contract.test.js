@@ -93,6 +93,11 @@ test('premium formation workspace synchronizes progress, selections, and the res
     assert.match(premiumStyles, /\.cc-orbit-model/);
     assert.match(premiumStyles, /\.cc-estimate-card/);
     assert.match(premiumStyles, /@media \(max-width: 767px\)/);
+    assert.match(template, /data-activity-filter="foreign"/);
+    assert.match(template, /class="cc-activity-card-inner"/);
+    assert.match(app, /applyActivityFilters/);
+    assert.match(app, /window\.innerWidth <= 1180/);
+    assert.match(premiumStyles, /min-width: 768px\) and \(max-width: 1180px/);
 });
 
 test('keyboard and focus contracts cover selectable cards and step changes', () => {

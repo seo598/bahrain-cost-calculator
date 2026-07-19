@@ -50,10 +50,10 @@ $nationalities = explode('|', 'Afghanistan|Albania|Algeria|Andorra|Angola|Antigu
                     <span class="cc-orbit cc-orbit--one"></span>
                     <span class="cc-orbit cc-orbit--two"></span>
                     <span class="cc-orbit cc-orbit--three"></span>
-                    <span class="cc-orbit-core"><b>BH</b><small>Launch plan</small></span>
-                    <i class="cc-orbit-node cc-orbit-node--one"></i>
-                    <i class="cc-orbit-node cc-orbit-node--two"></i>
-                    <i class="cc-orbit-node cc-orbit-node--three"></i>
+                    <span class="cc-orbit-core"><span><b>F</b><small>Formation core</small></span></span>
+                    <i class="cc-orbit-node cc-orbit-node--one" data-label="Structure"></i>
+                    <i class="cc-orbit-node cc-orbit-node--two" data-label="Investment"></i>
+                    <i class="cc-orbit-node cc-orbit-node--three" data-label="Timeline"></i>
                 </div>
                 <div class="cc-console-signals">
                     <div><span>Journey</span><strong>8 guided decisions</strong></div>
@@ -154,15 +154,23 @@ $nationalities = explode('|', 'Afghanistan|Albania|Algeria|Andorra|Angola|Antigu
                                 </div>
                             </div>
 
+                            <div class="cc-activity-filters" role="group" aria-label="Filter activity categories">
+                                <button type="button" class="is-active" data-activity-filter="all" aria-pressed="true">All activities</button>
+                                <button type="button" data-activity-filter="foreign" aria-pressed="false">100% foreign ownership</button>
+                                <button type="button" data-activity-filter="gcc" aria-pressed="false">GCC ownership condition</button>
+                            </div>
+
                             <div class="cc-activity-grid" id="ccActivityGrid">
                                 <?php foreach ($config['activities'] as $activity) : ?>
-                                    <label class="cc-activity-card" data-activity-search="<?php echo esc_attr(strtolower($activity['name'] . ' ' . $activity['ownership'])); ?>">
+                                    <label class="cc-activity-card" data-activity-rule="<?php echo !empty($activity['gcc']) ? 'gcc' : 'foreign'; ?>" data-activity-search="<?php echo esc_attr(strtolower($activity['name'] . ' ' . $activity['ownership'])); ?>">
                                         <input type="checkbox" name="selectedActivities[]" value="<?php echo esc_attr($activity['id']); ?>">
-                                        <span>
-                                            <strong><?php echo esc_html($activity['name']); ?></strong>
-                                            <small><?php echo esc_html($activity['ownership']); ?></small>
+                                        <span class="cc-activity-card-inner">
+                                            <span class="cc-activity-copy">
+                                                <strong><?php echo esc_html($activity['name']); ?></strong>
+                                                <small><?php echo esc_html($activity['ownership']); ?></small>
+                                            </span>
+                                            <span class="cc-activity-check" aria-hidden="true"><?php echo fahdan_calculator_icon('check'); ?></span>
                                         </span>
-                                        <span class="cc-activity-check" aria-hidden="true"><?php echo fahdan_calculator_icon('check'); ?></span>
                                     </label>
                                 <?php endforeach; ?>
                             </div>

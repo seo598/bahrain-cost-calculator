@@ -473,7 +473,7 @@
     }
 
     function updateMobileBar() {
-        var visible = window.innerWidth <= 767 && calculatorVisible && currentStep < steps.length - 1;
+        var visible = window.innerWidth <= 1180 && calculatorVisible && currentStep < steps.length - 1;
         els.mobile.classList.toggle('is-visible', visible);
         els.mobile.setAttribute('aria-hidden', visible ? 'false' : 'true');
         if (visible) {
@@ -555,7 +555,16 @@
             var workspace = document.querySelector('.cc-workspace');
             var top = workspace.getBoundingClientRect().top;
             if (top < 80 || top > window.innerHeight * .72) {
-                workspace.scrollIntoView({ behavior: reducedMotion ? 'auto' : 'smooth', block: 'start' });
+                var header = document.querySelector('.site-header');
+                var progressNav = document.querySelector('.cc-progress');
+                var headerHeight = header ? header.getBoundingClientRect().height : 0;
+                var stickyProgress = progressNav && window.getComputedStyle(progressNav).position === 'sticky';
+                var progressHeight = stickyProgress ? progressNav.getBoundingClientRect().height : 0;
+                var targetTop = window.scrollY + top - headerHeight - progressHeight - 18;
+                window.scrollTo({
+                    top: Math.max(0, targetTop),
+                    behavior: reducedMotion ? 'auto' : 'smooth'
+                });
             }
         }
         updateMobileBar();
@@ -664,17 +673,36 @@
     }
 
     var activitySearch = document.getElementById('ccActivitySearch');
-    activitySearch.addEventListener('input', function () {
+    var activityFilter = 'all';
+
+    function applyActivityFilters() {
         var query = activitySearch.value.trim().toLowerCase();
         var visible = 0;
         all('.cc-activity-card', document.getElementById('ccActivityGrid')).forEach(function (card) {
-            var matches = !query || card.dataset.activitySearch.indexOf(query) !== -1;
+            var matchesQuery = !query || card.dataset.activitySearch.indexOf(query) !== -1;
+            var matchesRule = activityFilter === 'all' || card.dataset.activityRule === activityFilter;
+            var matches = matchesQuery && matchesRule;
             card.hidden = !matches;
             if (matches) {
                 visible += 1;
             }
         });
         document.getElementById('ccActivityEmpty').hidden = visible !== 0;
+    }
+
+    activitySearch.addEventListener('input', applyActivityFilters);
+
+    all('[data-activity-filter]').forEach(function (button) {
+        button.addEventListener('click', function () {
+            activityFilter = button.dataset.activityFilter || 'all';
+            all('[data-activity-filter]').forEach(function (candidate) {
+                var active = candidate === button;
+                candidate.classList.toggle('is-active', active);
+                candidate.setAttribute('aria-pressed', active ? 'true' : 'false');
+            });
+            applyActivityFilters();
+            track('calculator_activity_filter_changed', { filter: activityFilter });
+        });
     });
 
     all('#ccCurrencySwitch button').forEach(function (button) {

@@ -10,7 +10,7 @@ if (!defined('ABSPATH')) {
 }
 
 if (!defined('FAHDAN_CALCULATOR_VERSION')) {
-    define('FAHDAN_CALCULATOR_VERSION', '3.0.2');
+    define('FAHDAN_CALCULATOR_VERSION', '3.1.0');
 }
 if (!defined('FAHDAN_CALCULATOR_DIR')) {
     define('FAHDAN_CALCULATOR_DIR', get_stylesheet_directory());
