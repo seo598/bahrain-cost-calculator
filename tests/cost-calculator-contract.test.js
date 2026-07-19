@@ -10,6 +10,7 @@ const template = fs.readFileSync(path.join(root, 'page-cost-calculator.php'), 'u
 const app = fs.readFileSync(path.join(root, 'js', 'cost-calculator.js'), 'utf8');
 const visual = fs.readFileSync(path.join(root, 'js', 'cost-calculator-3d.js'), 'utf8');
 const styles = fs.readFileSync(path.join(root, 'css', 'cost-calculator.css'), 'utf8');
+const premiumStyles = fs.readFileSync(path.join(root, 'css', 'cost-calculator-premium.css'), 'utf8');
 const server = fs.readFileSync(path.join(root, 'inc', 'cost-calculator.php'), 'utf8');
 const functionsPhp = fs.readFileSync(path.join(root, 'wordpress', 'functions-calculator.php'), 'utf8');
 const staticDemo = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
@@ -80,6 +81,18 @@ test('mobile summary reserves safe-area space and does not replace the form cont
     assert.match(styles, /env\(safe-area-inset-bottom\)/);
     assert.match(template, /id="ccMobileSummary" aria-hidden="true"/);
     assert.match(template, /id="ccMobileNext"/);
+    assert.match(premiumStyles, /env\(safe-area-inset-bottom\)/);
+});
+
+test('premium formation workspace synchronizes progress, selections, and the responsive blueprint', () => {
+    ['ccPanelProgress', 'ccPanelStatus', 'ccConfigCompany', 'ccConfigOffice', 'ccConfigPackage'].forEach((id) => {
+        assert.match(template, new RegExp('id="' + id + '"'));
+    });
+    assert.match(app, /panelProgress\.style\.setProperty\('--cc-progress'/);
+    assert.match(visual, /layers\.activities\.querySelector\('span'\)\.textContent/);
+    assert.match(premiumStyles, /\.cc-orbit-model/);
+    assert.match(premiumStyles, /\.cc-estimate-card/);
+    assert.match(premiumStyles, /@media \(max-width: 767px\)/);
 });
 
 test('keyboard and focus contracts cover selectable cards and step changes', () => {

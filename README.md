@@ -10,6 +10,7 @@ An eight-step Bahrain company-formation cost calculator designed for FAHDAN, wit
 - A live BHD/USD estimate with itemised setup, recurring and annual-renewal costs.
 - One shared pricing source at `config/cost-calculator.json`, used by the browser engine and the PHP quotation endpoint.
 - A motion-aware, selection-responsive 3D formation tower with a semantic fallback.
+- A premium formation workspace with live decision progress, responsive configuration signals, and an executive result experience.
 - Optional contact details, secure server-side recalculation, nonce validation, sanitisation, honeypot and rate limiting.
 - PDF, email, WhatsApp and advisor handoffs with explicit failure fallbacks.
 - Responsive, keyboard-accessible and reduced-motion-aware UI.

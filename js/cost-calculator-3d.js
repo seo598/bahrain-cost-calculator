@@ -121,6 +121,13 @@ export function mountBusinessFormationVisual(root) {
             layers.services.style.width = percent(49 + (serviceCount * 5), 49, 70);
             layers.support.style.width = percent(39 + (Math.max(0, packageIndex) * 4), 39, 58);
 
+            layers.legal.querySelector('span').textContent = payload.result.companyType.shortName || 'Legal';
+            layers.activities.querySelector('span').textContent = selection.activityCount + (selection.activityCount === 1 ? ' activity' : ' activities');
+            layers.office.querySelector('span').textContent = payload.result.office.name;
+            layers.people.querySelector('span').textContent = selection.shareholders + ' SH / ' + selection.visas + ' visa';
+            layers.services.querySelector('span').textContent = serviceCount ? serviceCount + ' services' : 'Core setup';
+            layers.support.querySelector('span').textContent = payload.result.package.name;
+
             layers.legal.title = payload.result.companyType.name;
             layers.activities.title = selection.activityCount + ' licensed activities';
             layers.office.title = payload.result.office.name;

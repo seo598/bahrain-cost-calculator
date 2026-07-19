@@ -12,8 +12,9 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap">
-    <link rel="stylesheet" href="./style.css?v=2.2.0">
-    <link rel="stylesheet" href="./css/cost-calculator.css?v=2.2.0">
+    <link rel="stylesheet" href="./style.css?v=3.0.1">
+    <link rel="stylesheet" href="./css/cost-calculator.css?v=3.0.1">
+    <link rel="stylesheet" href="./css/cost-calculator-premium.css?v=3.0.1">
 </head>
 <body>
 <header class="site-header scrolled" id="site-header">
@@ -29,25 +30,39 @@
     <section class="cc-hero" aria-labelledby="ccHeroTitle">
         <div class="container cc-hero-inner">
             <div class="cc-hero-copy">
-                <nav class="breadcrumb" aria-label="Breadcrumb"><a href="https://fahdan.com/">Home</a><span>/</span><span>Cost Calculator</span></nav>                <div class="cc-trust-pill">
-                    <span class="cc-trust-dot" aria-hidden="true"></span>
-                    6,000+ companies formed in Bahrain
-                </div>
-                <h1 id="ccHeroTitle">Build a clear Bahrain company formation cost estimate</h1>
-                <p>See government, office, shareholder, visa and professional costs update as you make each selection—in BHD or USD.</p>
+                <nav class="breadcrumb" aria-label="Breadcrumb"><a href="https://fahdan.com/">Home</a><span>/</span><span>Cost Calculator</span></nav>                <span class="cc-hero-eyebrow"><i aria-hidden="true"></i>Bahrain formation intelligence</span>
+                <h1 id="ccHeroTitle">Map your Bahrain business <em>before you commit.</em></h1>
+                <p>Configure your company, understand the cost layers, and leave with an executive-ready estimate in BHD or USD.</p>
                 <div class="cc-hero-actions">
                     <a class="btn btn-primary" href="#company-cost-calculator" data-cc-start>
-                        Start your estimate <svg class="cc-inline-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg>                    </a>
+                        Build my estimate <svg class="cc-inline-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg>                    </a>
                     <a class="btn btn-outline" href="tel:+97133602509" data-cc-advisor>
                         <svg class="cc-inline-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg> Speak to an advisor
                     </a>
                 </div>
-                <p class="cc-hero-disclaimer">Indicative estimate for planning. Final costs and requirements are confirmed in an official written quotation.</p>
+                <div class="cc-hero-trust" aria-label="Calculator trust indicators">
+                    <span><svg class="cc-inline-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg> 6,000+ companies formed</span>
+                    <span><svg class="cc-inline-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg> No details required</span>
+                    <span><svg class="cc-inline-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg> Itemised output</span>
+                </div>
+                <p class="cc-hero-disclaimer">Indicative planning estimate. Final scope and costs are confirmed in writing.</p>
             </div>
-            <div class="cc-hero-proof" aria-label="Calculator benefits">
-                <div><strong>8</strong><span>guided steps</span></div>
-                <div><strong>Live</strong><span>itemised total</span></div>
-                <div><strong>BHD / USD</strong><span>currency view</span></div>
+            <div class="cc-hero-proof" aria-label="Interactive formation preview">
+                <div class="cc-console-topline"><span>Formation blueprint</span><span><i></i> Live model</span></div>
+                <div class="cc-orbit-model" aria-hidden="true">
+                    <span class="cc-orbit cc-orbit--one"></span>
+                    <span class="cc-orbit cc-orbit--two"></span>
+                    <span class="cc-orbit cc-orbit--three"></span>
+                    <span class="cc-orbit-core"><b>BH</b><small>Launch plan</small></span>
+                    <i class="cc-orbit-node cc-orbit-node--one"></i>
+                    <i class="cc-orbit-node cc-orbit-node--two"></i>
+                    <i class="cc-orbit-node cc-orbit-node--three"></i>
+                </div>
+                <div class="cc-console-signals">
+                    <div><span>Journey</span><strong>8 guided decisions</strong></div>
+                    <div><span>Output</span><strong>Setup + renewal</strong></div>
+                    <div><span>Privacy</span><strong>Estimate first</strong></div>
+                </div>
             </div>
         </div>
     </section>
@@ -56,9 +71,11 @@
     <section class="cc-calculator-section" id="company-cost-calculator" aria-labelledby="ccCalculatorTitle">
         <div class="container">
             <div class="cc-section-intro">
-                <span class="section-label">Interactive estimate</span>
-                <h2 id="ccCalculatorTitle">Shape your Bahrain setup</h2>
-                <p>Your estimate is visible from the first step. Personal details are only needed if you choose to request an official quotation.</p>
+                <div>
+                    <span class="section-label">Formation workspace</span>
+                    <h2 id="ccCalculatorTitle">Build your setup, one decision at a time.</h2>
+                </div>
+                <p>Your numbers update instantly. Nothing is submitted until you explicitly request a written quotation.</p>
             </div>
 
             <nav class="cc-progress" aria-label="Calculator progress">
@@ -855,9 +872,14 @@
 
                 <aside class="cc-estimate-panel" aria-label="Live estimate">
                     <div class="cc-estimate-card">
+                        <div class="cc-build-status">
+                            <div class="cc-build-progress" id="ccPanelProgress" aria-hidden="true"><span id="ccPanelProgressValue">13</span></div>
+                            <div><span id="ccPanelStep">Decision 01</span><strong id="ccPanelStatus">Legal structure</strong></div>
+                            <small>Formation map</small>
+                        </div>
                         <div class="cc-estimate-header">
                             <div>
-                                <span class="cc-eyebrow">Live estimate</span>
+                                <span class="cc-eyebrow">Live investment view</span>
                                 <div class="cc-currency-switch" id="ccCurrencySwitch" aria-label="Estimate currency">
                                     <button type="button" class="is-active" data-currency="BHD" aria-pressed="true">BHD</button>
                                     <button type="button" data-currency="USD" aria-pressed="false">USD</button>
@@ -870,6 +892,12 @@
                             <small>Estimated setup investment</small>
                             <strong id="ccTotal">Complete the required selections</strong>
                             <span id="ccAlternateTotal"></span>
+                        </div>
+
+                        <div class="cc-config-snapshot" aria-label="Current selections">
+                            <span id="ccConfigCompany">WLL</span>
+                            <span id="ccConfigOffice">Business Center</span>
+                            <span id="ccConfigPackage">Executive</span>
                         </div>
 
                         <div class="cc-estimate-metrics">
@@ -885,8 +913,8 @@
 
                         <figure class="cc-formation-visual" id="ccFormationVisual" aria-labelledby="ccVisualTitle">
                             <figcaption id="ccVisualTitle">
-                                <strong>Business Formation Tower</strong>
-                                <span>Each layer reflects a part of your selected setup.</span>
+                                <strong>Formation blueprint</strong>
+                                <span>Drag to inspect. Each layer responds to your choices.</span>
                             </figcaption>
                             <div class="cc-tower-scene" role="img" aria-label="Six-layer business formation structure showing completion of legal structure, activities, office, people, services and FAHDAN support">
                                 <div class="cc-tower" aria-hidden="true">
@@ -985,11 +1013,11 @@
 </main>
 <footer class="site-footer"><div class="container footer-bottom"><p>FAHDAN Business Solutions &middot; Bahrain company formation, licensing and compliance.</p><p><a href="https://fahdan.com/privacy-policy/">Privacy</a> &middot; <a href="https://fahdan.com/contact/">Contact</a></p></div></footer>
 <script>
-window.fahdanCalculatorData = {"ajaxUrl":"","nonce":"","config":{"version":"2026-07-19-live-audit-v1","currency":{"base":"BHD","alternate":"USD","bhdToUsd":2.6596},"limits":{"activities":{"min":1,"max":10},"shareholders":{"min":1,"max":10},"visas":{"min":0,"max":10}},"defaults":{"companyType":"wll","activityCount":1,"selectedActivities":[],"officeId":"business_center","shareholders":1,"visas":0,"services":{"bank":false,"vat":false,"accounting":false,"trademark":false},"packageId":"executive","currency":"BHD"},"companyTypes":[{"id":"wll","shortName":"WLL","name":"WLL – With Limited Liability","badge":"Common choice","description":"A common Bahrain structure that limits shareholder liability to the value of their shares and can suit many trading, consultancy and service activities."},{"id":"bsc","shortName":"BSC","name":"BSC – Closed or Open Company","badge":"Complex structure","description":"Typically used for larger capital ventures, with additional governance and disclosure requirements. The existing calculator notes minimum capital of BHD 250,000 and above."},{"id":"branch","shortName":"Branch","name":"Branch of a Foreign Company","badge":"Foreign parent","description":"Allows a foreign parent company to operate in Bahrain under its existing legal identity."},{"id":"partnership","shortName":"Partnership","name":"Partnership Company","badge":"Two or more partners","description":"Formed between partners who share liability and profits according to the partnership agreement."},{"id":"rep","shortName":"Representative office","name":"Representative Office","badge":"Non-trading presence","description":"May promote the parent company's business but cannot engage in direct commercial trading activity."}],"activities":[{"id":"trading","name":"Trading","ownership":"Requires 1% GCC national shareholder","gcc":true},{"id":"restaurant","name":"Restaurant","ownership":"Requires 1% GCC national shareholder","gcc":true},{"id":"construction","name":"Construction","ownership":"Requires 51% GCC national shareholder","gcc":true},{"id":"trading_outside_bahrain","name":"Trading Outside Bahrain","ownership":"100% foreign ownership","gcc":false},{"id":"services_consultancy","name":"Services & Consultancy","ownership":"100% foreign ownership","gcc":false},{"id":"healthcare","name":"Healthcare","ownership":"100% foreign ownership","gcc":false},{"id":"real_estate","name":"Real Estate","ownership":"100% foreign ownership","gcc":false},{"id":"offshore_construction","name":"Offshore Construction","ownership":"100% foreign ownership","gcc":false},{"id":"it_consultancy_services","name":"IT Consultancy & Services","ownership":"100% foreign ownership","gcc":false},{"id":"transportation","name":"Transportation","ownership":"Requires 1% GCC national shareholder","gcc":true},{"id":"shipping_operation","name":"Shipping Operation","ownership":"100% foreign ownership","gcc":false},{"id":"shipping_agent","name":"Shipping Agent","ownership":"Requires 51% GCC national shareholder","gcc":true}],"offices":[{"id":"warehouse","name":"Warehouse","monthly":350,"annual":null,"note":"Starting from BHD 350/month"},{"id":"business_center","name":"Business Center","monthly":80,"annual":null,"note":"BHD 80/month"},{"id":"incubator","name":"Incubator","monthly":80,"annual":null,"note":"BHD 80/month"},{"id":"private_office","name":"Private Office Space","monthly":250,"annual":null,"note":"BHD 250/month"},{"id":"shop","name":"Shop","monthly":400,"annual":null,"note":"BHD 400/month"},{"id":"virtual","name":"Virtual Office","monthly":null,"annual":400,"note":"BHD 400 per annum"}],"packages":[{"id":"essential","name":"Essential","fee":350,"description":"Core incorporation filing and government liaison."},{"id":"professional","name":"Professional","fee":500,"description":"Incorporation plus expanded documentation support."},{"id":"enterprise","name":"Enterprise","fee":600,"description":"Dedicated case handling for multi-activity setups."},{"id":"executive","name":"Executive","fee":750,"description":"Priority processing with full advisory support.","popular":true},{"id":"premier","name":"Premier","fee":1200,"description":"White-glove service across formation, banking and compliance."}],"government":{"baseFee":471,"includedActivities":3,"additionalActivityFee":100,"components":[{"id":"trade_name","name":"Trade Name Reservation","amount":50,"frequency":"one_time"},{"id":"cr_issuance","name":"Commercial Registration Issuance","amount":50,"frequency":"one_time"},{"id":"activity_licensing","name":"Activity Licensing (First 3 Activities)","amount":100,"frequency":"annual"},{"id":"licence_issuance","name":"License Issuance","amount":20,"frequency":"one_time"},{"id":"deed_notarization","name":"Deed Notarization – Private","amount":125,"frequency":"one_time"},{"id":"municipality_preapproval","name":"Municipality Pre-Approval","amount":10,"frequency":"one_time"},{"id":"municipality_deposit","name":"Municipality Deposit","amount":100,"frequency":"refundable"},{"id":"bcci_membership","name":"BCCI Membership","amount":16,"frequency":"annual"}]},"people":{"shareholderRate":250,"visaRate":250,"visaRenewalRate":225},"renewal":{"license":200,"bcci":25},"services":[{"id":"bank","name":"Corporate bank account assistance","description":"Adds banking assistance to the setup journey and extends the existing timeline estimate.","pricingMode":"timeline_only","displayPrice":"Timeline impact only"},{"id":"vat","name":"VAT registration","description":"Adds the fee used by the existing calculator to the initial estimate.","pricingMode":"one_time","fee":40,"displayPrice":"BHD 40"},{"id":"accounting","name":"Accounting support","description":"Accounting requirements and ongoing scope are confirmed separately.","pricingMode":"quoted_separately","displayPrice":"Quoted separately"},{"id":"trademark","name":"Trademark registration","description":"Trademark scope and class requirements are confirmed separately.","pricingMode":"quoted_separately","displayPrice":"Quoted separately"}],"timeline":{"standard":"18 to 20 working days","withBank":"25 to 30 working days including bank account assistance"}},"visualUrl":"./js/cost-calculator-3d.js","pdfLibraryUrl":"https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js","contactUrl":"https://fahdan.com/contact/","privacyUrl":"https://fahdan.com/privacy-policy/","whatsapp":"97317343582","phone":"+971 3360 2509","email":"info@fahdan.com","quoteUnavailableMessage":"This GitHub Pages demo does not transmit personal details. Request an official quotation on fahdan.com."};
-window.fahdanCalculatorData.visualUrl = new URL('./js/cost-calculator-3d.js', window.location.href).href;
+window.fahdanCalculatorData = {"ajaxUrl":"","nonce":"","config":{"version":"2026-07-19-live-audit-v1","currency":{"base":"BHD","alternate":"USD","bhdToUsd":2.6596},"limits":{"activities":{"min":1,"max":10},"shareholders":{"min":1,"max":10},"visas":{"min":0,"max":10}},"defaults":{"companyType":"wll","activityCount":1,"selectedActivities":[],"officeId":"business_center","shareholders":1,"visas":0,"services":{"bank":false,"vat":false,"accounting":false,"trademark":false},"packageId":"executive","currency":"BHD"},"companyTypes":[{"id":"wll","shortName":"WLL","name":"WLL – With Limited Liability","badge":"Common choice","description":"A common Bahrain structure that limits shareholder liability to the value of their shares and can suit many trading, consultancy and service activities."},{"id":"bsc","shortName":"BSC","name":"BSC – Closed or Open Company","badge":"Complex structure","description":"Typically used for larger capital ventures, with additional governance and disclosure requirements. The existing calculator notes minimum capital of BHD 250,000 and above."},{"id":"branch","shortName":"Branch","name":"Branch of a Foreign Company","badge":"Foreign parent","description":"Allows a foreign parent company to operate in Bahrain under its existing legal identity."},{"id":"partnership","shortName":"Partnership","name":"Partnership Company","badge":"Two or more partners","description":"Formed between partners who share liability and profits according to the partnership agreement."},{"id":"rep","shortName":"Representative office","name":"Representative Office","badge":"Non-trading presence","description":"May promote the parent company's business but cannot engage in direct commercial trading activity."}],"activities":[{"id":"trading","name":"Trading","ownership":"Requires 1% GCC national shareholder","gcc":true},{"id":"restaurant","name":"Restaurant","ownership":"Requires 1% GCC national shareholder","gcc":true},{"id":"construction","name":"Construction","ownership":"Requires 51% GCC national shareholder","gcc":true},{"id":"trading_outside_bahrain","name":"Trading Outside Bahrain","ownership":"100% foreign ownership","gcc":false},{"id":"services_consultancy","name":"Services & Consultancy","ownership":"100% foreign ownership","gcc":false},{"id":"healthcare","name":"Healthcare","ownership":"100% foreign ownership","gcc":false},{"id":"real_estate","name":"Real Estate","ownership":"100% foreign ownership","gcc":false},{"id":"offshore_construction","name":"Offshore Construction","ownership":"100% foreign ownership","gcc":false},{"id":"it_consultancy_services","name":"IT Consultancy & Services","ownership":"100% foreign ownership","gcc":false},{"id":"transportation","name":"Transportation","ownership":"Requires 1% GCC national shareholder","gcc":true},{"id":"shipping_operation","name":"Shipping Operation","ownership":"100% foreign ownership","gcc":false},{"id":"shipping_agent","name":"Shipping Agent","ownership":"Requires 51% GCC national shareholder","gcc":true}],"offices":[{"id":"warehouse","name":"Warehouse","monthly":350,"annual":null,"note":"Starting from BHD 350/month"},{"id":"business_center","name":"Business Center","monthly":80,"annual":null,"note":"BHD 80/month"},{"id":"incubator","name":"Incubator","monthly":80,"annual":null,"note":"BHD 80/month"},{"id":"private_office","name":"Private Office Space","monthly":250,"annual":null,"note":"BHD 250/month"},{"id":"shop","name":"Shop","monthly":400,"annual":null,"note":"BHD 400/month"},{"id":"virtual","name":"Virtual Office","monthly":null,"annual":400,"note":"BHD 400 per annum"}],"packages":[{"id":"essential","name":"Essential","fee":350,"description":"Core incorporation filing and government liaison."},{"id":"professional","name":"Professional","fee":500,"description":"Incorporation plus expanded documentation support."},{"id":"enterprise","name":"Enterprise","fee":600,"description":"Dedicated case handling for multi-activity setups."},{"id":"executive","name":"Executive","fee":750,"description":"Priority processing with full advisory support.","popular":true},{"id":"premier","name":"Premier","fee":1200,"description":"White-glove service across formation, banking and compliance."}],"government":{"baseFee":471,"includedActivities":3,"additionalActivityFee":100,"components":[{"id":"trade_name","name":"Trade Name Reservation","amount":50,"frequency":"one_time"},{"id":"cr_issuance","name":"Commercial Registration Issuance","amount":50,"frequency":"one_time"},{"id":"activity_licensing","name":"Activity Licensing (First 3 Activities)","amount":100,"frequency":"annual"},{"id":"licence_issuance","name":"License Issuance","amount":20,"frequency":"one_time"},{"id":"deed_notarization","name":"Deed Notarization – Private","amount":125,"frequency":"one_time"},{"id":"municipality_preapproval","name":"Municipality Pre-Approval","amount":10,"frequency":"one_time"},{"id":"municipality_deposit","name":"Municipality Deposit","amount":100,"frequency":"refundable"},{"id":"bcci_membership","name":"BCCI Membership","amount":16,"frequency":"annual"}]},"people":{"shareholderRate":250,"visaRate":250,"visaRenewalRate":225},"renewal":{"license":200,"bcci":25},"services":[{"id":"bank","name":"Corporate bank account assistance","description":"Adds banking assistance to the setup journey and extends the existing timeline estimate.","pricingMode":"timeline_only","displayPrice":"Timeline impact only"},{"id":"vat","name":"VAT registration","description":"Adds the fee used by the existing calculator to the initial estimate.","pricingMode":"one_time","fee":40,"displayPrice":"BHD 40"},{"id":"accounting","name":"Accounting support","description":"Accounting requirements and ongoing scope are confirmed separately.","pricingMode":"quoted_separately","displayPrice":"Quoted separately"},{"id":"trademark","name":"Trademark registration","description":"Trademark scope and class requirements are confirmed separately.","pricingMode":"quoted_separately","displayPrice":"Quoted separately"}],"timeline":{"standard":"18 to 20 working days","withBank":"25 to 30 working days including bank account assistance"}},"visualUrl":"./js/cost-calculator-3d.js?v=3.0.1","pdfLibraryUrl":"https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js","contactUrl":"https://fahdan.com/contact/","privacyUrl":"https://fahdan.com/privacy-policy/","whatsapp":"97317343582","phone":"+971 3360 2509","email":"info@fahdan.com","quoteUnavailableMessage":"This GitHub Pages demo does not transmit personal details. Request an official quotation on fahdan.com."};
+window.fahdanCalculatorData.visualUrl = new URL('./js/cost-calculator-3d.js?v=3.0.1', window.location.href).href;
 </script>
-<script src="./js/site-shell.js?v=2.2.0"></script>
-<script src="./js/cost-calculator-engine.js?v=2.2.0"></script>
-<script src="./js/cost-calculator.js?v=2.2.0"></script>
+<script src="./js/site-shell.js?v=3.0.1"></script>
+<script src="./js/cost-calculator-engine.js?v=3.0.1"></script>
+<script src="./js/cost-calculator.js?v=3.0.1"></script>
 </body>
 </html>

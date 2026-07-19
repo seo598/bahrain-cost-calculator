@@ -10,7 +10,7 @@ if (!defined('ABSPATH')) {
 }
 
 if (!defined('FAHDAN_CALCULATOR_VERSION')) {
-    define('FAHDAN_CALCULATOR_VERSION', '2.2.0');
+    define('FAHDAN_CALCULATOR_VERSION', '3.0.1');
 }
 if (!defined('FAHDAN_CALCULATOR_DIR')) {
     define('FAHDAN_CALCULATOR_DIR', get_stylesheet_directory());
@@ -33,6 +33,12 @@ function fahdan_calculator_enqueue_assets() {
         [],
         FAHDAN_CALCULATOR_VERSION
     );
+    wp_enqueue_style(
+        'fahdan-cost-calculator-premium',
+        FAHDAN_CALCULATOR_URI . '/css/cost-calculator-premium.css',
+        ['fahdan-cost-calculator'],
+        FAHDAN_CALCULATOR_VERSION
+    );
     wp_enqueue_script(
         'fahdan-cost-calculator-engine',
         FAHDAN_CALCULATOR_URI . '/js/cost-calculator-engine.js',
@@ -52,7 +58,7 @@ function fahdan_calculator_enqueue_assets() {
         'ajaxUrl'                => admin_url('admin-ajax.php'),
         'nonce'                  => wp_create_nonce('fahdan_calculator_nonce'),
         'config'                 => fahdan_calculator_config(),
-        'visualUrl'              => FAHDAN_CALCULATOR_URI . '/js/cost-calculator-3d.js',
+        'visualUrl'              => FAHDAN_CALCULATOR_URI . '/js/cost-calculator-3d.js?ver=' . rawurlencode(FAHDAN_CALCULATOR_VERSION),
         'pdfLibraryUrl'          => 'https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js',
         'contactUrl'             => home_url('/contact/'),
         'privacyUrl'             => home_url('/privacy-policy/'),

@@ -46,7 +46,14 @@
         requestQuote: document.getElementById('ccRequestQuote'),
         downloadPdf: document.getElementById('ccDownloadPdf'),
         emailEstimate: document.getElementById('ccEmailEstimate'),
-        resultWhatsApp: document.getElementById('ccResultWhatsApp')
+        resultWhatsApp: document.getElementById('ccResultWhatsApp'),
+        panelProgress: document.getElementById('ccPanelProgress'),
+        panelProgressValue: document.getElementById('ccPanelProgressValue'),
+        panelStep: document.getElementById('ccPanelStep'),
+        panelStatus: document.getElementById('ccPanelStatus'),
+        configCompany: document.getElementById('ccConfigCompany'),
+        configOffice: document.getElementById('ccConfigOffice'),
+        configPackage: document.getElementById('ccConfigPackage')
     };
 
     function all(selector, scope) {
@@ -437,6 +444,15 @@
         els.renewal.textContent = money(result.annualRenewal);
         els.timeline.textContent = result.timeline;
         els.mobileTotal.textContent = money(result.total);
+        if (els.configCompany) {
+            els.configCompany.textContent = result.companyType.shortName || result.companyType.name;
+        }
+        if (els.configOffice) {
+            els.configOffice.textContent = result.office.name;
+        }
+        if (els.configPackage) {
+            els.configPackage.textContent = result.package.name + ' support';
+        }
         renderBreakdown();
         renderImpacts();
         renderVisualState();
@@ -495,6 +511,20 @@
         els.counter.textContent = 'Step ' + (currentStep + 1) + ' of ' + steps.length;
         els.percent.textContent = progress + '% complete';
         els.progressFill.style.width = progress + '%';
+        if (els.panelProgress) {
+            els.panelProgress.style.setProperty('--cc-progress', progress + '%');
+        }
+        if (els.panelProgressValue) {
+            els.panelProgressValue.textContent = progress;
+        }
+        if (els.panelStep) {
+            els.panelStep.textContent = currentStep === steps.length - 1
+                ? 'Blueprint complete'
+                : 'Decision ' + String(currentStep + 1).padStart(2, '0');
+        }
+        if (els.panelStatus) {
+            els.panelStatus.textContent = progressButtons[currentStep].querySelector('.cc-progress-name').textContent;
+        }
         els.back.hidden = currentStep === 0;
         els.formNav.hidden = false;
         els.next.hidden = currentStep === steps.length - 1;
@@ -877,7 +907,7 @@
         var name = document.getElementById('ccName').value.trim();
         var summary = engine.summaryText(config, result).split('\n');
 
-        doc.setFillColor(30, 27, 75);
+        doc.setFillColor(6, 47, 47);
         doc.rect(0, 0, pageWidth, 132, 'F');
         doc.setTextColor(255, 255, 255);
         doc.setFont('helvetica', 'bold');
@@ -887,7 +917,7 @@
         doc.text('Bahrain Company Formation Cost Estimate', margin, y + 34);
         doc.setFont('helvetica', 'normal');
         doc.setFontSize(9);
-        doc.setTextColor(202, 211, 255);
+        doc.setTextColor(177, 222, 217);
         doc.text('Indicative planning estimate · Configuration ' + config.version, margin, y + 55);
 
         y = 166;
@@ -895,24 +925,24 @@
             doc.setTextColor(100, 116, 139);
             doc.setFontSize(9);
             doc.text('Prepared for', margin, y);
-            doc.setTextColor(30, 27, 75);
+            doc.setTextColor(6, 47, 47);
             doc.setFont('helvetica', 'bold');
             doc.setFontSize(12);
             doc.text(name, margin, y + 16);
             y += 42;
         }
 
-        doc.setFillColor(241, 240, 251);
+        doc.setFillColor(231, 248, 245);
         doc.roundedRect(margin, y, pageWidth - (margin * 2), 76, 10, 10, 'F');
         doc.setTextColor(100, 116, 139);
         doc.setFont('helvetica', 'normal');
         doc.setFontSize(9);
         doc.text('ESTIMATED SETUP INVESTMENT', margin + 16, y + 20);
-        doc.setTextColor(91, 33, 182);
+        doc.setTextColor(0, 126, 120);
         doc.setFont('helvetica', 'bold');
         doc.setFontSize(25);
         doc.text(money(result.total), margin + 16, y + 50);
-        doc.setTextColor(30, 27, 75);
+        doc.setTextColor(6, 47, 47);
         doc.setFontSize(10);
         doc.text('Renewal: ' + money(result.annualRenewal), pageWidth - margin - 16, y + 29, { align: 'right' });
         doc.text(result.timeline, pageWidth - margin - 16, y + 47, { align: 'right' });
@@ -933,7 +963,7 @@
                 doc.setDrawColor(226, 232, 240);
                 doc.line(margin, y - 7, pageWidth - margin, y - 7);
                 doc.setFont('helvetica', 'bold');
-                doc.setTextColor(91, 33, 182);
+                doc.setTextColor(0, 126, 120);
             } else {
                 doc.setFont('helvetica', 'normal');
                 doc.setTextColor(71, 85, 105);

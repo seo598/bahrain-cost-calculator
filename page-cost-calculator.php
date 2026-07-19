@@ -26,26 +26,40 @@ $nationalities = explode('|', 'Afghanistan|Albania|Algeria|Andorra|Angola|Antigu
         <div class="container cc-hero-inner">
             <div class="cc-hero-copy">
                 <?php fahdan_calculator_breadcrumbs(); ?>
-                <div class="cc-trust-pill">
-                    <span class="cc-trust-dot" aria-hidden="true"></span>
-                    6,000+ companies formed in Bahrain
-                </div>
-                <h1 id="ccHeroTitle">Build a clear Bahrain company formation cost estimate</h1>
-                <p>See government, office, shareholder, visa and professional costs update as you make each selection—in BHD or USD.</p>
+                <span class="cc-hero-eyebrow"><i aria-hidden="true"></i>Bahrain formation intelligence</span>
+                <h1 id="ccHeroTitle">Map your Bahrain business <em>before you commit.</em></h1>
+                <p>Configure your company, understand the cost layers, and leave with an executive-ready estimate in BHD or USD.</p>
                 <div class="cc-hero-actions">
                     <a class="btn btn-primary" href="#company-cost-calculator" data-cc-start>
-                        Start your estimate <?php echo fahdan_calculator_icon('arrow-right'); ?>
+                        Build my estimate <?php echo fahdan_calculator_icon('arrow-right'); ?>
                     </a>
                     <a class="btn btn-outline" href="tel:<?php echo esc_attr($phone_href); ?>" data-cc-advisor>
                         <?php echo fahdan_calculator_icon('phone'); ?> Speak to an advisor
                     </a>
                 </div>
-                <p class="cc-hero-disclaimer">Indicative estimate for planning. Final costs and requirements are confirmed in an official written quotation.</p>
+                <div class="cc-hero-trust" aria-label="Calculator trust indicators">
+                    <span><?php echo fahdan_calculator_icon('check'); ?> 6,000+ companies formed</span>
+                    <span><?php echo fahdan_calculator_icon('shield'); ?> No details required</span>
+                    <span><?php echo fahdan_calculator_icon('document'); ?> Itemised output</span>
+                </div>
+                <p class="cc-hero-disclaimer">Indicative planning estimate. Final scope and costs are confirmed in writing.</p>
             </div>
-            <div class="cc-hero-proof" aria-label="Calculator benefits">
-                <div><strong>8</strong><span>guided steps</span></div>
-                <div><strong>Live</strong><span>itemised total</span></div>
-                <div><strong>BHD / USD</strong><span>currency view</span></div>
+            <div class="cc-hero-proof" aria-label="Interactive formation preview">
+                <div class="cc-console-topline"><span>Formation blueprint</span><span><i></i> Live model</span></div>
+                <div class="cc-orbit-model" aria-hidden="true">
+                    <span class="cc-orbit cc-orbit--one"></span>
+                    <span class="cc-orbit cc-orbit--two"></span>
+                    <span class="cc-orbit cc-orbit--three"></span>
+                    <span class="cc-orbit-core"><b>BH</b><small>Launch plan</small></span>
+                    <i class="cc-orbit-node cc-orbit-node--one"></i>
+                    <i class="cc-orbit-node cc-orbit-node--two"></i>
+                    <i class="cc-orbit-node cc-orbit-node--three"></i>
+                </div>
+                <div class="cc-console-signals">
+                    <div><span>Journey</span><strong>8 guided decisions</strong></div>
+                    <div><span>Output</span><strong>Setup + renewal</strong></div>
+                    <div><span>Privacy</span><strong>Estimate first</strong></div>
+                </div>
             </div>
         </div>
     </section>
@@ -63,9 +77,11 @@ $nationalities = explode('|', 'Afghanistan|Albania|Algeria|Andorra|Angola|Antigu
     <section class="cc-calculator-section" id="company-cost-calculator" aria-labelledby="ccCalculatorTitle">
         <div class="container">
             <div class="cc-section-intro">
-                <span class="section-label">Interactive estimate</span>
-                <h2 id="ccCalculatorTitle">Shape your Bahrain setup</h2>
-                <p>Your estimate is visible from the first step. Personal details are only needed if you choose to request an official quotation.</p>
+                <div>
+                    <span class="section-label">Formation workspace</span>
+                    <h2 id="ccCalculatorTitle">Build your setup, one decision at a time.</h2>
+                </div>
+                <p>Your numbers update instantly. Nothing is submitted until you explicitly request a written quotation.</p>
             </div>
 
             <nav class="cc-progress" aria-label="Calculator progress">
@@ -383,9 +399,14 @@ $nationalities = explode('|', 'Afghanistan|Albania|Algeria|Andorra|Angola|Antigu
 
                 <aside class="cc-estimate-panel" aria-label="Live estimate">
                     <div class="cc-estimate-card">
+                        <div class="cc-build-status">
+                            <div class="cc-build-progress" id="ccPanelProgress" aria-hidden="true"><span id="ccPanelProgressValue">13</span></div>
+                            <div><span id="ccPanelStep">Decision 01</span><strong id="ccPanelStatus">Legal structure</strong></div>
+                            <small>Formation map</small>
+                        </div>
                         <div class="cc-estimate-header">
                             <div>
-                                <span class="cc-eyebrow">Live estimate</span>
+                                <span class="cc-eyebrow">Live investment view</span>
                                 <div class="cc-currency-switch" id="ccCurrencySwitch" aria-label="Estimate currency">
                                     <button type="button" class="is-active" data-currency="BHD" aria-pressed="true">BHD</button>
                                     <button type="button" data-currency="USD" aria-pressed="false">USD</button>
@@ -398,6 +419,12 @@ $nationalities = explode('|', 'Afghanistan|Albania|Algeria|Andorra|Angola|Antigu
                             <small>Estimated setup investment</small>
                             <strong id="ccTotal">Complete the required selections</strong>
                             <span id="ccAlternateTotal"></span>
+                        </div>
+
+                        <div class="cc-config-snapshot" aria-label="Current selections">
+                            <span id="ccConfigCompany">WLL</span>
+                            <span id="ccConfigOffice">Business Center</span>
+                            <span id="ccConfigPackage">Executive</span>
                         </div>
 
                         <div class="cc-estimate-metrics">
@@ -413,8 +440,8 @@ $nationalities = explode('|', 'Afghanistan|Albania|Algeria|Andorra|Angola|Antigu
 
                         <figure class="cc-formation-visual" id="ccFormationVisual" aria-labelledby="ccVisualTitle">
                             <figcaption id="ccVisualTitle">
-                                <strong>Business Formation Tower</strong>
-                                <span>Each layer reflects a part of your selected setup.</span>
+                                <strong>Formation blueprint</strong>
+                                <span>Drag to inspect. Each layer responds to your choices.</span>
                             </figcaption>
                             <div class="cc-tower-scene" role="img" aria-label="Six-layer business formation structure showing completion of legal structure, activities, office, people, services and FAHDAN support">
                                 <div class="cc-tower" aria-hidden="true">

@@ -6,6 +6,7 @@ This package adds one page template and its supporting assets. It does not repla
    - `page-cost-calculator.php`
    - `config/cost-calculator.json`
    - `css/cost-calculator.css`
+   - `css/cost-calculator-premium.css`
    - `inc/cost-calculator.php`
    - `js/cost-calculator-engine.js`
    - `js/cost-calculator.js`
