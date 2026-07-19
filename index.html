@@ -1,739 +1,995 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Bahrain Company Formation Cost Calculator | Business Setup Bahrain</title>
-<meta name="description" content="Free Bahrain company formation cost calculator. Get a live, itemised setup estimate in BHD & USD in under 60 seconds — government fees, visas, office & packages. No sign-up.">
-<meta name="theme-color" content="#7C3AED">
-<meta property="og:title" content="Bahrain Company Formation Cost Calculator">
-<meta property="og:description" content="Get a live, itemised business-setup estimate in BHD & USD in under 60 seconds.">
-<meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧮</text></svg>">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@500;700&display=swap">
-<link rel="stylesheet" href="./style.css">
-</head><body class="js-anim">
-
-<header class="site-header scrolled" id="site-header"><div class="header-inner">
-  <a href="#" class="site-logo"><div class="logo-icon">B</div><div class="logo-text">Business Setup <span>Bahrain</span></div></a>
-  <nav class="main-nav"><a href="#">Home</a><a href="#">Services</a><a href="#">Pricing</a><a href="#">Contact</a></nav>
-  <div class="header-cta"><a href="#" class="nav-cta">Get Started <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/></svg></a></div>
-</div></header>
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Bahrain Company Formation Cost Calculator | FAHDAN</title>
+    <meta name="description" content="Build a live, itemised Bahrain company formation estimate in BHD or USD, including government fees, office, visas, services and renewal costs.">
+    <meta name="theme-color" content="#7c3aed">
+    <meta property="og:title" content="Bahrain Company Formation Cost Calculator">
+    <meta property="og:description" content="Estimate Bahrain company setup and annual renewal costs through an eight-step guided calculator.">
+    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@500;700&display=swap">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="./css/cost-calculator.css">
+</head>
+<body>
+<header class="site-header scrolled" id="site-header">
+    <div class="header-inner">
+        <a class="site-logo" href="https://fahdan.com/" aria-label="FAHDAN home"><span class="logo-icon">F</span><span class="logo-text">FAHDAN <span>Business Solutions</span></span></a>
+        <nav class="main-nav" aria-label="Primary"><a href="https://fahdan.com/">Home</a><a href="https://fahdan.com/company-formation/bahrain/">Company Formation</a><a href="https://fahdan.com/services/">Services</a><a href="https://fahdan.com/contact/">Contact</a></nav>
+        <div class="header-cta"><a class="nav-cta" href="https://fahdan.com/contact/">Speak to an advisor</a></div>
+    </div>
+</header>
 <main id="main">
-<section class="page-header cc-hero"><div class="container">
-  <nav class="breadcrumb"><a href="#">Home</a><span>/</span><span>Cost Calculator</span></nav>
-  <span class="section-label" style="justify-content:center;">Instant Estimate &bull; No Sign-Up</span>
-  <h1>Bahrain Company Formation<br><span class="gradient-text">Cost Calculator</span></h1>
-  <p>Answer five quick questions and watch your all-in setup cost build in real time &mdash; in Bahraini Dinar and US Dollars, with every government and professional fee itemised. No waiting until the end to see the number.</p>
-  <div class="cc-hero-stats" data-reveal="up">
-    <div><strong>3,000<span>+</span></strong><small>Companies formed</small></div>
-    <div><strong>18&ndash;20</strong><small>Working days</small></div>
-    <div><strong>100<span>%</span></strong><small>Foreign ownership</small></div>
-    <div><strong>0<span>%</span></strong><small>Personal income tax</small></div>
-  </div>
-</div></section>
 
-<section class="cc-section"><div class="container"><div class="cc-layout">
-  <div class="cc-main"><div class="cc-wizard" id="ccWizard">
-    <div class="cc-progress">
-      <div class="cc-progress-track"><span id="ccProgressFill"></span></div>
-      <ol class="cc-progress-steps" id="ccProgressSteps" aria-hidden="true">
-        <li data-goto="0"><span>1</span>Entity</li><li data-goto="1"><span>2</span>Activity &amp; office</li><li data-goto="2"><span>3</span>Visas</li><li data-goto="3"><span>4</span>Package</li><li data-goto="4"><span>5</span>Your quote</li>
-      </ol>
+<div id="main-content">
+    <section class="cc-hero" aria-labelledby="ccHeroTitle">
+        <div class="container cc-hero-inner">
+            <div class="cc-hero-copy">
+                <nav class="breadcrumb" aria-label="Breadcrumb"><a href="https://fahdan.com/">Home</a><span>/</span><span>Cost Calculator</span></nav>                <div class="cc-trust-pill">
+                    <span class="cc-trust-dot" aria-hidden="true"></span>
+                    3,000+ companies formed in Bahrain
+                </div>
+                <h1 id="ccHeroTitle">Build a clear Bahrain company formation cost estimate</h1>
+                <p>See government, office, shareholder, visa and professional costs update as you make each selection—in BHD or USD.</p>
+                <div class="cc-hero-actions">
+                    <a class="btn btn-primary" href="#company-cost-calculator" data-cc-start>
+                        Start your estimate <svg class="cc-inline-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg>                    </a>
+                    <a class="btn btn-outline" href="tel:+97133602509" data-cc-advisor>
+                        <svg class="cc-inline-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg> Speak to an advisor
+                    </a>
+                </div>
+                <p class="cc-hero-disclaimer">Indicative estimate for planning. Final costs and requirements are confirmed in an official written quotation.</p>
+            </div>
+            <div class="cc-hero-proof" aria-label="Calculator benefits">
+                <div><strong>8</strong><span>guided steps</span></div>
+                <div><strong>Live</strong><span>itemised total</span></div>
+                <div><strong>BHD / USD</strong><span>currency view</span></div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="cc-calculator-section" id="company-cost-calculator" aria-labelledby="ccCalculatorTitle">
+        <div class="container">
+            <div class="cc-section-intro">
+                <span class="section-label">Interactive estimate</span>
+                <h2 id="ccCalculatorTitle">Shape your Bahrain setup</h2>
+                <p>Your estimate is visible from the first step. Personal details are only needed if you choose to request an official quotation.</p>
+            </div>
+
+            <nav class="cc-progress" aria-label="Calculator progress">
+                <div class="cc-progress-meta">
+                    <span id="ccStepCounter">Step 1 of 8</span>
+                    <span id="ccProgressPercent">13% complete</span>
+                </div>
+                <div class="cc-progress-track" aria-hidden="true"><span id="ccProgressFill"></span></div>
+                <ol class="cc-progress-list">
+                                            <li>
+                            <button type="button" class="cc-progress-step is-current" data-progress-step="0" aria-current="step">
+                                <span class="cc-progress-number">01</span>
+                                <span class="cc-progress-name">Company</span>
+                            </button>
+                        </li>
+                                            <li>
+                            <button type="button" class="cc-progress-step" data-progress-step="1" disabled>
+                                <span class="cc-progress-number">02</span>
+                                <span class="cc-progress-name">Activities</span>
+                            </button>
+                        </li>
+                                            <li>
+                            <button type="button" class="cc-progress-step" data-progress-step="2" disabled>
+                                <span class="cc-progress-number">03</span>
+                                <span class="cc-progress-name">Office</span>
+                            </button>
+                        </li>
+                                            <li>
+                            <button type="button" class="cc-progress-step" data-progress-step="3" disabled>
+                                <span class="cc-progress-number">04</span>
+                                <span class="cc-progress-name">People</span>
+                            </button>
+                        </li>
+                                            <li>
+                            <button type="button" class="cc-progress-step" data-progress-step="4" disabled>
+                                <span class="cc-progress-number">05</span>
+                                <span class="cc-progress-name">Services</span>
+                            </button>
+                        </li>
+                                            <li>
+                            <button type="button" class="cc-progress-step" data-progress-step="5" disabled>
+                                <span class="cc-progress-number">06</span>
+                                <span class="cc-progress-name">Package</span>
+                            </button>
+                        </li>
+                                            <li>
+                            <button type="button" class="cc-progress-step" data-progress-step="6" disabled>
+                                <span class="cc-progress-number">07</span>
+                                <span class="cc-progress-name">Details</span>
+                            </button>
+                        </li>
+                                            <li>
+                            <button type="button" class="cc-progress-step" data-progress-step="7" disabled>
+                                <span class="cc-progress-number">08</span>
+                                <span class="cc-progress-name">Result</span>
+                            </button>
+                        </li>
+                                    </ol>
+            </nav>
+
+            <div class="cc-layout">
+                <div class="cc-workspace">
+                    <form id="ccForm" class="cc-form" novalidate>
+                        <div class="cc-announcer screen-reader-text" id="ccAnnouncer" role="status" aria-live="polite" aria-atomic="true"></div>
+
+                        <fieldset class="cc-step is-active" data-step="0" aria-labelledby="ccStepTitle0">
+                            <legend class="cc-step-heading" tabindex="-1">
+                                <span class="cc-step-kicker">Step 01 · Legal structure</span>
+                                <span class="cc-step-title" id="ccStepTitle0">What type of company are you setting up?</span>
+                                <span class="cc-step-intro">The current calculator does not change the price by legal structure. Your advisor will confirm structure-specific requirements.</span>
+                            </legend>
+                            <div class="cc-option-grid cc-option-grid--company" role="radiogroup" aria-label="Company type">
+                                                                    <label class="cc-option-card">
+                                        <input type="radio" name="companyType" value="wll" checked>
+                                        <span class="cc-option-card-inner">
+                                            <span class="cc-option-icon" aria-hidden="true"><svg class="cc-inline-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                                            <span class="cc-option-copy">
+                                                <strong>WLL – With Limited Liability</strong>
+                                                <span class="cc-option-badge">Common choice</span>
+                                                <small>A common Bahrain structure that limits shareholder liability to the value of their shares and can suit many trading, consultancy and service activities.</small>
+                                            </span>
+                                            <span class="cc-option-check" aria-hidden="true"><svg class="cc-inline-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                                        </span>
+                                    </label>
+                                                                    <label class="cc-option-card">
+                                        <input type="radio" name="companyType" value="bsc" >
+                                        <span class="cc-option-card-inner">
+                                            <span class="cc-option-icon" aria-hidden="true"><svg class="cc-inline-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                                            <span class="cc-option-copy">
+                                                <strong>BSC – Closed or Open Company</strong>
+                                                <span class="cc-option-badge">Complex structure</span>
+                                                <small>Typically used for larger capital ventures, with additional governance and disclosure requirements. The existing calculator notes minimum capital of BHD 250,000 and above.</small>
+                                            </span>
+                                            <span class="cc-option-check" aria-hidden="true"><svg class="cc-inline-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                                        </span>
+                                    </label>
+                                                                    <label class="cc-option-card">
+                                        <input type="radio" name="companyType" value="branch" >
+                                        <span class="cc-option-card-inner">
+                                            <span class="cc-option-icon" aria-hidden="true"><svg class="cc-inline-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                                            <span class="cc-option-copy">
+                                                <strong>Branch of a Foreign Company</strong>
+                                                <span class="cc-option-badge">Foreign parent</span>
+                                                <small>Allows a foreign parent company to operate in Bahrain under its existing legal identity.</small>
+                                            </span>
+                                            <span class="cc-option-check" aria-hidden="true"><svg class="cc-inline-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                                        </span>
+                                    </label>
+                                                                    <label class="cc-option-card">
+                                        <input type="radio" name="companyType" value="partnership" >
+                                        <span class="cc-option-card-inner">
+                                            <span class="cc-option-icon" aria-hidden="true"><svg class="cc-inline-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                                            <span class="cc-option-copy">
+                                                <strong>Partnership Company</strong>
+                                                <span class="cc-option-badge">Two or more partners</span>
+                                                <small>Formed between partners who share liability and profits according to the partnership agreement.</small>
+                                            </span>
+                                            <span class="cc-option-check" aria-hidden="true"><svg class="cc-inline-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                                        </span>
+                                    </label>
+                                                                    <label class="cc-option-card">
+                                        <input type="radio" name="companyType" value="rep" >
+                                        <span class="cc-option-card-inner">
+                                            <span class="cc-option-icon" aria-hidden="true"><svg class="cc-inline-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                                            <span class="cc-option-copy">
+                                                <strong>Representative Office</strong>
+                                                <span class="cc-option-badge">Non-trading presence</span>
+                                                <small>May promote the parent company&#039;s business but cannot engage in direct commercial trading activity.</small>
+                                            </span>
+                                            <span class="cc-option-check" aria-hidden="true"><svg class="cc-inline-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                                        </span>
+                                    </label>
+                                                            </div>
+                        </fieldset>
+
+                        <fieldset class="cc-step" data-step="1" aria-labelledby="ccStepTitle1" hidden>
+                            <legend class="cc-step-heading" tabindex="-1">
+                                <span class="cc-step-kicker">Step 02 · Business activities</span>
+                                <span class="cc-step-title" id="ccStepTitle1">Which activities describe your business?</span>
+                                <span class="cc-step-intro">Select the closest categories and set the total number of licensed activities. The first 3 use the existing base licence fee; each additional activity adds BHD 100.</span>
+                            </legend>
+
+                            <div class="cc-activity-toolbar">
+                                <div class="cc-search-field">
+                                    <label for="ccActivitySearch">Search activity categories</label>
+                                    <input type="search" id="ccActivitySearch" placeholder="Search trading, IT, healthcare…" autocomplete="off">
+                                </div>
+                                <div class="cc-quantity-field">
+                                    <span class="cc-control-label" id="ccActivityCountLabel">Licensed activity count</span>
+                                    <div class="cc-quantity" data-quantity="activityCount">
+                                        <button type="button" data-quantity-action="decrease" aria-label="Decrease licensed activity count">−</button>
+                                        <input type="number" id="ccActivityCount" name="activityCount" value="1" min="1" max="10" inputmode="numeric" aria-labelledby="ccActivityCountLabel">
+                                        <button type="button" data-quantity-action="increase" aria-label="Increase licensed activity count">+</button>
+                                    </div>
+                                    <small id="ccActivityFeeNote" aria-live="polite"></small>
+                                </div>
+                            </div>
+
+                            <div class="cc-activity-grid" id="ccActivityGrid">
+                                                                    <label class="cc-activity-card" data-activity-search="trading requires 1% gcc national shareholder">
+                                        <input type="checkbox" name="selectedActivities[]" value="trading">
+                                        <span>
+                                            <strong>Trading</strong>
+                                            <small>Requires 1% GCC national shareholder</small>
+                                        </span>
+                                        <span class="cc-activity-check" aria-hidden="true"><svg class="cc-inline-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                                    </label>
+                                                                    <label class="cc-activity-card" data-activity-search="restaurant requires 1% gcc national shareholder">
+                                        <input type="checkbox" name="selectedActivities[]" value="restaurant">
+                                        <span>
+                                            <strong>Restaurant</strong>
+                                            <small>Requires 1% GCC national shareholder</small>
+                                        </span>
+                                        <span class="cc-activity-check" aria-hidden="true"><svg class="cc-inline-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                                    </label>
+                                                                    <label class="cc-activity-card" data-activity-search="construction requires 51% gcc national shareholder">
+                                        <input type="checkbox" name="selectedActivities[]" value="construction">
+                                        <span>
+                                            <strong>Construction</strong>
+                                            <small>Requires 51% GCC national shareholder</small>
+                                        </span>
+                                        <span class="cc-activity-check" aria-hidden="true"><svg class="cc-inline-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                                    </label>
+                                                                    <label class="cc-activity-card" data-activity-search="trading outside bahrain 100% foreign ownership">
+                                        <input type="checkbox" name="selectedActivities[]" value="trading_outside_bahrain">
+                                        <span>
+                                            <strong>Trading Outside Bahrain</strong>
+                                            <small>100% foreign ownership</small>
+                                        </span>
+                                        <span class="cc-activity-check" aria-hidden="true"><svg class="cc-inline-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                                    </label>
+                                                                    <label class="cc-activity-card" data-activity-search="services &amp; consultancy 100% foreign ownership">
+                                        <input type="checkbox" name="selectedActivities[]" value="services_consultancy">
+                                        <span>
+                                            <strong>Services &amp; Consultancy</strong>
+                                            <small>100% foreign ownership</small>
+                                        </span>
+                                        <span class="cc-activity-check" aria-hidden="true"><svg class="cc-inline-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                                    </label>
+                                                                    <label class="cc-activity-card" data-activity-search="healthcare 100% foreign ownership">
+                                        <input type="checkbox" name="selectedActivities[]" value="healthcare">
+                                        <span>
+                                            <strong>Healthcare</strong>
+                                            <small>100% foreign ownership</small>
+                                        </span>
+                                        <span class="cc-activity-check" aria-hidden="true"><svg class="cc-inline-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                                    </label>
+                                                                    <label class="cc-activity-card" data-activity-search="real estate 100% foreign ownership">
+                                        <input type="checkbox" name="selectedActivities[]" value="real_estate">
+                                        <span>
+                                            <strong>Real Estate</strong>
+                                            <small>100% foreign ownership</small>
+                                        </span>
+                                        <span class="cc-activity-check" aria-hidden="true"><svg class="cc-inline-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                                    </label>
+                                                                    <label class="cc-activity-card" data-activity-search="offshore construction 100% foreign ownership">
+                                        <input type="checkbox" name="selectedActivities[]" value="offshore_construction">
+                                        <span>
+                                            <strong>Offshore Construction</strong>
+                                            <small>100% foreign ownership</small>
+                                        </span>
+                                        <span class="cc-activity-check" aria-hidden="true"><svg class="cc-inline-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                                    </label>
+                                                                    <label class="cc-activity-card" data-activity-search="it consultancy &amp; services 100% foreign ownership">
+                                        <input type="checkbox" name="selectedActivities[]" value="it_consultancy_services">
+                                        <span>
+                                            <strong>IT Consultancy &amp; Services</strong>
+                                            <small>100% foreign ownership</small>
+                                        </span>
+                                        <span class="cc-activity-check" aria-hidden="true"><svg class="cc-inline-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                                    </label>
+                                                                    <label class="cc-activity-card" data-activity-search="transportation requires 1% gcc national shareholder">
+                                        <input type="checkbox" name="selectedActivities[]" value="transportation">
+                                        <span>
+                                            <strong>Transportation</strong>
+                                            <small>Requires 1% GCC national shareholder</small>
+                                        </span>
+                                        <span class="cc-activity-check" aria-hidden="true"><svg class="cc-inline-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                                    </label>
+                                                                    <label class="cc-activity-card" data-activity-search="shipping operation 100% foreign ownership">
+                                        <input type="checkbox" name="selectedActivities[]" value="shipping_operation">
+                                        <span>
+                                            <strong>Shipping Operation</strong>
+                                            <small>100% foreign ownership</small>
+                                        </span>
+                                        <span class="cc-activity-check" aria-hidden="true"><svg class="cc-inline-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                                    </label>
+                                                                    <label class="cc-activity-card" data-activity-search="shipping agent requires 51% gcc national shareholder">
+                                        <input type="checkbox" name="selectedActivities[]" value="shipping_agent">
+                                        <span>
+                                            <strong>Shipping Agent</strong>
+                                            <small>Requires 51% GCC national shareholder</small>
+                                        </span>
+                                        <span class="cc-activity-check" aria-hidden="true"><svg class="cc-inline-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                                    </label>
+                                                            </div>
+                            <p class="cc-empty-state" id="ccActivityEmpty" hidden>No activity categories match that search.</p>
+                            <div class="cc-regulatory-note" id="ccGccNotice" hidden>
+                                <svg class="cc-inline-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg>                                <p><strong>Ownership condition selected.</strong> One or more chosen categories has an existing GCC-shareholder note. Treat this as an early indicator; FAHDAN will confirm the exact requirement with the relevant authority.</p>
+                            </div>
+                        </fieldset>
+
+                        <fieldset class="cc-step" data-step="2" aria-labelledby="ccStepTitle2" hidden>
+                            <legend class="cc-step-heading" tabindex="-1">
+                                <span class="cc-step-kicker">Step 03 · Office</span>
+                                <span class="cc-step-title" id="ccStepTitle2">Choose an office arrangement</span>
+                                <span class="cc-step-intro">Monthly office rates are annualised in the estimate, matching the current calculator. Availability and final lease terms require confirmation.</span>
+                            </legend>
+                            <div class="cc-option-grid cc-option-grid--office" role="radiogroup" aria-label="Office arrangement">
+                                                                    <label class="cc-option-card cc-option-card--compact">
+                                        <input type="radio" name="officeId" value="warehouse" >
+                                        <span class="cc-option-card-inner">
+                                            <span class="cc-option-icon" aria-hidden="true"><svg class="cc-inline-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                                            <span class="cc-option-copy">
+                                                <strong>Warehouse</strong>
+                                                <small>Starting from BHD 350/month</small>
+                                                <span class="cc-cost-impact" data-office-impact="warehouse"></span>
+                                            </span>
+                                            <span class="cc-option-check" aria-hidden="true"><svg class="cc-inline-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                                        </span>
+                                    </label>
+                                                                    <label class="cc-option-card cc-option-card--compact">
+                                        <input type="radio" name="officeId" value="business_center" checked>
+                                        <span class="cc-option-card-inner">
+                                            <span class="cc-option-icon" aria-hidden="true"><svg class="cc-inline-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                                            <span class="cc-option-copy">
+                                                <strong>Business Center</strong>
+                                                <small>BHD 80/month</small>
+                                                <span class="cc-cost-impact" data-office-impact="business_center"></span>
+                                            </span>
+                                            <span class="cc-option-check" aria-hidden="true"><svg class="cc-inline-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                                        </span>
+                                    </label>
+                                                                    <label class="cc-option-card cc-option-card--compact">
+                                        <input type="radio" name="officeId" value="incubator" >
+                                        <span class="cc-option-card-inner">
+                                            <span class="cc-option-icon" aria-hidden="true"><svg class="cc-inline-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                                            <span class="cc-option-copy">
+                                                <strong>Incubator</strong>
+                                                <small>BHD 80/month</small>
+                                                <span class="cc-cost-impact" data-office-impact="incubator"></span>
+                                            </span>
+                                            <span class="cc-option-check" aria-hidden="true"><svg class="cc-inline-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                                        </span>
+                                    </label>
+                                                                    <label class="cc-option-card cc-option-card--compact">
+                                        <input type="radio" name="officeId" value="private_office" >
+                                        <span class="cc-option-card-inner">
+                                            <span class="cc-option-icon" aria-hidden="true"><svg class="cc-inline-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                                            <span class="cc-option-copy">
+                                                <strong>Private Office Space</strong>
+                                                <small>BHD 250/month</small>
+                                                <span class="cc-cost-impact" data-office-impact="private_office"></span>
+                                            </span>
+                                            <span class="cc-option-check" aria-hidden="true"><svg class="cc-inline-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                                        </span>
+                                    </label>
+                                                                    <label class="cc-option-card cc-option-card--compact">
+                                        <input type="radio" name="officeId" value="shop" >
+                                        <span class="cc-option-card-inner">
+                                            <span class="cc-option-icon" aria-hidden="true"><svg class="cc-inline-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                                            <span class="cc-option-copy">
+                                                <strong>Shop</strong>
+                                                <small>BHD 400/month</small>
+                                                <span class="cc-cost-impact" data-office-impact="shop"></span>
+                                            </span>
+                                            <span class="cc-option-check" aria-hidden="true"><svg class="cc-inline-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                                        </span>
+                                    </label>
+                                                                    <label class="cc-option-card cc-option-card--compact">
+                                        <input type="radio" name="officeId" value="virtual" >
+                                        <span class="cc-option-card-inner">
+                                            <span class="cc-option-icon" aria-hidden="true"><svg class="cc-inline-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                                            <span class="cc-option-copy">
+                                                <strong>Virtual Office</strong>
+                                                <small>BHD 400 per annum</small>
+                                                <span class="cc-cost-impact" data-office-impact="virtual"></span>
+                                            </span>
+                                            <span class="cc-option-check" aria-hidden="true"><svg class="cc-inline-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                                        </span>
+                                    </label>
+                                                            </div>
+                        </fieldset>
+
+                        <fieldset class="cc-step" data-step="3" aria-labelledby="ccStepTitle3" hidden>
+                            <legend class="cc-step-heading" tabindex="-1">
+                                <span class="cc-step-kicker">Step 04 · People</span>
+                                <span class="cc-step-title" id="ccStepTitle3">How many people should the estimate cover?</span>
+                                <span class="cc-step-intro">The existing calculator applies BHD 250 per shareholder and BHD 250 per employee visa.</span>
+                            </legend>
+                            <div class="cc-people-grid">
+                                <div class="cc-number-card">
+                                    <span class="cc-option-icon" aria-hidden="true"><svg class="cc-inline-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                                    <div>
+                                        <label id="ccShareholderLabel" for="ccShareholders">Company shareholders</label>
+                                        <p>Shareholder-related setup cost</p>
+                                    </div>
+                                    <div class="cc-quantity" data-quantity="shareholders">
+                                        <button type="button" data-quantity-action="decrease" aria-label="Decrease shareholder count">−</button>
+                                        <input type="number" id="ccShareholders" name="shareholders" value="1" min="1" max="10" inputmode="numeric" aria-labelledby="ccShareholderLabel">
+                                        <button type="button" data-quantity-action="increase" aria-label="Increase shareholder count">+</button>
+                                    </div>
+                                    <strong class="cc-number-impact" id="ccShareholderImpact"></strong>
+                                </div>
+                                <div class="cc-number-card">
+                                    <span class="cc-option-icon" aria-hidden="true"><svg class="cc-inline-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                                    <div>
+                                        <label id="ccVisaLabel" for="ccVisas">Employee visas</label>
+                                        <p>Employee visa processing</p>
+                                    </div>
+                                    <div class="cc-quantity" data-quantity="visas">
+                                        <button type="button" data-quantity-action="decrease" aria-label="Decrease employee visa count">−</button>
+                                        <input type="number" id="ccVisas" name="visas" value="0" min="0" max="10" inputmode="numeric" aria-labelledby="ccVisaLabel">
+                                        <button type="button" data-quantity-action="increase" aria-label="Increase employee visa count">+</button>
+                                    </div>
+                                    <strong class="cc-number-impact" id="ccVisaImpact"></strong>
+                                </div>
+                            </div>
+                        </fieldset>
+
+                        <fieldset class="cc-step" data-step="4" aria-labelledby="ccStepTitle4" hidden>
+                            <legend class="cc-step-heading" tabindex="-1">
+                                <span class="cc-step-kicker">Step 05 · Additional services</span>
+                                <span class="cc-step-title" id="ccStepTitle4">Add only the support you need</span>
+                                <span class="cc-step-intro">Each service clearly shows whether it changes this estimate, changes the timeline, or requires a separate quotation.</span>
+                            </legend>
+                            <div class="cc-service-grid">
+                                                                    <label class="cc-service-card">
+                                        <input type="checkbox" name="services[]" value="bank">
+                                        <span class="cc-service-switch" aria-hidden="true"></span>
+                                        <span class="cc-service-copy">
+                                            <strong>Corporate bank account assistance</strong>
+                                            <small>Adds banking assistance to the setup journey and extends the existing timeline estimate.</small>
+                                        </span>
+                                        <span class="cc-service-price cc-status-timeline-only">Timeline impact only</span>
+                                    </label>
+                                                                    <label class="cc-service-card">
+                                        <input type="checkbox" name="services[]" value="vat">
+                                        <span class="cc-service-switch" aria-hidden="true"></span>
+                                        <span class="cc-service-copy">
+                                            <strong>VAT registration</strong>
+                                            <small>Adds the fee used by the existing calculator to the initial estimate.</small>
+                                        </span>
+                                        <span class="cc-service-price cc-status-one-time">BHD 40</span>
+                                    </label>
+                                                                    <label class="cc-service-card">
+                                        <input type="checkbox" name="services[]" value="accounting">
+                                        <span class="cc-service-switch" aria-hidden="true"></span>
+                                        <span class="cc-service-copy">
+                                            <strong>Accounting support</strong>
+                                            <small>Accounting requirements and ongoing scope are confirmed separately.</small>
+                                        </span>
+                                        <span class="cc-service-price cc-status-quoted-separately">Quoted separately</span>
+                                    </label>
+                                                                    <label class="cc-service-card">
+                                        <input type="checkbox" name="services[]" value="trademark">
+                                        <span class="cc-service-switch" aria-hidden="true"></span>
+                                        <span class="cc-service-copy">
+                                            <strong>Trademark registration</strong>
+                                            <small>Trademark scope and class requirements are confirmed separately.</small>
+                                        </span>
+                                        <span class="cc-service-price cc-status-quoted-separately">Quoted separately</span>
+                                    </label>
+                                                            </div>
+                        </fieldset>
+
+                        <fieldset class="cc-step" data-step="5" aria-labelledby="ccStepTitle5" hidden>
+                            <legend class="cc-step-heading" tabindex="-1">
+                                <span class="cc-step-kicker">Step 06 · FAHDAN support</span>
+                                <span class="cc-step-title" id="ccStepTitle5">Choose a professional service package</span>
+                                <span class="cc-step-intro">Package fees are one-time professional fees. Government and office costs remain itemised separately.</span>
+                            </legend>
+                            <div class="cc-package-grid" role="radiogroup" aria-label="Professional service package">
+                                                                    <label class="cc-package-card">
+                                        <input type="radio" name="packageId" value="essential" >
+                                        <span class="cc-package-card-inner">
+                                                                                        <span class="cc-package-check" aria-hidden="true"><svg class="cc-inline-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                                            <strong>Essential</strong>
+                                            <span class="cc-package-price">BHD 350</span>
+                                            <small>Core incorporation filing and government liaison.</small>
+                                            <span class="cc-package-impact" data-package-impact="essential"></span>
+                                        </span>
+                                    </label>
+                                                                    <label class="cc-package-card">
+                                        <input type="radio" name="packageId" value="professional" >
+                                        <span class="cc-package-card-inner">
+                                                                                        <span class="cc-package-check" aria-hidden="true"><svg class="cc-inline-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                                            <strong>Professional</strong>
+                                            <span class="cc-package-price">BHD 500</span>
+                                            <small>Incorporation plus expanded documentation support.</small>
+                                            <span class="cc-package-impact" data-package-impact="professional"></span>
+                                        </span>
+                                    </label>
+                                                                    <label class="cc-package-card">
+                                        <input type="radio" name="packageId" value="enterprise" >
+                                        <span class="cc-package-card-inner">
+                                                                                        <span class="cc-package-check" aria-hidden="true"><svg class="cc-inline-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                                            <strong>Enterprise</strong>
+                                            <span class="cc-package-price">BHD 600</span>
+                                            <small>Dedicated case handling for multi-activity setups.</small>
+                                            <span class="cc-package-impact" data-package-impact="enterprise"></span>
+                                        </span>
+                                    </label>
+                                                                    <label class="cc-package-card">
+                                        <input type="radio" name="packageId" value="executive" checked>
+                                        <span class="cc-package-card-inner">
+                                            <span class="cc-recommended">Recommended</span>                                            <span class="cc-package-check" aria-hidden="true"><svg class="cc-inline-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                                            <strong>Executive</strong>
+                                            <span class="cc-package-price">BHD 750</span>
+                                            <small>Priority processing with full advisory support.</small>
+                                            <span class="cc-package-impact" data-package-impact="executive"></span>
+                                        </span>
+                                    </label>
+                                                                    <label class="cc-package-card">
+                                        <input type="radio" name="packageId" value="premier" >
+                                        <span class="cc-package-card-inner">
+                                                                                        <span class="cc-package-check" aria-hidden="true"><svg class="cc-inline-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                                            <strong>Premier</strong>
+                                            <span class="cc-package-price">BHD 1,200</span>
+                                            <small>White-glove service across formation, banking and compliance.</small>
+                                            <span class="cc-package-impact" data-package-impact="premier"></span>
+                                        </span>
+                                    </label>
+                                                            </div>
+                        </fieldset>
+
+                        <fieldset class="cc-step" data-step="6" aria-labelledby="ccStepTitle6" hidden>
+                            <legend class="cc-step-heading" tabindex="-1">
+                                <span class="cc-step-kicker">Step 07 · Optional contact details</span>
+                                <span class="cc-step-title" id="ccStepTitle6">Save time if you want an official quotation</span>
+                                <span class="cc-step-intro">You can view and download the full estimate without sharing personal details. Complete these fields only if you want FAHDAN to contact you.</span>
+                            </legend>
+                            <div class="cc-contact-grid">
+                                <div class="cc-field">
+                                    <label for="ccName">Full name <span>Required for quotation</span></label>
+                                    <input type="text" id="ccName" name="name" autocomplete="name" maxlength="120" aria-describedby="ccNameError">
+                                    <small class="cc-error" id="ccNameError"></small>
+                                </div>
+                                <div class="cc-field">
+                                    <label for="ccEmail">Email address <span>Required for quotation</span></label>
+                                    <input type="email" id="ccEmail" name="email" autocomplete="email" maxlength="160" aria-describedby="ccEmailError">
+                                    <small class="cc-error" id="ccEmailError"></small>
+                                </div>
+                                <div class="cc-field">
+                                    <label for="ccPhone">International phone <span>Required for quotation</span></label>
+                                    <input type="tel" id="ccPhone" name="phone" autocomplete="tel" inputmode="tel" placeholder="+973 1234 5678" maxlength="24" aria-describedby="ccPhoneHint ccPhoneError">
+                                    <small id="ccPhoneHint">Include the country code, beginning with +.</small>
+                                    <small class="cc-error" id="ccPhoneError"></small>
+                                </div>
+                                <div class="cc-field">
+                                    <label for="ccNationality">Nationality <span>Optional</span></label>
+                                    <input type="text" id="ccNationality" name="nationality" list="ccNationalityOptions" autocomplete="country-name" maxlength="100" placeholder="Start typing a country">
+                                    <datalist id="ccNationalityOptions">
+                                                                                    <option value="Afghanistan">
+                                                                                    <option value="Albania">
+                                                                                    <option value="Algeria">
+                                                                                    <option value="Andorra">
+                                                                                    <option value="Angola">
+                                                                                    <option value="Antigua and Barbuda">
+                                                                                    <option value="Argentina">
+                                                                                    <option value="Armenia">
+                                                                                    <option value="Australia">
+                                                                                    <option value="Austria">
+                                                                                    <option value="Azerbaijan">
+                                                                                    <option value="Bahamas">
+                                                                                    <option value="Bahrain">
+                                                                                    <option value="Bangladesh">
+                                                                                    <option value="Barbados">
+                                                                                    <option value="Belarus">
+                                                                                    <option value="Belgium">
+                                                                                    <option value="Belize">
+                                                                                    <option value="Benin">
+                                                                                    <option value="Bhutan">
+                                                                                    <option value="Bolivia">
+                                                                                    <option value="Bosnia and Herzegovina">
+                                                                                    <option value="Botswana">
+                                                                                    <option value="Brazil">
+                                                                                    <option value="Brunei">
+                                                                                    <option value="Bulgaria">
+                                                                                    <option value="Burkina Faso">
+                                                                                    <option value="Burundi">
+                                                                                    <option value="Cabo Verde">
+                                                                                    <option value="Cambodia">
+                                                                                    <option value="Cameroon">
+                                                                                    <option value="Canada">
+                                                                                    <option value="Central African Republic">
+                                                                                    <option value="Chad">
+                                                                                    <option value="Chile">
+                                                                                    <option value="China">
+                                                                                    <option value="Colombia">
+                                                                                    <option value="Comoros">
+                                                                                    <option value="Costa Rica">
+                                                                                    <option value="Croatia">
+                                                                                    <option value="Cuba">
+                                                                                    <option value="Cyprus">
+                                                                                    <option value="Czech Republic">
+                                                                                    <option value="Democratic Republic of the Congo">
+                                                                                    <option value="Denmark">
+                                                                                    <option value="Djibouti">
+                                                                                    <option value="Dominica">
+                                                                                    <option value="Dominican Republic">
+                                                                                    <option value="Ecuador">
+                                                                                    <option value="Egypt">
+                                                                                    <option value="El Salvador">
+                                                                                    <option value="Equatorial Guinea">
+                                                                                    <option value="Eritrea">
+                                                                                    <option value="Estonia">
+                                                                                    <option value="Eswatini">
+                                                                                    <option value="Ethiopia">
+                                                                                    <option value="Fiji">
+                                                                                    <option value="Finland">
+                                                                                    <option value="France">
+                                                                                    <option value="Gabon">
+                                                                                    <option value="Gambia">
+                                                                                    <option value="Georgia">
+                                                                                    <option value="Germany">
+                                                                                    <option value="Ghana">
+                                                                                    <option value="Greece">
+                                                                                    <option value="Grenada">
+                                                                                    <option value="Guatemala">
+                                                                                    <option value="Guinea">
+                                                                                    <option value="Guinea-Bissau">
+                                                                                    <option value="Guyana">
+                                                                                    <option value="Haiti">
+                                                                                    <option value="Honduras">
+                                                                                    <option value="Hungary">
+                                                                                    <option value="Iceland">
+                                                                                    <option value="India">
+                                                                                    <option value="Indonesia">
+                                                                                    <option value="Iran">
+                                                                                    <option value="Iraq">
+                                                                                    <option value="Ireland">
+                                                                                    <option value="Italy">
+                                                                                    <option value="Ivory Coast">
+                                                                                    <option value="Jamaica">
+                                                                                    <option value="Japan">
+                                                                                    <option value="Jordan">
+                                                                                    <option value="Kazakhstan">
+                                                                                    <option value="Kenya">
+                                                                                    <option value="Kiribati">
+                                                                                    <option value="Kuwait">
+                                                                                    <option value="Kyrgyzstan">
+                                                                                    <option value="Laos">
+                                                                                    <option value="Latvia">
+                                                                                    <option value="Lebanon">
+                                                                                    <option value="Lesotho">
+                                                                                    <option value="Liberia">
+                                                                                    <option value="Libya">
+                                                                                    <option value="Liechtenstein">
+                                                                                    <option value="Lithuania">
+                                                                                    <option value="Luxembourg">
+                                                                                    <option value="Madagascar">
+                                                                                    <option value="Malawi">
+                                                                                    <option value="Malaysia">
+                                                                                    <option value="Maldives">
+                                                                                    <option value="Mali">
+                                                                                    <option value="Malta">
+                                                                                    <option value="Marshall Islands">
+                                                                                    <option value="Mauritania">
+                                                                                    <option value="Mauritius">
+                                                                                    <option value="Mexico">
+                                                                                    <option value="Micronesia">
+                                                                                    <option value="Moldova">
+                                                                                    <option value="Monaco">
+                                                                                    <option value="Mongolia">
+                                                                                    <option value="Montenegro">
+                                                                                    <option value="Morocco">
+                                                                                    <option value="Mozambique">
+                                                                                    <option value="Myanmar">
+                                                                                    <option value="Namibia">
+                                                                                    <option value="Nauru">
+                                                                                    <option value="Nepal">
+                                                                                    <option value="Netherlands">
+                                                                                    <option value="New Zealand">
+                                                                                    <option value="Nicaragua">
+                                                                                    <option value="Niger">
+                                                                                    <option value="Nigeria">
+                                                                                    <option value="North Macedonia">
+                                                                                    <option value="Norway">
+                                                                                    <option value="Oman">
+                                                                                    <option value="Pakistan">
+                                                                                    <option value="Palau">
+                                                                                    <option value="Palestine">
+                                                                                    <option value="Panama">
+                                                                                    <option value="Papua New Guinea">
+                                                                                    <option value="Paraguay">
+                                                                                    <option value="Peru">
+                                                                                    <option value="Philippines">
+                                                                                    <option value="Poland">
+                                                                                    <option value="Portugal">
+                                                                                    <option value="Qatar">
+                                                                                    <option value="Republic of the Congo">
+                                                                                    <option value="Romania">
+                                                                                    <option value="Rwanda">
+                                                                                    <option value="Saint Kitts and Nevis">
+                                                                                    <option value="Saint Lucia">
+                                                                                    <option value="Saint Vincent and the Grenadines">
+                                                                                    <option value="Samoa">
+                                                                                    <option value="San Marino">
+                                                                                    <option value="Sao Tome and Principe">
+                                                                                    <option value="Saudi Arabia">
+                                                                                    <option value="Senegal">
+                                                                                    <option value="Serbia">
+                                                                                    <option value="Seychelles">
+                                                                                    <option value="Sierra Leone">
+                                                                                    <option value="Singapore">
+                                                                                    <option value="Slovakia">
+                                                                                    <option value="Slovenia">
+                                                                                    <option value="Solomon Islands">
+                                                                                    <option value="Somalia">
+                                                                                    <option value="South Africa">
+                                                                                    <option value="South Korea">
+                                                                                    <option value="South Sudan">
+                                                                                    <option value="Spain">
+                                                                                    <option value="Sri Lanka">
+                                                                                    <option value="Sudan">
+                                                                                    <option value="Suriname">
+                                                                                    <option value="Sweden">
+                                                                                    <option value="Switzerland">
+                                                                                    <option value="Syria">
+                                                                                    <option value="Taiwan">
+                                                                                    <option value="Tajikistan">
+                                                                                    <option value="Tanzania">
+                                                                                    <option value="Thailand">
+                                                                                    <option value="Timor-Leste">
+                                                                                    <option value="Togo">
+                                                                                    <option value="Tonga">
+                                                                                    <option value="Trinidad and Tobago">
+                                                                                    <option value="Tunisia">
+                                                                                    <option value="Turkey">
+                                                                                    <option value="Turkmenistan">
+                                                                                    <option value="Tuvalu">
+                                                                                    <option value="Uganda">
+                                                                                    <option value="Ukraine">
+                                                                                    <option value="United Arab Emirates">
+                                                                                    <option value="United Kingdom">
+                                                                                    <option value="United States">
+                                                                                    <option value="Uruguay">
+                                                                                    <option value="Uzbekistan">
+                                                                                    <option value="Vanuatu">
+                                                                                    <option value="Vatican City">
+                                                                                    <option value="Venezuela">
+                                                                                    <option value="Vietnam">
+                                                                                    <option value="Yemen">
+                                                                                    <option value="Zambia">
+                                                                                    <option value="Zimbabwe">
+                                                                            </datalist>
+                                </div>
+                                <div class="cc-field cc-field--wide">
+                                    <label for="ccStartTimeline">When would you like to start? <span>Optional</span></label>
+                                    <select id="ccStartTimeline" name="start_timeline">
+                                        <option value="">Select a timeframe</option>
+                                        <option value="Immediately">Immediately</option>
+                                        <option value="Within one month">Within one month</option>
+                                        <option value="Within three months">Within three months</option>
+                                        <option value="Researching options">Researching options</option>
+                                    </select>
+                                </div>
+                                <div class="cc-field cc-field--wide">
+                                    <label for="ccNotes">Notes for your advisor <span>Optional</span></label>
+                                    <textarea id="ccNotes" name="notes" rows="4" maxlength="2000" placeholder="Tell us about any special requirements." aria-describedby="ccNotesError"></textarea>
+                                    <small class="cc-error" id="ccNotesError"></small>
+                                </div>
+                                <div class="cc-honeypot" aria-hidden="true">
+                                    <label for="ccWebsite">Company website</label>
+                                    <input type="text" id="ccWebsite" name="company_website" tabindex="-1" autocomplete="off">
+                                </div>
+                                <div class="cc-field cc-field--wide cc-consent">
+                                    <div class="cc-consent-control">
+                                        <input type="checkbox" id="ccConsent" name="consent" value="1" aria-describedby="ccConsentError">
+                                        <span><label for="ccConsent">I agree to FAHDAN contacting me about this estimate and accept the</label> <a href="https://fahdan.com/privacy-policy/" target="_blank" rel="noopener">privacy policy</a>. This is not marketing consent.</span>
+                                    </div>
+                                    <small class="cc-error" id="ccConsentError"></small>
+                                </div>
+                            </div>
+                            <div class="cc-privacy-note">
+                                <svg class="cc-inline-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg>                                <span>Your contact details are not sent when you continue to the result. They are sent only when you select “Request Official Quotation”.</span>
+                            </div>
+                        </fieldset>
+
+                        <fieldset class="cc-step cc-result-step" data-step="7" aria-labelledby="ccStepTitle7" hidden>
+                            <legend class="screen-reader-text" id="ccStepTitle7">Your Bahrain setup estimate</legend>
+                            <div class="cc-result-hero">
+                                <span class="cc-step-kicker">Step 08 · Executive estimate</span>
+                                <h2 tabindex="-1">Your Bahrain setup estimate</h2>
+                                <p>Review the assumptions, download a PDF, or ask FAHDAN to turn this planning estimate into an official written quotation.</p>
+                                <div class="cc-result-total">
+                                    <small>Estimated setup investment</small>
+                                    <strong id="ccResultTotal">—</strong>
+                                    <span id="ccResultUsd"></span>
+                                </div>
+                                <div class="cc-result-metrics">
+                                    <div><small>Annual renewal</small><strong id="ccResultRenewal">—</strong></div>
+                                    <div><small>Setup timeline</small><strong id="ccResultTimeline">—</strong></div>
+                                </div>
+                            </div>
+
+                            <div class="cc-result-section">
+                                <h3>Selected setup</h3>
+                                <dl class="cc-selection-summary" id="ccSelectionSummary"></dl>
+                            </div>
+                            <div class="cc-result-section">
+                                <h3>Itemised cost breakdown</h3>
+                                <div class="cc-result-breakdown" id="ccResultBreakdown"></div>
+                            </div>
+                            <div class="cc-result-section">
+                                <h3>Assumptions and exclusions</h3>
+                                <ul class="cc-assumptions">
+                                    <li>This estimate uses the selections shown above and the calculator configuration version currently published by FAHDAN.</li>
+                                    <li>Government fees, approvals, ownership conditions, office availability, documentation and visa eligibility remain subject to confirmation.</li>
+                                    <li>Items marked “Quoted separately” are not included in the displayed total.</li>
+                                    <li>The USD view is a display conversion; the BHD calculation remains the source amount.</li>
+                                </ul>
+                            </div>
+
+                            <div class="cc-result-actions">
+                                <button type="button" class="btn btn-primary" id="ccRequestQuote"><svg class="cc-inline-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg> Request Official Quotation</button>
+                                <button type="button" class="btn btn-outline" id="ccDownloadPdf"><svg class="cc-inline-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg> Download PDF Estimate</button>
+                                <a class="btn btn-outline" href="tel:+97133602509" data-cc-advisor><svg class="cc-inline-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg> Speak to an Advisor</a>
+                                <a class="btn btn-outline" id="ccResultWhatsApp" href="https://wa.me/97317343582" target="_blank" rel="noopener"><svg class="cc-inline-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg> Continue on WhatsApp</a>
+                                <a class="btn btn-outline" id="ccEmailEstimate" href="mailto:"><svg class="cc-inline-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg> Email the Estimate</a>
+                                <button type="button" class="btn btn-outline" id="ccEditSelections">Edit Selections</button>
+                            </div>
+                            <div class="cc-quote-status" id="ccQuoteStatus" role="status" aria-live="polite"></div>
+                        </fieldset>
+
+                        <div class="cc-form-nav" id="ccFormNav">
+                            <button type="button" class="btn btn-outline" id="ccBack" hidden>Back</button>
+                            <button type="button" class="btn btn-primary" id="ccNext">
+                                Continue <svg class="cc-inline-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg>                            </button>
+                        </div>
+                    </form>
+                </div>
+
+                <aside class="cc-estimate-panel" aria-label="Live estimate">
+                    <div class="cc-estimate-card">
+                        <div class="cc-estimate-header">
+                            <div>
+                                <span class="cc-eyebrow">Live estimate</span>
+                                <div class="cc-currency-switch" id="ccCurrencySwitch" aria-label="Estimate currency">
+                                    <button type="button" class="is-active" data-currency="BHD" aria-pressed="true">BHD</button>
+                                    <button type="button" data-currency="USD" aria-pressed="false">USD</button>
+                                </div>
+                            </div>
+                            <span class="cc-estimate-status"><span></span> Updating live</span>
+                        </div>
+
+                        <div class="cc-estimate-primary" aria-live="polite" aria-atomic="true">
+                            <small>Estimated setup investment</small>
+                            <strong id="ccTotal">Complete the required selections</strong>
+                            <span id="ccAlternateTotal"></span>
+                        </div>
+
+                        <div class="cc-estimate-metrics">
+                            <div>
+                                <small>Annual renewal</small>
+                                <strong id="ccRenewal">—</strong>
+                            </div>
+                            <div>
+                                <small>Setup timeline</small>
+                                <strong id="ccTimeline">—</strong>
+                            </div>
+                        </div>
+
+                        <figure class="cc-formation-visual" id="ccFormationVisual" aria-labelledby="ccVisualTitle">
+                            <figcaption id="ccVisualTitle">
+                                <strong>Business Formation Tower</strong>
+                                <span>Each layer reflects a part of your selected setup.</span>
+                            </figcaption>
+                            <div class="cc-tower-scene" role="img" aria-label="Six-layer business formation structure showing completion of legal structure, activities, office, people, services and FAHDAN support">
+                                <div class="cc-tower" aria-hidden="true">
+                                    <div class="cc-tower-layer" data-tower-layer="support"><span>FAHDAN</span></div>
+                                    <div class="cc-tower-layer" data-tower-layer="services"><span>Services</span></div>
+                                    <div class="cc-tower-layer" data-tower-layer="people"><span>People</span></div>
+                                    <div class="cc-tower-layer" data-tower-layer="office"><span>Office</span></div>
+                                    <div class="cc-tower-layer" data-tower-layer="activities"><span>Activities</span></div>
+                                    <div class="cc-tower-layer" data-tower-layer="legal"><span>Legal</span></div>
+                                </div>
+                            </div>
+                            <ul class="cc-visual-fallback" id="ccVisualFallback">
+                                <li data-visual-item="legal"><span></span>Legal structure</li>
+                                <li data-visual-item="activities"><span></span>Activities</li>
+                                <li data-visual-item="office"><span></span>Office</li>
+                                <li data-visual-item="people"><span></span>People</li>
+                                <li data-visual-item="services"><span></span>Services</li>
+                                <li data-visual-item="support"><span></span>FAHDAN support</li>
+                            </ul>
+                        </figure>
+
+                        <button type="button" class="cc-breakdown-toggle" id="ccBreakdownToggle" aria-expanded="true" aria-controls="ccBreakdown">
+                            <span>Itemised breakdown</span><svg class="cc-inline-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg>                        </button>
+                        <div class="cc-breakdown" id="ccBreakdown">
+                            <div id="ccBreakdownRows"></div>
+                            <div class="cc-breakdown-legend" aria-label="Breakdown statuses">
+                                <span><i class="is-included"></i>Included</span>
+                                <span><i class="is-optional"></i>Optional</span>
+                                <span><i class="is-quoted"></i>Quoted separately</span>
+                            </div>
+                        </div>
+                        <p class="cc-estimate-disclaimer">Planning estimate only. Final costs remain subject to confirmation.</p>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </section>
+
+    <div class="cc-mobile-summary" id="ccMobileSummary" aria-hidden="true">
+        <div>
+            <small>Live setup estimate</small>
+            <strong id="ccMobileTotal">—</strong>
+        </div>
+        <button type="button" class="btn btn-primary" id="ccMobileNext">Continue</button>
     </div>
-    <form id="ccForm" novalidate>
-      <fieldset class="cc-step is-active" data-step="0">
-        <legend class="cc-step-title"><span class="cc-step-num">1</span>Which entity are you setting up?</legend>
-        <p class="cc-step-sub">Your legal structure sets the base licensing and notary fees. Not sure? Most SMEs and foreign investors choose a WLL.</p>
-        <div class="cc-options" role="radiogroup" aria-label="Company type">
-  <label class="cc-opt">
-    <input type="radio" name="type" value="wll" checked>
-    <span class="cc-opt-body">
-      <span class="cc-opt-ic"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 21h16.5M4.5 3h15M5.25 3v18m13.5-18v18M9 6.75h1.5m-1.5 3h1.5m-1.5 3h1.5m3-6H15m-1.5 3H15m-1.5 3H15M9 21v-3.375c0-.621.504-1.125 1.125-1.125h3.75c.621 0 1.125.504 1.125 1.125V21"/></svg></span>
-      <span class="cc-opt-main">
-        <span class="cc-opt-title">WLL <span class="cc-opt-tag">Most popular</span></span>
-        <span class="cc-opt-desc">With Limited Liability &mdash; the flexible standard for most businesses, 100% foreign ownership.</span>
-      </span>
-      <span class="cc-opt-check"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg></span>
-    </span>
-  </label>
-  <label class="cc-opt">
-    <input type="radio" name="type" value="spc" >
-    <span class="cc-opt-body">
-      <span class="cc-opt-ic"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19.128a9.38 9.38 0 002.625.372 9.337 9.337 0 004.121-.952 4.125 4.125 0 00-7.533-2.493M15 19.128v-.003c0-1.113-.285-2.16-.786-3.07M15 19.128v.106A12.318 12.318 0 018.624 21c-2.331 0-4.512-.645-6.374-1.766l-.001-.109a6.375 6.375 0 0111.964-3.07M12 6.375a3.375 3.375 0 11-6.75 0 3.375 3.375 0 016.75 0zm8.25 2.25a2.625 2.625 0 11-5.25 0 2.625 2.625 0 015.25 0z"/></svg></span>
-      <span class="cc-opt-main">
-        <span class="cc-opt-title">SPC</span>
-        <span class="cc-opt-desc">Single Person Company &mdash; one shareholder, lower notary cost, ideal for solo founders.</span>
-      </span>
-      <span class="cc-opt-check"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg></span>
-    </span>
-  </label>
-  <label class="cc-opt">
-    <input type="radio" name="type" value="bsc" >
-    <span class="cc-opt-body">
-      <span class="cc-opt-ic"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M20.25 14.15v4.25c0 1.094-.787 2.036-1.872 2.18-2.087.277-4.216.42-6.378.42s-4.291-.143-6.378-.42c-1.085-.144-1.872-1.086-1.872-2.18v-4.25m16.5 0a2.18 2.18 0 00.75-1.661V8.706c0-1.081-.768-2.015-1.837-2.175a48.114 48.114 0 00-3.413-.387m4.5 8.006c-.194.165-.42.295-.673.38A23.978 23.978 0 0112 15.75c-2.648 0-5.195-.429-7.577-1.22a2.016 2.016 0 01-.673-.38m0 0A2.18 2.18 0 013 12.489V8.706c0-1.081.768-2.015 1.837-2.175a48.111 48.111 0 013.413-.387m7.5 0V5.25A2.25 2.25 0 0013.5 3h-3a2.25 2.25 0 00-2.25 2.25v.894m7.5 0a48.667 48.667 0 00-7.5 0M12 12.75h.008v.008H12v-.008z"/></svg></span>
-      <span class="cc-opt-main">
-        <span class="cc-opt-title">BSC (Closed)</span>
-        <span class="cc-opt-desc">Closed shareholding company for larger ventures with multiple investors and capital.</span>
-      </span>
-      <span class="cc-opt-check"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg></span>
-    </span>
-  </label>
-  <label class="cc-opt">
-    <input type="radio" name="type" value="branch" >
-    <span class="cc-opt-body">
-      <span class="cc-opt-ic"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21a9.004 9.004 0 008.716-6.747M12 21a9.004 9.004 0 01-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3m0 0a8.997 8.997 0 017.843 4.582M12 3a8.997 8.997 0 00-7.843 4.582m15.686 0A11.953 11.953 0 0112 10.5c-2.998 0-5.74-1.1-7.843-2.918m15.686 0A8.959 8.959 0 0121 12c0 .778-.099 1.533-.284 2.253m0 0A17.919 17.919 0 0112 16.5c-3.162 0-6.133-.815-8.716-2.247m0 0A9.015 9.015 0 013 12c0-1.605.42-3.113 1.157-4.418"/></svg></span>
-      <span class="cc-opt-main">
-        <span class="cc-opt-title">Branch of Foreign Company</span>
-        <span class="cc-opt-desc">Extend an existing overseas company into Bahrain under the same legal name.</span>
-      </span>
-      <span class="cc-opt-check"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg></span>
-    </span>
-  </label>
-  <label class="cc-opt">
-    <input type="radio" name="type" value="rep" >
-    <span class="cc-opt-body">
-      <span class="cc-opt-ic"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z"/></svg></span>
-      <span class="cc-opt-main">
-        <span class="cc-opt-title">Representative Office</span>
-        <span class="cc-opt-desc">A non-trading marketing/liaison presence for a foreign parent company.</span>
-      </span>
-      <span class="cc-opt-check"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg></span>
-    </span>
-  </label></div>
-      </fieldset>
-      <fieldset class="cc-step" data-step="1">
-        <legend class="cc-step-title"><span class="cc-step-num">2</span>Business activities &amp; office</legend>
-        <p class="cc-step-sub">Your first three commercial activities are covered by the standard licence. Each additional activity is BHD&nbsp;100 / year.</p>
-        <div class="cc-field">
-          <label class="cc-field-label" for="ccActivities">Number of business activities</label>
-          <div class="cc-stepper" data-stepper="activities"><button type="button" class="cc-step-btn" data-act="dec" aria-label="Fewer activities">&minus;</button><input type="number" id="ccActivities" name="activities" value="1" min="1" max="10" inputmode="numeric" aria-label="Number of business activities"><button type="button" class="cc-step-btn" data-act="inc" aria-label="More activities">+</button></div>
-          <p class="cc-field-hint" id="ccActHint">First 3 activities included &bull; extras at BHD 100/yr each</p>
-        </div>
-        <div class="cc-field"><span class="cc-field-label">Office arrangement</span>
-          <div class="cc-options cc-options--compact" role="radiogroup" aria-label="Office type">
-  <label class="cc-opt cc-opt--row">
-    <input type="radio" name="office" value="virtual" checked>
-    <span class="cc-opt-body">
-      <span class="cc-opt-main">
-        <span class="cc-opt-title">Registered / virtual office</span>
-        <span class="cc-opt-desc">Compliant registered address</span>
-      </span>
-      <span class="cc-opt-price">BHD 300 / yr</span>
-      <span class="cc-opt-check"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg></span>
-    </span>
-  </label>
-  <label class="cc-opt cc-opt--row">
-    <input type="radio" name="office" value="flexi" >
-    <span class="cc-opt-body">
-      <span class="cc-opt-main">
-        <span class="cc-opt-title">Flexi-desk (co-working)</span>
-        <span class="cc-opt-desc">Hot-desk with meeting-room access</span>
-      </span>
-      <span class="cc-opt-price">BHD 600 / yr</span>
-      <span class="cc-opt-check"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg></span>
-    </span>
-  </label>
-  <label class="cc-opt cc-opt--row">
-    <input type="radio" name="office" value="dedicated" >
-    <span class="cc-opt-body">
-      <span class="cc-opt-main">
-        <span class="cc-opt-title">Dedicated private office</span>
-        <span class="cc-opt-desc">Your own commercial premises</span>
-      </span>
-      <span class="cc-opt-price">from BHD 1,800 / yr</span>
-      <span class="cc-opt-check"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg></span>
-    </span>
-  </label>
-  <label class="cc-opt cc-opt--row">
-    <input type="radio" name="office" value="own" >
-    <span class="cc-opt-body">
-      <span class="cc-opt-main">
-        <span class="cc-opt-title">I already have premises</span>
-        <span class="cc-opt-desc">Use your own leased address</span>
-      </span>
-      <span class="cc-opt-price">BHD 0</span>
-      <span class="cc-opt-check"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg></span>
-    </span>
-  </label></div>
-          <p class="cc-field-hint">Office costs are indicative and subject to availability, location and landlord approval.</p>
-        </div>
-      </fieldset>
-      <fieldset class="cc-step" data-step="2">
-        <legend class="cc-step-title"><span class="cc-step-num">3</span>Shareholder &amp; employee visas</legend>
-        <p class="cc-step-sub">Government visa processing is BHD 250 per person. You can always add more visas later as you hire.</p>
-        <div class="cc-field"><label class="cc-field-label" for="ccShareholders">Shareholders needing an investor visa</label>
-          <div class="cc-stepper" data-stepper="shareholders"><button type="button" class="cc-step-btn" data-act="dec" aria-label="Fewer shareholders">&minus;</button><input type="number" id="ccShareholders" name="shareholders" value="1" min="0" max="20" inputmode="numeric" aria-label="Number of shareholder visas"><button type="button" class="cc-step-btn" data-act="inc" aria-label="More shareholders">+</button></div>
-        </div>
-        <div class="cc-field"><label class="cc-field-label" for="ccEmployees">Employee work visas</label>
-          <div class="cc-stepper" data-stepper="employees"><button type="button" class="cc-step-btn" data-act="dec" aria-label="Fewer employees">&minus;</button><input type="number" id="ccEmployees" name="employees" value="0" min="0" max="100" inputmode="numeric" aria-label="Number of employee visas"><button type="button" class="cc-step-btn" data-act="inc" aria-label="More employees">+</button></div>
-          <p class="cc-field-hint">Includes LMRA work permit and residence-visa processing per person.</p>
-        </div>
-      </fieldset>
-      <fieldset class="cc-step" data-step="3">
-        <legend class="cc-step-title"><span class="cc-step-num">4</span>Service package &amp; add-ons</legend>
-        <p class="cc-step-sub">Choose the professional support level. Government fees are always charged separately at cost &mdash; you only pay us for the work.</p>
-        <div class="cc-field"><span class="cc-field-label">Professional package (one-time)</span>
-          <div class="cc-options cc-options--compact" role="radiogroup" aria-label="Service package">
-  <label class="cc-opt cc-opt--row">
-    <input type="radio" name="package" value="essential" >
-    <span class="cc-opt-body">
-      <span class="cc-opt-main">
-        <span class="cc-opt-title">Essential</span>
-        <span class="cc-opt-desc">Core formation &amp; CR</span>
-      </span>
-      <span class="cc-opt-price">BHD 350</span>
-      <span class="cc-opt-check"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg></span>
-    </span>
-  </label>
-  <label class="cc-opt cc-opt--row">
-    <input type="radio" name="package" value="professional" >
-    <span class="cc-opt-body">
-      <span class="cc-opt-main">
-        <span class="cc-opt-title">Professional</span>
-        <span class="cc-opt-desc">+ Company stamp &amp; account manager</span>
-      </span>
-      <span class="cc-opt-price">BHD 500</span>
-      <span class="cc-opt-check"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg></span>
-    </span>
-  </label>
-  <label class="cc-opt cc-opt--row">
-    <input type="radio" name="package" value="enterprise" >
-    <span class="cc-opt-body">
-      <span class="cc-opt-main">
-        <span class="cc-opt-title">Enterprise</span>
-        <span class="cc-opt-desc">+ Banking, BCCI, GOSI &amp; investor visa</span>
-      </span>
-      <span class="cc-opt-price">BHD 600</span>
-      <span class="cc-opt-check"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg></span>
-    </span>
-  </label>
-  <label class="cc-opt cc-opt--row">
-    <input type="radio" name="package" value="executive" checked>
-    <span class="cc-opt-body">
-      <span class="cc-opt-main">
-        <span class="cc-opt-title">Executive <span class="cc-opt-tag">Recommended</span></span>
-        <span class="cc-opt-desc">+ Personal banking, medical &amp; VAT</span>
-      </span>
-      <span class="cc-opt-price">BHD 750</span>
-      <span class="cc-opt-check"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg></span>
-    </span>
-  </label>
-  <label class="cc-opt cc-opt--row">
-    <input type="radio" name="package" value="premier" >
-    <span class="cc-opt-body">
-      <span class="cc-opt-main">
-        <span class="cc-opt-title">Premier</span>
-        <span class="cc-opt-desc">+ Multi-currency &amp; 1-yr compliance</span>
-      </span>
-      <span class="cc-opt-price">BHD 1,200</span>
-      <span class="cc-opt-check"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg></span>
-    </span>
-  </label></div>
-        </div>
-        <div class="cc-field"><span class="cc-field-label">Optional add-ons</span><div class="cc-switches">
-  <label class="cc-switch-row">
-    <span class="cc-switch-info"><strong>Corporate bank account assistance</strong><small>Bank matching, KYC prep &amp; introductions &middot; BHD 150</small></span>
-    <span class="cc-switch"><input type="checkbox" name="bank" aria-label="Corporate bank account assistance"><span class="cc-switch-track"></span></span>
-  </label>
-  <label class="cc-switch-row">
-    <span class="cc-switch-info"><strong>VAT registration</strong><small>NBR registration &amp; setup &middot; BHD 100</small></span>
-    <span class="cc-switch"><input type="checkbox" name="vat" aria-label="VAT registration"><span class="cc-switch-track"></span></span>
-  </label>
-  <label class="cc-switch-row">
-    <span class="cc-switch-info"><strong>Accounting package</strong><small>Bookkeeping &amp; VAT filing &middot; BHD 600 / yr</small></span>
-    <span class="cc-switch"><input type="checkbox" name="accounting" aria-label="Accounting package"><span class="cc-switch-track"></span></span>
-  </label>
-  <label class="cc-switch-row">
-    <span class="cc-switch-info"><strong>Trademark registration</strong><small>Protect your brand (per class) &middot; BHD 250</small></span>
-    <span class="cc-switch"><input type="checkbox" name="trademark" aria-label="Trademark registration"><span class="cc-switch-track"></span></span>
-  </label></div></div>
-      </fieldset>
-      <fieldset class="cc-step" data-step="4">
-        <legend class="cc-step-title"><span class="cc-step-num">5</span>Get your official quotation</legend>
-        <p class="cc-step-sub">Your estimate is ready. Share your details and a Bahrain-based advisor will confirm an exact, written quotation &mdash; usually within one business day.</p>
-        <div class="cc-form-grid">
-          <div class="cc-field"><label class="cc-field-label" for="ccName">Full name <span class="cc-req">*</span></label><input type="text" id="ccName" name="name" autocomplete="name" required></div>
-          <div class="cc-field"><label class="cc-field-label" for="ccMobile">Mobile number <span class="cc-req">*</span></label><input type="tel" id="ccMobile" name="phone" autocomplete="tel" required></div>
-          <div class="cc-field"><label class="cc-field-label" for="ccEmail">Email address <span class="cc-req">*</span></label><input type="email" id="ccEmail" name="email" autocomplete="email" required></div>
-          <div class="cc-field"><label class="cc-field-label" for="ccNationality">Nationality</label><input type="text" id="ccNationality" name="nationality" placeholder="e.g. Indian, British, Saudi"></div>
-          <div class="cc-field cc-field--full"><label class="cc-field-label" for="ccTimeline">When do you want to start?</label><select id="ccTimeline" name="timeline"><option>Immediately</option><option>Within a month</option><option>Within 3 months</option><option>Just researching</option></select></div>
-          <div class="cc-field cc-field--full"><label class="cc-field-label" for="ccNotes">Anything else we should know?</label><textarea id="ccNotes" name="notes" rows="3" placeholder="Preferred activity, questions, etc."></textarea></div>
-        </div>
-        <p class="cc-field-hint">By submitting you agree we may contact you about your enquiry. We never share your details.</p>
-      </fieldset>
-      <div class="cc-success" id="ccSuccess" hidden>
-        <div class="cc-success-ic"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg></div><h3>Thank you &mdash; your request is in.</h3>
-        <p>A Business Setup Bahrain advisor will follow up shortly with your official, itemised quotation. Prefer to talk now?</p>
-        <div class="cc-success-actions"><a class="btn btn-primary" href="#">Chat on WhatsApp</a><a class="btn btn-outline" href="#">Call +973 1234 5678</a></div>
-      </div>
-      <div class="cc-nav" id="ccNav"><button type="button" class="btn btn-outline cc-back" id="ccBack" hidden>Back</button><button type="submit" class="btn btn-primary cc-next" id="ccNext">Continue <span class="btn-icon"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/></svg></span></button></div>
-    </form>
-  </div></div>
-  <aside class="cc-summary" id="ccSummary" aria-label="Your live cost estimate"><div class="cc-sum-card">
-    <div class="cc-sum-head">
-      <div class="cc-sum-heading"><span class="cc-sum-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="10" x2="8" y2="10"/><line x1="12" y1="10" x2="12" y2="10"/><line x1="16" y1="10" x2="16" y2="10"/><line x1="8" y1="14" x2="8" y2="14"/><line x1="12" y1="14" x2="12" y2="14"/><line x1="16" y1="14" x2="16" y2="18"/><line x1="8" y1="18" x2="12" y2="18"/></svg></span><span>Your estimate</span></div>
-      <span class="cc-sum-label">Estimated setup investment (Year 1)</span>
-      <div class="cc-sum-total" aria-live="polite" aria-atomic="true"><span class="cc-sum-bhd" id="ccTotalBHD">BHD 0</span><span class="cc-sum-usd" id="ccTotalUSD">&asymp; $0</span></div>
-    </div>
-    <div class="cc-sum-metrics"><div><strong id="ccRenewal">BHD 0</strong><small>Est. annual renewal</small></div><div><strong id="ccTimeline">18&ndash;20</strong><small>Working days</small></div></div>
-    <button type="button" class="cc-breakdown-toggle" id="ccBreakdownToggle" aria-expanded="true" aria-controls="ccBreakdown"><span>Cost breakdown</span><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"/></svg></button>
-    <ul class="cc-breakdown" id="ccBreakdown"></ul>
-    <p class="cc-sum-deposit" id="ccDeposit"></p>
-    <div class="cc-sum-cta"><button type="button" class="btn btn-primary cc-full" id="ccGetQuote">Get official quotation <span class="btn-icon"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/></svg></span></button>
-      <div class="cc-sum-actions"><a class="cc-mini-btn" id="ccWhats" href="https://wa.me/97312345678" target="_blank" rel="noopener"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> WhatsApp</a><button type="button" class="cc-mini-btn" id="ccPrint"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z"/></svg> Save / Print</button></div>
-    </div>
-    <p class="cc-disclaimer">Indicative estimate for planning only. Final costs depend on activity approval, documentation, office selection, visa eligibility and government fees, and are confirmed in your written quotation.</p>
-  </div></aside>
-</div></div></section>
 
-<div class="cc-mobilebar" id="ccMobilebar" aria-hidden="true"><div class="cc-mobilebar-total"><small>Year-1 estimate</small><strong id="ccMobileTotal">BHD 0</strong></div><button type="button" class="btn btn-primary" id="ccMobileCta">Get quote</button></div>
+    <section class="cc-next-section section-padding" aria-labelledby="ccNextTitle">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">What happens next</span>
+                <h2 id="ccNextTitle">From planning estimate to confirmed proposal</h2>
+                <p>Move forward at your pace. The calculator stays useful even if you are not ready to speak with an advisor.</p>
+            </div>
+            <div class="cc-next-grid">
+                <article><span>01</span><h3>Review your estimate</h3><p>Compare the itemised setup and renewal costs, then edit any selection.</p></article>
+                <article><span>02</span><h3>Request written confirmation</h3><p>Share your saved selections with FAHDAN only when you are ready for an official quotation.</p></article>
+                <article><span>03</span><h3>Confirm requirements</h3><p>An advisor reviews activities, ownership, documents, office and visa eligibility before work begins.</p></article>
+            </div>
+        </div>
+    </section>
 
-<section class="section-padding" style="background:var(--bg-light,#F1F0FB);"><div class="container">
-  <div class="section-header" data-reveal="up"><span class="section-label" style="justify-content:center;">Why our estimate is different</span><h2>No black-box pricing</h2><p>Most calculators show you one number. We show you the full anatomy of your setup so there are no surprises later.</p></div>
-  <div class="cc-usp-grid" data-stagger><div class="cc-usp fade-up"><div class="cc-usp-ic"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 18.75a60.07 60.07 0 0115.797 2.101c.727.198 1.453-.342 1.453-1.096V18.75M3.75 4.5v.75A.75.75 0 013 6h-.75m0 0v-.375c0-.621.504-1.125 1.125-1.125H20.25M2.25 6v9m18-10.5v.75c0 .414.336.75.75.75h.75m-1.5-1.5h.375c.621 0 1.125.504 1.125 1.125v9.75c0 .621-.504 1.125-1.125 1.125h-.375m1.5-1.5H21a.75.75 0 00-.75.75v.75m0 0H3.75m0 0h-.375a1.125 1.125 0 01-1.125-1.125V15m1.5 1.5v-.75A.75.75 0 003 15h-.75M15 10.5a3 3 0 11-6 0 3 3 0 016 0zm3 0h.008v.008H18V10.5zm-12 0h.008v.008H6V10.5z"/></svg></div><h3>Every fee itemised</h3><p>Professional fees and government charges are listed line-by-line — you see exactly where each Dinar goes.</p></div><div class="cc-usp fade-up"><div class="cc-usp-ic"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z"/></svg></div><h3>Live, not at the end</h3><p>The total updates the moment you make a choice, so you can weigh options instead of guessing.</p></div><div class="cc-usp fade-up"><div class="cc-usp-ic"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21a9.004 9.004 0 008.716-6.747M12 21a9.004 9.004 0 01-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3m0 0a8.997 8.997 0 017.843 4.582M12 3a8.997 8.997 0 00-7.843 4.582m15.686 0A11.953 11.953 0 0112 10.5c-2.998 0-5.74-1.1-7.843-2.918m15.686 0A8.959 8.959 0 0121 12c0 .778-.099 1.533-.284 2.253m0 0A17.919 17.919 0 0112 16.5c-3.162 0-6.133-.815-8.716-2.247m0 0A9.015 9.015 0 013 12c0-1.605.42-3.113 1.157-4.418"/></svg></div><h3>BHD &amp; USD together</h3><p>Investors planning from abroad see both currencies at the fixed Bahraini Dinar peg, instantly.</p></div><div class="cc-usp fade-up"><div class="cc-usp-ic"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z"/></svg></div><h3>Government fees at cost</h3><p>We never mark up authority fees. What Sijilat, LMRA and the municipality charge is what you pay.</p></div></div>
-</div></section>
+    <section class="faq-section section-padding" aria-labelledby="ccFaqTitle">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Calculator questions</span>
+                <h2 id="ccFaqTitle">Understand your estimate</h2>
+                <p>Clear answers about what the calculator includes and what still requires confirmation.</p>
+            </div>
+                        <div class="faq-grid">
+                                    <div class="faq-item">
+                        <button class="faq-question" type="button" aria-expanded="false">Is this an official quotation?<svg class="cc-inline-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+                        <div class="faq-answer"><div class="faq-answer-inner">No. It is an indicative planning estimate based on your selections. FAHDAN confirms the final scope, requirements and costs in writing.</div></div>
+                    </div>
+                                    <div class="faq-item">
+                        <button class="faq-question" type="button" aria-expanded="false">What is included in the displayed total?<svg class="cc-inline-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+                        <div class="faq-answer"><div class="faq-answer-inner">The total combines the configured government fees, selected professional package, annualised office cost, shareholder cost, employee visa cost and VAT registration when selected.</div></div>
+                    </div>
+                                    <div class="faq-item">
+                        <button class="faq-question" type="button" aria-expanded="false">Why are some services quoted separately?<svg class="cc-inline-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+                        <div class="faq-answer"><div class="faq-answer-inner">The current calculator does not assign a fixed price to accounting support or trademark registration. Their scope must be reviewed before a fee can be confirmed.</div></div>
+                    </div>
+                                    <div class="faq-item">
+                        <button class="faq-question" type="button" aria-expanded="false">Can I see the estimate without sharing my details?<svg class="cc-inline-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+                        <div class="faq-answer"><div class="faq-answer-inner">Yes. You can complete the journey, review the result and download a PDF without sending personal information. Details are sent only when you request an official quotation.</div></div>
+                    </div>
+                                    <div class="faq-item">
+                        <button class="faq-question" type="button" aria-expanded="false">Why can the final cost differ?<svg class="cc-inline-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+                        <div class="faq-answer"><div class="faq-answer-inner">Activity approval, ownership conditions, documentation, office availability, visa eligibility and government fee changes can affect the confirmed quotation.</div></div>
+                    </div>
+                            </div>
+        </div>
+    </section>
 
-<section class="faq-section section-padding"><div class="container">
-  <div class="section-header" data-reveal="up"><span class="section-label" style="justify-content:center;">FAQ</span><h2>Cost calculator questions</h2><p>What the estimate covers and how to turn it into a firm quote.</p></div>
-  <div class="faq-grid" data-stagger><div class="faq-item" data-reveal="up"><button class="faq-question" aria-expanded="false">How accurate is the estimate?<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"/></svg></button><div class="faq-answer"><div class="faq-answer-inner">It is a well-informed planning figure built from real Bahrain government fees and our published professional packages. Your final written quotation may differ slightly once we confirm your exact activities, office and visa eligibility — but there are no hidden mark-ups.</div></div></div><div class="faq-item" data-reveal="up"><button class="faq-question" aria-expanded="false">Are government fees included in the total?<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"/></svg></button><div class="faq-answer"><div class="faq-answer-inner">Yes. The estimate combines our professional fee with government and authority charges (trade name, commercial registration, licensing, notary, municipality and visas) so you see the true all-in first-year cost. Government fees are always charged at cost.</div></div></div><div class="faq-item" data-reveal="up"><button class="faq-question" aria-expanded="false">What is the difference between setup and annual renewal?<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"/></svg></button><div class="faq-answer"><div class="faq-answer-inner">The Year-1 figure includes one-time formation costs plus your first year of licensing, office and any add-ons. The annual renewal is what you pay each year afterwards — mainly activity licensing, CR renewal, BCCI, office and optional services.</div></div></div><div class="faq-item" data-reveal="up"><button class="faq-question" aria-expanded="false">Is the refundable deposit part of the price?<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"/></svg></button><div class="faq-answer"><div class="faq-answer-inner">No. The municipality typically holds a refundable deposit (around BHD 100) that is returned to you — so we show it separately from your actual cost.</div></div></div><div class="faq-item" data-reveal="up"><button class="faq-question" aria-expanded="false">How long does formation take?<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"/></svg></button><div class="faq-answer"><div class="faq-answer-inner">Most companies are fully registered within 18 to 20 working days. Timelines vary with activity approvals, security clearance, documentation and bank compliance. Branches and representative offices can take a little longer.</div></div></div><div class="faq-item" data-reveal="up"><button class="faq-question" aria-expanded="false">Do I have to pay anything to get a quotation?<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"/></svg></button><div class="faq-answer"><div class="faq-answer-inner">No. Requesting your official quotation is completely free and there is no obligation. We only begin work — and invoice — once you approve the written proposal.</div></div></div></div>
-</div></section>
-<footer class="site-footer" role="contentinfo">
-  <div class="footer-bottom"><div class="container"><div class="footer-bottom-inner">
-    <p>&copy; 2026 Business Setup Bahrain. All rights reserved.</p>
-    <p style="color:var(--text-muted);font-size:13px;">Interactive demo &bull; figures are indicative estimates</p>
-  </div></div></div>
-</footer>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is this an official quotation?","acceptedAnswer":{"@type":"Answer","text":"No. It is an indicative planning estimate based on your selections. FAHDAN confirms the final scope, requirements and costs in writing."}},{"@type":"Question","name":"What is included in the displayed total?","acceptedAnswer":{"@type":"Answer","text":"The total combines the configured government fees, selected professional package, annualised office cost, shareholder cost, employee visa cost and VAT registration when selected."}},{"@type":"Question","name":"Why are some services quoted separately?","acceptedAnswer":{"@type":"Answer","text":"The current calculator does not assign a fixed price to accounting support or trademark registration. Their scope must be reviewed before a fee can be confirmed."}},{"@type":"Question","name":"Can I see the estimate without sharing my details?","acceptedAnswer":{"@type":"Answer","text":"Yes. You can complete the journey, review the result and download a PDF without sending personal information. Details are sent only when you request an official quotation."}},{"@type":"Question","name":"Why can the final cost differ?","acceptedAnswer":{"@type":"Answer","text":"Activity approval, ownership conditions, documentation, office availability, visa eligibility and government fee changes can affect the confirmed quotation."}}]}</script>    </div>
+
 </main>
-
-<style>
-/* ===== COST CALCULATOR (page-scoped, .cc- namespace) ===== */
-.cc-hero h1{margin-bottom:16px}
-.cc-hero-stats{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin-top:32px}
-.cc-hero-stats > div{flex:1 1 140px;max-width:200px;background:var(--surface);border:1px solid var(--border-light);border-radius:var(--radius-md);padding:16px 18px;box-shadow:var(--shadow-sm)}
-.cc-hero-stats strong{display:block;font-family:var(--font-heading);font-size:1.7rem;font-weight:800;line-height:1;background:linear-gradient(135deg,var(--violet),var(--cyan));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
-.cc-hero-stats strong span{-webkit-text-fill-color:var(--cyan)}
-.cc-hero-stats small{display:block;margin-top:6px;font-size:12px;color:var(--text-secondary);font-weight:500}
-
-.cc-section{padding:64px 0 90px}
-.cc-layout{display:grid;grid-template-columns:1fr 400px;gap:32px;align-items:start}
-
-/* ---- Wizard ---- */
-.cc-wizard{background:var(--surface);border:1px solid var(--border-light);border-radius:var(--radius-xl);box-shadow:var(--shadow-lg);padding:8px}
-.cc-progress{padding:24px 28px 8px}
-.cc-progress-track{height:6px;border-radius:var(--radius-full);background:var(--bg-alt,#F1F0FB);overflow:hidden}
-.cc-progress-track span{display:block;height:100%;width:20%;border-radius:var(--radius-full);background:linear-gradient(90deg,var(--violet),var(--cyan));transition:width .5s var(--ease-out)}
-.cc-progress-steps{display:flex;justify-content:space-between;margin-top:16px;gap:6px}
-.cc-progress-steps li{flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;font-size:11px;font-weight:600;color:var(--text-muted);text-align:center;cursor:pointer;line-height:1.25}
-.cc-progress-steps li span{width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:var(--bg-alt,#F1F0FB);color:var(--text-muted);font-family:var(--font-mono);font-size:12px;font-weight:700;transition:all var(--transition-fast)}
-.cc-progress-steps li.done span{background:var(--emerald);color:#fff}
-.cc-progress-steps li.current span{background:var(--violet);color:#fff;box-shadow:0 0 0 4px var(--violet-bg)}
-.cc-progress-steps li.current{color:var(--violet)}
-
-.cc-step{border:0;padding:20px 28px 8px;display:none;animation:cc-fade .4s var(--ease-out)}
-.cc-step.is-active{display:block}
-@keyframes cc-fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
-.cc-step-title{display:flex;align-items:center;gap:12px;font-family:var(--font-heading);font-size:1.35rem;font-weight:700;color:var(--text);margin-bottom:8px;padding:0}
-.cc-step-num{flex-shrink:0;width:30px;height:30px;border-radius:50%;background:var(--violet-bg);color:var(--violet);display:inline-flex;align-items:center;justify-content:center;font-size:14px;font-weight:800;font-family:var(--font-mono)}
-.cc-step-sub{color:var(--text-secondary);font-size:15px;line-height:1.6;margin-bottom:24px;max-width:56ch}
-
-/* ---- Option cards ---- */
-.cc-options{display:flex;flex-direction:column;gap:10px}
-.cc-opt{position:relative;display:block;cursor:pointer}
-.cc-opt input{position:absolute;opacity:0;width:1px;height:1px;pointer-events:none}
-.cc-opt-body{display:flex;align-items:center;gap:14px;padding:16px 18px;border:1.5px solid var(--border-light);border-radius:var(--radius-md);background:var(--surface);transition:all var(--transition-fast)}
-.cc-opt:hover .cc-opt-body{border-color:var(--violet-light);background:var(--violet-bg)}
-.cc-opt input:checked + .cc-opt-body{border-color:var(--violet);background:var(--violet-bg);box-shadow:0 4px 18px rgba(124,58,237,.1)}
-.cc-opt input:focus-visible + .cc-opt-body{outline:3px solid var(--violet-light);outline-offset:2px}
-.cc-opt-ic{flex-shrink:0;width:44px;height:44px;border-radius:var(--radius-sm);background:linear-gradient(135deg,var(--violet),var(--cyan));display:flex;align-items:center;justify-content:center;color:#fff}
-.cc-opt-ic svg{width:22px;height:22px}
-.cc-opt-main{flex:1;min-width:0}
-.cc-opt-title{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-family:var(--font-heading);font-size:15.5px;font-weight:700;color:var(--text)}
-.cc-opt-tag{font-size:10px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;color:#fff;background:linear-gradient(135deg,var(--violet),var(--cyan));padding:3px 8px;border-radius:var(--radius-full)}
-.cc-opt-desc{display:block;margin-top:3px;font-size:13px;color:var(--text-secondary);line-height:1.5}
-.cc-opt-price{flex-shrink:0;font-family:var(--font-mono);font-size:13.5px;font-weight:700;color:var(--text);white-space:nowrap}
-.cc-opt-check{flex-shrink:0;width:24px;height:24px;border-radius:50%;border:2px solid var(--border);display:flex;align-items:center;justify-content:center;color:#fff;transition:all var(--transition-fast)}
-.cc-opt-check svg{width:14px;height:14px;opacity:0;transition:opacity var(--transition-fast)}
-.cc-opt input:checked + .cc-opt-body .cc-opt-check{background:var(--violet);border-color:var(--violet)}
-.cc-opt input:checked + .cc-opt-body .cc-opt-check svg{opacity:1}
-.cc-opt--row .cc-opt-body{gap:16px}
-
-/* ---- Fields ---- */
-.cc-field{margin-bottom:26px}
-.cc-field-label{display:block;font-family:var(--font-heading);font-size:14.5px;font-weight:700;color:var(--text);margin-bottom:12px}
-.cc-field-hint{margin-top:10px;font-size:12.5px;color:var(--text-muted);line-height:1.5}
-.cc-req{color:var(--rose)}
-
-.cc-stepper{display:inline-flex;align-items:center;border:1.5px solid var(--border-light);border-radius:var(--radius-full);overflow:hidden;background:var(--surface)}
-.cc-step-btn{width:48px;height:48px;font-size:22px;font-weight:600;color:var(--violet);display:flex;align-items:center;justify-content:center;transition:background var(--transition-fast)}
-.cc-step-btn:hover{background:var(--violet-bg)}
-.cc-step-btn:active{background:var(--violet);color:#fff}
-.cc-stepper input{width:70px;height:48px;text-align:center;border:0;border-left:1.5px solid var(--border-light);border-right:1.5px solid var(--border-light);font-family:var(--font-mono);font-size:17px;font-weight:700;color:var(--text);background:transparent;-moz-appearance:textfield}
-.cc-stepper input:focus-visible{outline:2px solid var(--violet-light);outline-offset:-2px}
-.cc-stepper input::-webkit-outer-spin-button,.cc-stepper input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
-
-/* ---- Switches ---- */
-.cc-switches{display:flex;flex-direction:column;gap:10px}
-.cc-switch-row{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 18px;border:1.5px solid var(--border-light);border-radius:var(--radius-md);cursor:pointer;transition:border-color var(--transition-fast)}
-.cc-switch-row:hover{border-color:var(--violet-light)}
-.cc-switch-row:has(input:checked){border-color:var(--violet);background:var(--violet-bg)}
-.cc-switch-info strong{display:block;font-family:var(--font-heading);font-size:14.5px;font-weight:700;color:var(--text)}
-.cc-switch-info small{display:block;margin-top:2px;font-size:12.5px;color:var(--text-secondary)}
-.cc-switch{position:relative;flex-shrink:0}
-.cc-switch input{position:absolute;opacity:0;width:100%;height:100%;margin:0;cursor:pointer}
-.cc-switch-track{display:block;width:48px;height:28px;border-radius:var(--radius-full);background:var(--border);transition:background var(--transition-fast)}
-.cc-switch-track::after{content:'';position:absolute;top:3px;left:3px;width:22px;height:22px;border-radius:50%;background:#fff;box-shadow:var(--shadow-sm);transition:transform var(--transition-fast)}
-.cc-switch input:checked + .cc-switch-track{background:var(--violet)}
-.cc-switch input:checked + .cc-switch-track::after{transform:translateX(20px)}
-.cc-switch input:focus-visible + .cc-switch-track{outline:3px solid var(--violet-light);outline-offset:2px}
-
-/* ---- Contact grid ---- */
-.cc-form-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px 20px}
-.cc-form-grid .cc-field{margin-bottom:0}
-.cc-field--full{grid-column:1/-1}
-.cc-form-grid input,.cc-form-grid select,.cc-form-grid textarea{width:100%;padding:12px 15px;font-size:15px;font-family:var(--font-body);color:var(--text);border:1.5px solid var(--border-light);border-radius:var(--radius-sm);background:var(--bg);outline:none;transition:border-color var(--transition-fast)}
-.cc-form-grid input:focus,.cc-form-grid select:focus,.cc-form-grid textarea:focus{border-color:var(--violet)}
-.cc-form-grid input:invalid.cc-touched{border-color:var(--rose)}
-.cc-form-grid textarea{resize:vertical}
-
-/* ---- Nav ---- */
-.cc-nav{display:flex;gap:12px;justify-content:space-between;padding:16px 28px 24px;border-top:1px solid var(--border-light);margin-top:8px}
-.cc-nav .cc-back{margin-right:auto}
-.cc-nav .cc-next{margin-left:auto}
-
-/* ---- Success ---- */
-.cc-success{padding:44px 28px;text-align:center;animation:cc-fade .4s var(--ease-out)}
-.cc-success-ic{width:64px;height:64px;margin:0 auto 20px;border-radius:50%;background:var(--emerald);color:#fff;display:flex;align-items:center;justify-content:center}
-.cc-success-ic svg{width:32px;height:32px}
-.cc-success h3{font-size:1.5rem;margin-bottom:10px}
-.cc-success p{color:var(--text-secondary);max-width:44ch;margin:0 auto 24px;line-height:1.6}
-.cc-success-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
-
-/* ---- Summary ---- */
-.cc-summary{position:sticky;top:calc(var(--header-h) + 20px)}
-.cc-sum-card{border-radius:var(--radius-xl);overflow:hidden;box-shadow:var(--shadow-lg);border:1px solid var(--border-light);background:var(--surface)}
-.cc-sum-head{background:linear-gradient(150deg,var(--dark,#0F0A1F) 0%,var(--violet-dark,#5B21B6) 100%);color:#fff;padding:24px 26px 26px;position:relative;overflow:hidden}
-.cc-sum-head::after{content:'';position:absolute;top:-40px;right:-30px;width:180px;height:180px;border-radius:50%;background:radial-gradient(circle,rgba(6,182,212,.35),transparent 70%)}
-.cc-sum-heading{display:flex;align-items:center;gap:9px;font-family:var(--font-heading);font-weight:700;font-size:15px;position:relative;z-index:1}
-.cc-sum-ic{width:30px;height:30px;border-radius:var(--radius-sm);background:rgba(255,255,255,.14);display:flex;align-items:center;justify-content:center}
-.cc-sum-ic svg{width:18px;height:18px}
-.cc-sum-label{display:block;margin-top:18px;font-size:12.5px;letter-spacing:.3px;color:rgba(255,255,255,.65);position:relative;z-index:1}
-.cc-sum-total{margin-top:6px;position:relative;z-index:1}
-.cc-sum-bhd{display:block;font-family:var(--font-heading);font-size:2.6rem;font-weight:800;line-height:1;letter-spacing:-.02em}
-.cc-sum-usd{display:block;margin-top:6px;font-family:var(--font-mono);font-size:14px;color:var(--cyan-light)}
-.cc-sum-metrics{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--border-light)}
-.cc-sum-metrics > div{background:var(--surface);padding:16px 20px;text-align:center}
-.cc-sum-metrics strong{display:block;font-family:var(--font-heading);font-size:18px;font-weight:800;color:var(--text)}
-.cc-sum-metrics small{display:block;margin-top:3px;font-size:11.5px;color:var(--text-muted)}
-
-.cc-breakdown-toggle{width:100%;display:flex;align-items:center;justify-content:space-between;padding:16px 24px;font-family:var(--font-heading);font-size:13.5px;font-weight:700;color:var(--text);border-top:1px solid var(--border-light)}
-.cc-breakdown-toggle svg{width:18px;height:18px;color:var(--text-muted);transition:transform var(--transition-fast)}
-.cc-breakdown-toggle[aria-expanded="false"] svg{transform:rotate(-90deg)}
-.cc-breakdown{padding:0 24px;max-height:600px;overflow:hidden;transition:max-height .4s var(--ease-out)}
-.cc-breakdown[hidden]{display:block;max-height:0}
-.cc-breakdown li{display:flex;justify-content:space-between;gap:14px;padding:9px 0;font-size:13.5px;border-bottom:1px dashed var(--border-light)}
-.cc-breakdown li:last-child{border-bottom:0}
-.cc-breakdown li span:first-child{color:var(--text-secondary)}
-.cc-breakdown li span:last-child{font-family:var(--font-mono);font-weight:700;color:var(--text);white-space:nowrap}
-.cc-breakdown li.cc-bd-annual span:last-child::after{content:' /yr';font-size:10px;color:var(--text-muted);font-weight:500}
-.cc-sum-deposit{padding:12px 24px 0;font-size:12px;color:var(--text-muted);line-height:1.5}
-.cc-sum-cta{padding:18px 24px 20px}
-.cc-full{width:100%}
-.cc-sum-actions{display:flex;gap:10px;margin-top:12px}
-.cc-mini-btn{flex:1;display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:11px 12px;font-size:13px;font-weight:600;color:var(--text-secondary);border:1.5px solid var(--border-light);border-radius:var(--radius-full);background:var(--surface);transition:all var(--transition-fast)}
-.cc-mini-btn:hover{border-color:var(--violet);color:var(--violet)}
-.cc-mini-btn svg{width:15px;height:15px}
-.cc-disclaimer{padding:0 24px 22px;font-size:11.5px;color:var(--text-muted);line-height:1.55}
-
-/* ---- USP grid ---- */
-.cc-usp-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
-.cc-usp{background:var(--surface);border:1px solid var(--border-light);border-radius:var(--radius-lg);padding:26px 22px;box-shadow:var(--shadow-sm);transition:transform var(--transition-fast),box-shadow var(--transition-fast)}
-.cc-usp:hover{transform:translateY(-4px);box-shadow:var(--shadow-md)}
-.cc-usp-ic{width:48px;height:48px;border-radius:var(--radius-md);background:var(--violet-bg);color:var(--violet);display:flex;align-items:center;justify-content:center;margin-bottom:16px}
-.cc-usp-ic svg{width:24px;height:24px}
-.cc-usp h3{font-size:16px;margin-bottom:8px}
-.cc-usp p{font-size:14px;color:var(--text-secondary);line-height:1.6}
-
-/* ---- Mobile bar ---- */
-.cc-mobilebar{display:none;position:fixed;bottom:0;left:0;right:0;z-index:90;align-items:center;justify-content:space-between;gap:14px;padding:12px 18px;background:var(--surface);border-top:1px solid var(--border);box-shadow:0 -6px 24px rgba(15,10,31,.1)}
-.cc-mobilebar-total small{display:block;font-size:11px;color:var(--text-muted)}
-.cc-mobilebar-total strong{font-family:var(--font-heading);font-size:1.25rem;font-weight:800;color:var(--text)}
-.cc-mobilebar .btn{padding:12px 22px;font-size:14px}
-
-/* ---- Responsive ---- */
-@media(max-width:1040px){
-    .cc-layout{grid-template-columns:1fr}
-    .cc-summary{position:static;order:-1}
-    .cc-usp-grid{grid-template-columns:1fr 1fr}
-}
-@media(max-width:640px){
-    .cc-section{padding:36px 0 40px}
-    .cc-progress{padding:18px 16px 4px}
-    .cc-progress-steps li{font-size:0}
-    .cc-progress-steps li span{font-size:12px}
-    .cc-step{padding:16px 18px 4px}
-    .cc-step-title{font-size:1.15rem}
-    .cc-nav{padding:14px 18px 20px}
-    .cc-opt-body{padding:13px 14px;gap:11px}
-    .cc-opt-ic{width:38px;height:38px}
-    .cc-opt-price{font-size:12px}
-    .cc-form-grid{grid-template-columns:1fr}
-    .cc-usp-grid{grid-template-columns:1fr}
-    .cc-mobilebar{display:flex}
-    .cc-hero-stats strong{font-size:1.4rem}
-    body.cc-has-bar{padding-bottom:78px}
-}
-@media(prefers-reduced-motion:reduce){
-    .cc-step{animation:none}
-    .cc-progress-track span,.cc-breakdown,.cc-sum-bhd{transition:none}
-}
-@media print{
-    .site-header,.site-footer,.cta-section,.whatsapp-float,.cc-mobilebar,.cc-main,.cc-hero-stats,.cc-breakdown-toggle,.cc-sum-cta,#loader,.cursor-dot{display:none !important}
-    .cc-layout{display:block}
-    .cc-summary{position:static}
-    .cc-sum-card{box-shadow:none;border:1px solid #ccc}
-    .cc-breakdown[hidden]{max-height:none}
-}
-</style>
+<footer class="site-footer"><div class="container footer-bottom"><p>FAHDAN Business Solutions · Bahrain company formation, licensing and compliance.</p><p><a href="https://fahdan.com/privacy-policy/">Privacy</a> · <a href="https://fahdan.com/contact/">Contact</a></p></div></footer>
 <script>
-(function(){
-  'use strict';
-  var form = document.getElementById('ccForm');
-  if(!form) return;
-
-  var USD_PER_BHD = 2.6596; // Bahraini Dinar is pegged to the US Dollar.
-  var STEPS = Array.prototype.slice.call(form.querySelectorAll('.cc-step'));
-  var TOTAL = STEPS.length;
-  var current = 0;
-
-  // ---- Pricing model (mirrors /pricing/ page) ----
-  var TYPES = {
-    wll:    {notary:125, extra:0,   days:'18–20'},
-    spc:    {notary:75,  extra:0,   days:'18–20'},
-    bsc:    {notary:200, extra:0,   days:'20–25'},
-    branch: {notary:0,   extra:100, days:'20–25'},
-    rep:    {notary:0,   extra:100, days:'15–20'}
-  };
-  var OFFICE   = {virtual:300, flexi:600, dedicated:1800, own:0};
-  var OFFICE_L = {virtual:'Registered office (yr 1)', flexi:'Flexi-desk (yr 1)', dedicated:'Private office (yr 1)', own:'Own premises'};
-  var PKG   = {essential:350, professional:500, enterprise:600, executive:750, premier:1200};
-  var PKG_L = {essential:'Essential', professional:'Professional', enterprise:'Enterprise', executive:'Executive', premier:'Premier'};
-  var GOV_ONE = 50 + 50 + 20 + 10; // trade name + CR + licence issuance + municipality pre-approval
-  var VISA = 250, BCCI = 16, LICENCE_BASE = 100, CR_RENEWAL = 50, PRO_RETAINER = 150;
-
-  function val(name){ var el = form.elements[name]; return el ? el.value : ''; }
-  function num(name){ var n = parseInt(val(name),10); return isNaN(n) ? 0 : n; }
-  function checked(name){ var el = form.elements[name]; return !!(el && el.checked); }
-  function bhd(n){ return 'BHD ' + Math.round(n).toLocaleString('en-US'); }
-  function usd(n){ return '≈ $' + Math.round(n*USD_PER_BHD).toLocaleString('en-US'); }
-
-  function compute(){
-    var type = TYPES[val('type')] || TYPES.wll;
-    var acts = Math.max(1, num('activities'));
-    var extraActs = Math.max(0, acts - 3);
-    var licence = LICENCE_BASE + extraActs*100;          // annual
-    var office = OFFICE[val('office')] != null ? OFFICE[val('office')] : 0;
-    var shareholders = Math.max(0, num('shareholders'));
-    var employees = Math.max(0, num('employees'));
-    var visas = (shareholders + employees) * VISA;
-    var pkg = PKG[val('package')] != null ? PKG[val('package')] : PKG.executive;
-    var govOne = GOV_ONE + type.notary + type.extra;
-
-    var lines = [];
-    lines.push(['Professional package ('+PKG_L[val('package')]+')', pkg, false]);
-    lines.push(['Government setup fees', govOne, false]);
-    lines.push(['Activity licensing'+(extraActs?(' (+'+extraActs+')'):''), licence, true]);
-    lines.push(['BCCI membership', BCCI, true]);
-    if(office>0) lines.push([OFFICE_L[val('office')], office, false]);
-    if(visas>0)  lines.push(['Visas ('+(shareholders+employees)+' × BHD '+VISA+')', visas, false]);
-
-    var addOne = 0, addAnnual = 0;
-    if(checked('bank')){ addOne += 150; lines.push(['Bank account assistance', 150, false]); }
-    if(checked('vat')){ addOne += 100; lines.push(['VAT registration', 100, false]); }
-    if(checked('trademark')){ addOne += 250; lines.push(['Trademark registration', 250, false]); }
-    if(checked('accounting')){ addAnnual += 600; lines.push(['Accounting package', 600, true]); }
-
-    var year1 = pkg + govOne + licence + BCCI + office + visas + addOne + addAnnual;
-    var renewal = licence + CR_RENEWAL + BCCI + office + PRO_RETAINER + (checked('accounting')?600:0);
-    var deposit = (val('office')==='own') ? 0 : 100;
-
-    return {year1:year1, renewal:renewal, deposit:deposit, days:type.days, lines:lines};
-  }
-
-  // ---- Render ----
-  var elBHD = document.getElementById('ccTotalBHD'),
-      elUSD = document.getElementById('ccTotalUSD'),
-      elRenew = document.getElementById('ccRenewal'),
-      elTime = document.getElementById('ccTimeline'),
-      elBreak = document.getElementById('ccBreakdown'),
-      elDep = document.getElementById('ccDeposit'),
-      elMobile = document.getElementById('ccMobileTotal');
-
-  function summaryText(r){
-    var t = 'BAHRAIN SETUP ESTIMATE\n';
-    r.lines.forEach(function(l){ t += '• '+l[0]+': BHD '+Math.round(l[1]).toLocaleString('en-US')+(l[2]?'/yr':'')+'\n'; });
-    t += 'YEAR-1 TOTAL: '+bhd(r.year1)+' ('+usd(r.year1)+')\n';
-    t += 'Est. annual renewal: '+bhd(r.renewal)+'\nEst. timeline: '+r.days+' working days';
-    return t;
-  }
-
-  var last = null;
-  function render(){
-    var r = compute();
-    last = r;
-    elBHD.textContent = bhd(r.year1);
-    elUSD.textContent = usd(r.year1);
-    elRenew.textContent = bhd(r.renewal);
-    elTime.textContent = r.days;
-    if(elMobile) elMobile.textContent = bhd(r.year1);
-    elDep.textContent = r.deposit ? ('+ '+bhd(r.deposit)+' refundable municipality deposit (returned to you)') : '';
-    var html = '';
-    r.lines.forEach(function(l){
-      html += '<li'+(l[2]?' class="cc-bd-annual"':'')+'><span>'+l[0]+'</span><span>'+bhd(l[1])+'</span></li>';
-    });
-    html += '<li style="border-top:2px solid var(--border);padding-top:12px;margin-top:4px"><span style="font-weight:700;color:var(--text)">Year-1 total</span><span>'+bhd(r.year1)+'</span></li>';
-    elBreak.innerHTML = html;
-  }
-
-  form.addEventListener('input', render);
-  form.addEventListener('change', render);
-
-  // ---- Steppers ----
-  form.querySelectorAll('.cc-stepper').forEach(function(st){
-    var input = st.querySelector('input');
-    st.querySelectorAll('.cc-step-btn').forEach(function(btn){
-      btn.addEventListener('click', function(){
-        var v = parseInt(input.value,10); if(isNaN(v)) v = parseInt(input.min,10)||0;
-        v += (btn.dataset.act==='inc'?1:-1);
-        var min = parseInt(input.min,10), max = parseInt(input.max,10);
-        if(!isNaN(min)) v = Math.max(min,v);
-        if(!isNaN(max)) v = Math.min(max,v);
-        input.value = v; render();
-      });
-    });
-    input.addEventListener('blur', function(){
-      var v = parseInt(input.value,10), min = parseInt(input.min,10), max = parseInt(input.max,10);
-      if(isNaN(v)) v = isNaN(min)?0:min;
-      if(!isNaN(min)) v = Math.max(min,v);
-      if(!isNaN(max)) v = Math.min(max,v);
-      input.value = v; render();
-    });
-  });
-
-  // ---- Step navigation ----
-  var back = document.getElementById('ccBack'),
-      next = document.getElementById('ccNext'),
-      pSteps = document.querySelectorAll('#ccProgressSteps li'),
-      pFill = document.getElementById('ccProgressFill'),
-      nextIcon = '<span class="btn-icon">'+ (next ? (next.querySelector('.btn-icon') ? next.querySelector('.btn-icon').innerHTML : '') : '') +'</span>';
-
-  function showStep(i){
-    current = Math.max(0, Math.min(TOTAL-1, i));
-    STEPS.forEach(function(s,idx){ s.classList.toggle('is-active', idx===current); });
-    back.hidden = current===0;
-    next.innerHTML = (current===TOTAL-1) ? 'Get my quotation ' + nextIcon : 'Continue ' + nextIcon;
-    pFill.style.width = ((current+1)/TOTAL*100)+'%';
-    pSteps.forEach(function(li,idx){
-      li.classList.toggle('current', idx===current);
-      li.classList.toggle('done', idx<current);
-    });
-    var wiz = document.getElementById('ccWizard');
-    if(wiz){ var top = wiz.getBoundingClientRect().top + window.scrollY - 90; if(window.scrollY > top+40) window.scrollTo({top:top, behavior:'smooth'}); }
-  }
-
-  function validateStep(i){
-    if(i!==TOTAL-1) return true; // only the contact step has required fields
-    var ok = true;
-    ['name','phone','email'].forEach(function(n){
-      var el = form.elements[n];
-      if(el){ el.classList.add('cc-touched'); if(!el.checkValidity()){ ok=false; } }
-    });
-    if(!ok){ var bad = form.querySelector('.cc-step.is-active :invalid'); if(bad) bad.focus(); }
-    return ok;
-  }
-
-  back.addEventListener('click', function(){ showStep(current-1); });
-
-  form.addEventListener('submit', function(e){
-    e.preventDefault();
-    if(current < TOTAL-1){ showStep(current+1); return; }
-    if(!validateStep(current)) return;
-    submitLead();
-  });
-
-  pSteps.forEach(function(li){
-    li.addEventListener('click', function(){
-      var g = parseInt(li.dataset.goto,10);
-      if(g <= current || g === current+1) showStep(g); // don't jump ahead past unseen steps
-    });
-  });
-
-  // Summary "Get quotation" jumps to the contact step
-  var getQuote = document.getElementById('ccGetQuote'),
-      mobileCta = document.getElementById('ccMobileCta');
-  function goContact(){ showStep(TOTAL-1); var n=form.elements['name']; if(n) setTimeout(function(){n.focus();},350); }
-  if(getQuote) getQuote.addEventListener('click', goContact);
-  if(mobileCta) mobileCta.addEventListener('click', goContact);
-
-  // ---- Breakdown toggle ----
-  var bToggle = document.getElementById('ccBreakdownToggle');
-  if(bToggle){
-    bToggle.addEventListener('click', function(){
-      var open = bToggle.getAttribute('aria-expanded')==='true';
-      bToggle.setAttribute('aria-expanded', open?'false':'true');
-      elBreak.hidden = open;
-    });
-  }
-
-  // ---- Print / WhatsApp ----
-  var printBtn = document.getElementById('ccPrint');
-  if(printBtn) printBtn.addEventListener('click', function(){ window.print(); });
-  var whats = document.getElementById('ccWhats');
-  function refreshWhats(){
-    if(!whats || !last) return;
-    var base = whats.getAttribute('href').split('?')[0];
-    whats.setAttribute('href', base + '?text=' + encodeURIComponent("Hi, here's my Bahrain setup estimate:\n\n"+summaryText(last)+"\n\nI'd like an official quotation."));
-  }
-
-  // ---- Submit (AJAX when in WordPress, graceful fallback otherwise) ----
-  function submitLead(){
-    var btn = next, original = btn.innerHTML;
-    btn.disabled = true; btn.innerHTML = 'Sending…';
-    var done = function(){
-      document.getElementById('ccNav').hidden = true;
-      form.querySelectorAll('.cc-step').forEach(function(s){ s.classList.remove('is-active'); });
-      document.getElementById('ccProgressSteps').parentElement.style.display='none';
-      var s = document.getElementById('ccSuccess'); s.hidden = false;
-      s.scrollIntoView({behavior:'smooth', block:'center'});
-    };
-    if(typeof bsbData !== 'undefined'){
-      var data = new FormData();
-      data.append('action','bsb_contact');
-      data.append('nonce', bsbData.nonce);
-      data.append('name', val('name'));
-      data.append('email', val('email'));
-      data.append('phone', val('phone'));
-      data.append('service', 'Cost Calculator — '+(PKG_L[val('package')]||''));
-      data.append('message', summaryText(last) + '\n\nNationality: ' + val('nationality') + '\nTimeline: ' + val('timeline') + '\nNotes: ' + val('notes'));
-      fetch(bsbData.ajaxUrl,{method:'POST',body:data}).then(function(r){return r.json();}).then(done).catch(done);
-    } else {
-      setTimeout(done, 500); // static preview
-    }
-  }
-
-  // ---- Mobile bar visibility ----
-  var mbar = document.getElementById('ccMobilebar');
-  function toggleBar(){
-    if(window.innerWidth <= 640){ document.body.classList.add('cc-has-bar'); if(mbar) mbar.setAttribute('aria-hidden','false'); }
-    else { document.body.classList.remove('cc-has-bar'); if(mbar) mbar.setAttribute('aria-hidden','true'); }
-  }
-  window.addEventListener('resize', toggleBar);
-
-  // ---- Init ----
-  render(); refreshWhats(); showStep(0); toggleBar();
-  form.addEventListener('input', refreshWhats);
-})();
+window.bsbCalculatorData = {"ajaxUrl":"","nonce":"","config":{"version":"2026-07-19-live-audit-v1","currency":{"base":"BHD","alternate":"USD","bhdToUsd":2.6596},"limits":{"activities":{"min":1,"max":10},"shareholders":{"min":1,"max":10},"visas":{"min":0,"max":10}},"defaults":{"companyType":"wll","activityCount":1,"selectedActivities":[],"officeId":"business_center","shareholders":1,"visas":0,"services":{"bank":false,"vat":false,"accounting":false,"trademark":false},"packageId":"executive","currency":"BHD"},"companyTypes":[{"id":"wll","shortName":"WLL","name":"WLL – With Limited Liability","badge":"Common choice","description":"A common Bahrain structure that limits shareholder liability to the value of their shares and can suit many trading, consultancy and service activities."},{"id":"bsc","shortName":"BSC","name":"BSC – Closed or Open Company","badge":"Complex structure","description":"Typically used for larger capital ventures, with additional governance and disclosure requirements. The existing calculator notes minimum capital of BHD 250,000 and above."},{"id":"branch","shortName":"Branch","name":"Branch of a Foreign Company","badge":"Foreign parent","description":"Allows a foreign parent company to operate in Bahrain under its existing legal identity."},{"id":"partnership","shortName":"Partnership","name":"Partnership Company","badge":"Two or more partners","description":"Formed between partners who share liability and profits according to the partnership agreement."},{"id":"rep","shortName":"Representative office","name":"Representative Office","badge":"Non-trading presence","description":"May promote the parent company's business but cannot engage in direct commercial trading activity."}],"activities":[{"id":"trading","name":"Trading","ownership":"Requires 1% GCC national shareholder","gcc":true},{"id":"restaurant","name":"Restaurant","ownership":"Requires 1% GCC national shareholder","gcc":true},{"id":"construction","name":"Construction","ownership":"Requires 51% GCC national shareholder","gcc":true},{"id":"trading_outside_bahrain","name":"Trading Outside Bahrain","ownership":"100% foreign ownership","gcc":false},{"id":"services_consultancy","name":"Services & Consultancy","ownership":"100% foreign ownership","gcc":false},{"id":"healthcare","name":"Healthcare","ownership":"100% foreign ownership","gcc":false},{"id":"real_estate","name":"Real Estate","ownership":"100% foreign ownership","gcc":false},{"id":"offshore_construction","name":"Offshore Construction","ownership":"100% foreign ownership","gcc":false},{"id":"it_consultancy_services","name":"IT Consultancy & Services","ownership":"100% foreign ownership","gcc":false},{"id":"transportation","name":"Transportation","ownership":"Requires 1% GCC national shareholder","gcc":true},{"id":"shipping_operation","name":"Shipping Operation","ownership":"100% foreign ownership","gcc":false},{"id":"shipping_agent","name":"Shipping Agent","ownership":"Requires 51% GCC national shareholder","gcc":true}],"offices":[{"id":"warehouse","name":"Warehouse","monthly":350,"annual":null,"note":"Starting from BHD 350/month"},{"id":"business_center","name":"Business Center","monthly":80,"annual":null,"note":"BHD 80/month"},{"id":"incubator","name":"Incubator","monthly":80,"annual":null,"note":"BHD 80/month"},{"id":"private_office","name":"Private Office Space","monthly":250,"annual":null,"note":"BHD 250/month"},{"id":"shop","name":"Shop","monthly":400,"annual":null,"note":"BHD 400/month"},{"id":"virtual","name":"Virtual Office","monthly":null,"annual":400,"note":"BHD 400 per annum"}],"packages":[{"id":"essential","name":"Essential","fee":350,"description":"Core incorporation filing and government liaison."},{"id":"professional","name":"Professional","fee":500,"description":"Incorporation plus expanded documentation support."},{"id":"enterprise","name":"Enterprise","fee":600,"description":"Dedicated case handling for multi-activity setups."},{"id":"executive","name":"Executive","fee":750,"description":"Priority processing with full advisory support.","popular":true},{"id":"premier","name":"Premier","fee":1200,"description":"White-glove service across formation, banking and compliance."}],"government":{"baseFee":471,"includedActivities":3,"additionalActivityFee":100,"components":[{"id":"trade_name","name":"Trade Name Reservation","amount":50,"frequency":"one_time"},{"id":"cr_issuance","name":"Commercial Registration Issuance","amount":50,"frequency":"one_time"},{"id":"activity_licensing","name":"Activity Licensing (First 3 Activities)","amount":100,"frequency":"annual"},{"id":"licence_issuance","name":"License Issuance","amount":20,"frequency":"one_time"},{"id":"deed_notarization","name":"Deed Notarization – Private","amount":125,"frequency":"one_time"},{"id":"municipality_preapproval","name":"Municipality Pre-Approval","amount":10,"frequency":"one_time"},{"id":"municipality_deposit","name":"Municipality Deposit","amount":100,"frequency":"refundable"},{"id":"bcci_membership","name":"BCCI Membership","amount":16,"frequency":"annual"}]},"people":{"shareholderRate":250,"visaRate":250,"visaRenewalRate":225},"renewal":{"license":200,"bcci":25},"services":[{"id":"bank","name":"Corporate bank account assistance","description":"Adds banking assistance to the setup journey and extends the existing timeline estimate.","pricingMode":"timeline_only","displayPrice":"Timeline impact only"},{"id":"vat","name":"VAT registration","description":"Adds the fee used by the existing calculator to the initial estimate.","pricingMode":"one_time","fee":40,"displayPrice":"BHD 40"},{"id":"accounting","name":"Accounting support","description":"Accounting requirements and ongoing scope are confirmed separately.","pricingMode":"quoted_separately","displayPrice":"Quoted separately"},{"id":"trademark","name":"Trademark registration","description":"Trademark scope and class requirements are confirmed separately.","pricingMode":"quoted_separately","displayPrice":"Quoted separately"}],"timeline":{"standard":"18 to 20 working days","withBank":"25 to 30 working days including bank account assistance"}},"visualUrl":"./js/cost-calculator-3d.js","pdfLibraryUrl":"https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js","contactUrl":"https://fahdan.com/contact/","privacyUrl":"https://fahdan.com/privacy-policy/","whatsapp":"97317343582","phone":"+971 3360 2509","email":"info@fahdan.com","quoteUnavailableMessage":"This GitHub Pages demo does not transmit personal details. Request an official quotation on fahdan.com."};
+window.bsbCalculatorData.visualUrl = new URL('./js/cost-calculator-3d.js', window.location.href).href;
 </script>
-<script>document.querySelectorAll('[data-reveal],[data-stagger]').forEach(function(e){e.classList.add('revealed');});
-document.querySelectorAll('.fade-up,.stagger-children').forEach(function(e){e.classList.add('visible');});
-// minimal FAQ accordion for preview
-document.querySelectorAll('.faq-question').forEach(function(b){b.addEventListener('click',function(){var it=b.parentElement;it.classList.toggle('active');b.setAttribute('aria-expanded',it.classList.contains('active'));});});
-</script>
-</body></html>
+<script src="./js/main.js"></script>
+<script src="./js/cost-calculator-engine.js"></script>
+<script src="./js/cost-calculator.js"></script>
+</body>
+</html>
